@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T20:03:06+00:00",
+ "updated": "2026-11-29T07:26:53+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
- "until": "2026-11-28",
- "days": 26,
+ "until": "2026-11-29",
+ "days": 27,
  "groups": {
   "galaxy": {
    "volume": [
@@ -89,33 +89,37 @@
     ],
     [
      "2026-11-23",
-     12
+     13
     ],
     [
      "2026-11-24",
-     18
-    ],
-    [
-     "2026-11-25",
      19
     ],
     [
+     "2026-11-25",
+     21
+    ],
+    [
      "2026-11-26",
-     6
+     7
     ],
     [
      "2026-11-27",
-     4
+     7
     ],
     [
      "2026-11-28",
+     1
+    ],
+    [
+     "2026-11-29",
      0
     ]
    ],
-   "total": 184,
+   "total": 193,
    "by_lang": {
-    "en": 88,
-    "zh": 96
+    "en": 94,
+    "zh": 99
    },
    "publishers": [
     [
@@ -123,27 +127,27 @@
      24
     ],
     [
+     "macau daily times 澳門每日時報",
+     11
+    ],
+    [
      "澳門力報",
      11
+    ],
+    [
+     "IAG – Inside Asian Gaming",
+     9
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
      9
     ],
     [
-     "macau daily times 澳門每日時報",
-     9
-    ],
-    [
-     "IAG – Inside Asian Gaming",
+     "香港經濟日報HKET",
      8
     ],
     [
      "Plataforma Media",
-     7
-    ],
-    [
-     "香港經濟日報HKET",
      7
     ],
     [
@@ -160,6 +164,20 @@
     ]
    ],
    "articles": [
+    {
+     "title": "What Star Entertainment Group Doubters Overlooked",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWh2Uy1UV3JIN3lHckFZZUdTci1Yc3ZBbmR0bDdvV0FSQ2hIdTNhQnlsOHFEVVJWeVp6a1FSRDVnRlpmdjB2UVF3cTFBdnVSaVh6SVp3OWtNVXlFZUxVd09ydktmR0l1RXV5Q0RveENXRURmSkNnMGpXVEdXNEhNUDkzRUNsckJSZ2VJcmJDeGN1QTgwbVV6SGgyNVVCd05TLWU0bjFleWMwU3FuWnc?oc=5",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "date": "2026-11-28T07:11:00Z"
+    },
+    {
+     "title": "10 years ago: Digging for gold",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSX25Pd3AzUFNsSC12YmJqZWZoVFZQQnhpQ2RmSGNEYVdQQVF0b3llbVFrcEJPMlFpLWdRbVdNZEY4NkFMRlZVM2czSDh6MWh4dWJmbEs1aU1zMUNxVkJEMXNKbkJvZ0hHTnNz?oc=5",
+     "source": "IAG – Inside Asian Gaming",
+     "lang": "en",
+     "date": "2026-11-27T09:40:02Z"
+    },
     {
      "title": "National Gold Medalists Visit to Macau Series 2026 to Take Place in December",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2lLU1FzaWtFanlBWmtvcUJ4MVhpRzNjUDByUGtZZXdlZEVmY0F3QjItaU1aUS1tcHA3MFRoQnp5eWM4b3QwZ1ZCRmFqVGIxWW4xMHk0R3Z3UWFMN2lrQlc3aGNvQWNfUnIwQUFpcm52OGJET2luRjRaNGlTX3NjeVFXaU5kWXJiUTJQbWw5YXhjTktCUFprNDZrbVV1NldweVQ4YU5XdER0V0gxR0tydHNDWEhscldlMW5IcTVpQVpNem5IYnkzd0ItaG1VUQ?oc=5",
@@ -189,6 +207,20 @@
      "date": "2026-11-27T05:30:20Z"
     },
     {
+     "title": "Galaxy Stars of Gastronomy 2026: A five elements culinary journey",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYlp5Nnp6WUpLaW5SNzRHbi1CWlNXSFhNdm40LTIzRHFTeHM3U0EtZE9xdjFyampJZ19rVDVYTUhXM2N0emVKM1pkTlBLdzBQOV9LczA2T3NXUUIzOEVqSU83MUxDbWFuQ2ZPeXhYS280QUVsS0xqRE1NWXlLbUJpdTA4RGJnQnBybV91YkFpWFJUVENXRlF3OWx0VzVZZHdrT1E?oc=5",
+     "source": "macau daily times 澳門每日時報",
+     "lang": "en",
+     "date": "2026-11-27T00:55:43Z"
+    },
+    {
+     "title": "Galaxy to host Chinese gymnastics champions in Macau in December",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQk1fU2VOTzhUUEJodElMaExGRXFfSl9PUGFkd2xvTUNxeGNBRGt0LV84QkxDejFoVXNxX24tbWZyX2FMY185R0RTcE9iV3IzVjFCbGFPNWpQT1ZOVDM2LTBqajJrNWF6Y3BGVENoNXBqVW1semxuaXc0ZHlKTEM0Qjk5cVdjQXJ4ZG1XdVRnT0FnNHd1T0VyZ1VTakd1VkZRbFE?oc=5",
+     "source": "macau daily times 澳門每日時報",
+     "lang": "en",
+     "date": "2026-11-27T00:27:46Z"
+    },
+    {
      "title": "銀河呈獻冬日奢華盛典",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEQWNKbGo1QTVWeXlnTjBvN0sxSmU2eU1TZkxNb0RIdWlQZURScGR1LUJ6NGduZk1sdEdSbzZfZm1zdDBZR2dfeDEwVVowY2YtQVdma2Y5QS1xNXR5S2xlQXo1QVdCaXp5?oc=5",
      "source": "澳門日報",
@@ -196,39 +228,11 @@
      "date": "2026-11-26T23:25:19Z"
     },
     {
-     "title": "華僑報",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wOGh1U0Z1R1FFTEdCZ1FnNHhEc2JlUjBXMFdiWGtKTnl3QW1UOFh1ZDJ6Y21jaXJwVUZraG1jQkxEUUFsR0FxMXFjUWdvb3dSM0tvcmlUSXk?oc=5",
-     "source": "華僑報",
-     "lang": "zh",
-     "date": "2026-11-26T19:26:49Z"
-    },
-    {
-     "title": "銀娛守升軌 上試35.4元|香港經濟日報",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZXJCQTAzM1dubW5VMkJ4MUN2dU0xQlA5TzVGQkFsVVd2YUQ5N1EzbGZXNHJSSWxqMDU5RG1XSE43VVVHeE1FdHB4b1FkNy1jckxwTkR6OVVKenVHWS11YU9fampUTkd6R2toaDNWVEFDbnU2U3BFTVlFOGdoT1gtRVRmM2pHdnp0MXd4azlrcTIxZmhxLTBxQVlyYktaTkdkMWgtWEdZRENSUnZpb0NQREJmaGFHX19Zenlz?oc=5",
-     "source": "香港經濟日報HKET",
-     "lang": "zh",
-     "date": "2026-11-26T16:14:00Z"
-    },
-    {
-     "title": "港股異動丨濠賭股跌勢繼續 新濠9連跌 世界盃成\"殺手\"花旗下調6月博彩收入預測",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YYk1PMEdORGM2SVZhQXBidFY4QjEyLXpMZ1hBVGhzei0tRnA1NldDN3djOFFfTWF2Z0pCbkNsbDlWc1dQS09DUFNnNG1oOU5ZTmNiQ294aEtZWERMRTV2R1A3NlNqOFFNdHc?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-11-26T15:57:00Z"
-    },
-    {
-     "title": "銀河娛樂集團呈獻：“ 國家金牌運動員訪澳系列活動",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XTWRqbTNYU0txeWdHSzFuSUFiMkJqR0lrX1FyTDBzbzlzc2RXaUZTRXBNYVp1cGY4aDEzNlVlcWZZYU4xM01reTloUXBSQ3NSdUhUd3lWeDN6YXNF?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-11-26T07:41:26Z"
-    },
-    {
-     "title": "板塊出擊｜美高梅派特別息 濠賭高息排行洗牌|香港經濟日報",
-     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQX0duanUzckk0S2p2VU9EQ3N5dEx4Qk1OTFhQVVRUakJXbmdZbHhYeWdDUFU4dnBJNHpCbGxuN015MU93OTZqeDhRdE5pOVdBcmxNemkwR1piNE9GRi1mRzl6eVhkMWlCUUdmUzZ0Vk9KTnJWQzZzaUtsSG5OUGVVZnVpQzNJcDFLZnFKd2szVU5JbGZPYmthWjBpeXNSM0gtcVQzQnhnRUdZMF9YUjg1S2U4U1JmNDVZU0lOZzBnOGRTRTBvTHV6cjZkWU9GYzNXNms3Y1FYeXdTVFJZWHBvTDhkdjQ3VVlDUEZneWQwbnI0M0pnSkpKUXJFUGpwMnlZRzJXa3BXb1AyaUlTdDhiNWNwb0tpdGxReTBKeEJnTE54Vi1oLUZtc2pISy1RMFUwVGxfOEo3dXhBRmxFbERWMWpGNGEtUQ?oc=5",
-     "source": "香港經濟日報HKET",
-     "lang": "zh",
-     "date": "2026-11-26T02:03:20Z"
+     "title": "National gold medal gymnasts to visit Macau next month, free tickets out tomorrow",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lc2l5Z1lOdnhQVVFoWDg0cFQ2cG1yd2tlczMzMERqYlFmTTRzYXJtaWhvTXgxMXk2bndObF9lTEl0ck9Jang1UERELUd6bXlzaW13?oc=5",
+     "source": "The Macau Post Daily",
+     "lang": "en",
+     "date": "2026-11-26T20:22:20Z"
     }
    ]
   },
@@ -336,6 +340,10 @@
     ],
     [
      "2026-11-28",
+     0
+    ],
+    [
+     "2026-11-29",
      0
     ]
    ],
@@ -539,7 +547,7 @@
     ],
     [
      "2026-11-22",
-     7
+     8
     ],
     [
      "2026-11-23",
@@ -564,11 +572,15 @@
     [
      "2026-11-28",
      6
+    ],
+    [
+     "2026-11-29",
+     0
     ]
    ],
-   "total": 218,
+   "total": 219,
    "by_lang": {
-    "zh": 108,
+    "zh": 109,
     "en": 110
    },
    "publishers": [
@@ -581,11 +593,11 @@
      11
     ],
     [
-     "MarketBeat",
-     8
+     "澳門力報",
+     9
     ],
     [
-     "澳門力報",
+     "MarketBeat",
      8
     ],
     [
@@ -782,7 +794,7 @@
     ],
     [
      "2026-11-26",
-     13
+     15
     ],
     [
      "2026-11-27",
@@ -791,11 +803,15 @@
     [
      "2026-11-28",
      1
+    ],
+    [
+     "2026-11-29",
+     0
     ]
    ],
-   "total": 176,
+   "total": 178,
    "by_lang": {
-    "en": 102,
+    "en": 104,
     "zh": 74
    },
    "publishers": [
@@ -898,18 +914,18 @@
      "date": "2026-11-26T09:59:45Z"
     },
     {
-     "title": "美高梅舉辦大型中小企商業配對專場",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1THg4eWtGRVJTVUYwR2puVEU2azdzWHktaEx1dnhrUTJjRHZldWI5YVlRY1lSZ3JOUmo1UTZxYUlzVGFnaFphNzN0X0pPa1dZR3FaZHNFX1V1Y1lE?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-11-26T07:20:03Z"
+     "title": "Inside Enchanté, MGM Macau’s new hot pot sanctuary",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaUp2aHZicmlXRUV6XzZGUTNYN1YzbTd4Sk9TZndDYzZmYXc4VURjTGJla0txa0JyMEY4cnNFZzJURmUwU09Qa3RiLS1PaDd1QmNQNWRCYlNMUFBEUUNOS1BsTVhBdUNLM204alZQWGphVWl0YldRRGNTWUtIbUh2MW9n?oc=5",
+     "source": "Tatler Asia",
+     "lang": "en",
+     "date": "2026-11-26T08:00:00Z"
     },
     {
-     "title": "里昂：美高梅中國(02282)特別股息規模龐大 料全年每股派息增長78% 作者 智通財經",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RTHBJb1VGdUhhVEN0Wk52SnNsaGFfd3BqQ2gyaGxUejl2YjdVUUx6VTN6S3BOX2NraVhVNmRKbkRpWXptcmh1X19xYzBWR1NtWG4wdi02c09jeFRRR3JaTTNqM3RvcUxqcnRfSDFXdWs?oc=5",
-     "source": "Investing.com 香港 - 股市報價& 財經新聞",
-     "lang": "zh",
-     "date": "2026-11-26T03:56:15Z"
+     "title": "UNU Macau AI Conference 2026",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtZTdrQjBoLTFBenJaZXVZY01WUEdUQ3FOTU9nejBKZktMR0hyZUZTakJlcFVmd1owelEwRW1qcW9ocjBhZ3Uw?oc=5",
+     "source": "UNU | United Nations University",
+     "lang": "en",
+     "date": "2026-11-26T08:00:00Z"
     }
    ]
   },
@@ -1005,7 +1021,7 @@
     ],
     [
      "2026-11-25",
-     16
+     17
     ],
     [
      "2026-11-26",
@@ -1018,17 +1034,21 @@
     [
      "2026-11-28",
      0
+    ],
+    [
+     "2026-11-29",
+     0
     ]
    ],
-   "total": 163,
+   "total": 164,
    "by_lang": {
-    "zh": 82,
+    "zh": 83,
     "en": 81
    },
    "publishers": [
     [
      "TradingView",
-     24
+     25
     ],
     [
      "澳門日報",
@@ -1245,11 +1265,15 @@
     [
      "2026-11-28",
      1
+    ],
+    [
+     "2026-11-29",
+     1
     ]
    ],
-   "total": 124,
+   "total": 125,
    "by_lang": {
-    "zh": 77,
+    "zh": 78,
     "en": 47
    },
    "publishers": [
@@ -1295,6 +1319,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "澳門上葡京酒店黑色星期五優惠碼｜激平價$199 任食8款冷盤海鮮刺身- 東張+",
+     "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQZEpOYi1FcmRZdHdBZWdRQmRtN25XMHc1czJGQmtzODZscmtiR3JxSWZOd2FjOENBcTZHMWZGY0tud29JeHN1eldpZGN4d1NDc2dMUXByUmRQSWdScnF2ck1nNld1dTN0T0V0MHIyeTZDRkRPR0F3bFlDTmV2VjBReHdHaUVlQ08xVmJUOU95bkcwbW82d2luT1FhdVhwclYwTmVfaGJPRk9vLWRRTER2bWUySTJhazBWNTROS0lwRFBTenhWcE0ydk51RVNPZzR4QXg5MWxlRDdpd0ZQZUxOeGIxODVnSk01NXdIMzJqNUtyQlhsbnM4Q2p6czJtdTBMa0xnYU5KZ0FaMVVEZVJ4QkUzLUdWbjZ2V2FFVFNiSDZKNlhudUJmN2VZOXVwNmJyNXFRcXB2OGh3b3gxQ0pBOW8xOUdmY0dUNlZELTY1RzNGak5BMzliZEpuaXpmTGlENktrcjc4cXA3N2p3UnoxM2lTRERTRWFFU29wQjRNV2JTSVFkWGJ1ellGc1F4X0daZGROZDJIWWJWQndaaXlTek5rVm1yemlHUUt3YWtwSU1Hel9TQWdqWEcxUk50TUhwLWNuTFF2Z1RWcVRVcVZlSUZ5OTJLLW5ONEFGUXBXMkx2Wms?oc=5",
+     "source": "myTV SUPER",
+     "lang": "zh",
+     "date": "2026-11-29T03:50:00Z"
+    },
     {
      "title": "澳娛綜合攜手《威士忌雜誌》“Whisky Live & Fine Spirits Macau 2026” 隆重揭幕",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9id29aSWdMQjRIc3F4eXR3NG1Gek1wTjIyeWcyZkhkR0x4VnphU1hCaWZDVFBtX290QVVXekV0dEpReDYwTzNQa3lTVnF5M3FNRklXSmdaYkg1R0pU?oc=5",
@@ -1354,13 +1385,6 @@
     {
      "title": "港股異動丨濠賭股集體反彈，新濠國際發展升4.8%止步十連跌",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJamdJeDU4Tm8tRUZSVmhZRmNhM3R1SnFUNjNLR0Npd3M1VzA1ZTZ2cUlzeWpUbFlWMzFHQzRrZFFxRGdmaC1UbFRrWUhXS3pXdURSNUh5OUxMekk0a0FfUG1nWTRnWjhIQXc?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-11-25T02:21:00Z"
-    },
-    {
-     "title": "港股異動丨濠賭股集體反彈，新濠國際發展升4.8%止步十連跌",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54YUpLMjZORUZZdG96NFhoY0pPeGJadzNlOHZyMVdfRGtJUjYxU2hZYWNiT2ZUN0w0b084anJvNmF1U3JoWktDaldXM1RGZDl0b2R5Nkd6VkdJa2tUVERaZmJqdmJIaHMyZ0c0?oc=5",
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-11-25T02:21:00Z"
