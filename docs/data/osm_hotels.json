@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:26:16+00:00",
+ "updated": "2026-11-30T08:21:37+00:00",
  "source": "© OpenStreetMap contributors (ODbL)",
  "hotels": [
   {
@@ -340,8 +340,8 @@
   },
   {
    "osm": "way/192095900",
-   "name": "幻宇 REM Hotel",
-   "name_en": "REM Hotel",
+   "name": "迎尚酒店 The Countdown Hotel",
+   "name_en": "The Countdown Hotel",
    "brand": "",
    "operator": "",
    "stars": "",
@@ -616,7 +616,7 @@
   },
   {
    "osm": "way/229205169",
-   "name": "鷺環海天度假酒店",
+   "name": "鷺環海天度假酒店, 澳門高爾夫球鄉村俱樂部",
    "name_en": "Grand Coloane Resort , Macau Golf & Country Club",
    "brand": "",
    "operator": "",
