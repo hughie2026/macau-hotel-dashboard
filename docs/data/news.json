@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T08:22:16+00:00",
+ "updated": "2026-12-01T02:02:08+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
- "until": "2026-11-30",
- "days": 28,
+ "until": "2026-12-01",
+ "days": 29,
  "groups": {
   "galaxy": {
    "volume": [
@@ -101,7 +101,7 @@
     ],
     [
      "2026-11-26",
-     8
+     9
     ],
     [
      "2026-11-27",
@@ -118,11 +118,15 @@
     [
      "2026-11-30",
      1
+    ],
+    [
+     "2026-12-01",
+     0
     ]
    ],
-   "total": 205,
+   "total": 206,
    "by_lang": {
-    "en": 98,
+    "en": 99,
     "zh": 107
    },
    "publishers": [
@@ -348,38 +352,42 @@
     ],
     [
      "2026-11-29",
-     1
+     2
     ],
     [
      "2026-11-30",
-     2
+     7
+    ],
+    [
+     "2026-12-01",
+     1
     ]
    ],
-   "total": 184,
+   "total": 191,
    "by_lang": {
-    "en": 72,
-    "zh": 112
+    "en": 76,
+    "zh": 115
    },
    "publishers": [
     [
      "澳門會展經濟報",
-     17
+     19
+    ],
+    [
+     "TradingView",
+     16
     ],
     [
      "澳門力報",
      16
     ],
     [
-     "TradingView",
+     "Plataforma Media",
      14
     ],
     [
-     "Plataforma Media",
-     12
-    ],
-    [
      "macau daily times 澳門每日時報",
-     11
+     12
     ],
     [
      "香港經濟日報HKET",
@@ -404,6 +412,48 @@
    ],
    "articles": [
     {
+     "title": "Sands China unveils Christmas installations across three resorts",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOelhTWXZWeGk4T2JLNUEtUGc3VjktSjNNemhoZS1nNFRTVmZmdE8tclVXdFJZNVJ0bE1LQVB2ZFluUVpGNFNac0NfSDJYMXBMMkZyVEFWQTl5MGZqaVVPeS15c1g5WmtYQWFwLXB3NWZ4TFNVUTFTNzAwYS0teUxtaGMwQzNKdnhrZUJXcEkybTA5YVJwZml4R1dMTFNmY0g1UEE?oc=5",
+     "source": "macau daily times 澳門每日時報",
+     "lang": "en",
+     "date": "2026-12-01T00:20:44Z"
+    },
+    {
+     "title": "金沙中國舉行本地中小微企採購合作計劃跨越十載慶祝酒會暨2026 金沙卓越供應商頒獎典禮",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SS2JqWFBYNHVFdElYYzlXRWtibW94T3Q1M09UVjhLZ2p1T3dkZGF6ckdHQl9IaDl1c0NoZUhGYmFROFBCZlpIc0tNY1o4eG9oajEyU2xsZFV5R2Ew?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-11-30T14:47:15Z"
+    },
+    {
+     "title": "Sands China Ltd Futures Price Chart — HKEX:SANG2027",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4teVdnUGVWTlFrVE5VWHBZWndyeDNwekdFOG81RTN5ZG9aekdWY3gyOTQ5RndxWE5reDRoRG9hV0RPS2dab1FZWkVVRk41NzU1TGJHVDBRTUE4U1pwQkRN?oc=5",
+     "source": "TradingView",
+     "lang": "en",
+     "date": "2026-11-30T13:42:22Z"
+    },
+    {
+     "title": "金沙中國打造璀璨節慶裝置綻放佳節奇幻魅力",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UZmY2V3N5TjM2Um05ay13ZG1qT1d6c21UUG5tVGx0aW5HQWVRZHFjcXA5czVpQnJDWFZuSEFQSm0xcFhJeVpGc2lCaUEycG5VMWpzVVZId1RzSV9V?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-11-30T11:10:29Z"
+    },
+    {
+     "title": "Sands China Holds ‘Team Member Annual Awards Ceremony 2026’",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDJHV3U0cDVaRC02MDl2aVlqRXpSSkJtQnl2b3VBZHlrbTVQS1F3dTZDbmpvVnpOU1NuaU5rbS1Pb3Y4ZTdQeUdXRGp0WjgwbEdKSjIxemJ1QVREUlRGRkVlck5pNVRUb1ZuUFZPMjV1dFdJb1Zaa00wZGx4aFdZNldNWHh4YWp4aGVWWjZrdWNRVlNIRTM0SzZFc0dzZ0NvZEFZQVdqQ1JDSTZXVlg0RTN6aw?oc=5",
+     "source": "Plataforma Media",
+     "lang": "en",
+     "date": "2026-11-30T09:19:38Z"
+    },
+    {
+     "title": "2026金沙中國員工年度大獎頒獎盛典圓滿舉行",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOZjdtV0F0d080UHVsM2kwVkNOUmx2S2U4YVo2d2pQWFhDU2tsQ2p1cXZYTlI0TTBuajk5bEdpekpNd2ZaNEVEYXdmaW91ektIVjVfQlRhbUtlQ2hLLTBHUVRNZTdxekVmMThGd0JSN09BRURqc1FUdDlTS2VOc3o0YjZ6djkzemY2eldNUHZtTzhsYi0xeklzMUdyenB5OEs1VmYyMUxJbmV3TXAwb1dZcS1VU1hWU2FUUVJKY3hCZjF6NkFDY19uMFpBZXd5cVVxaHhWYlphUk10alBYcEFPU093dHRMR3VlTHZQTFVoYURqcWVKMThJT2dEd19Edml2VUItejdCMEowbld2cmZmcHRJRGh5VWFHTUwzNXdGOUhzeUJTR2FxcXBERGFlR04yZ2xIa2xta3gxTkw0SDZoNUx0LWtUN0RwbEw4?oc=5",
+     "source": "Plataforma Media",
+     "lang": "zh",
+     "date": "2026-11-30T09:19:17Z"
+    },
+    {
      "title": "From firecrackers to digital displays, Sands China reimagines Macau’s industrial heritage",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWjlRcVlrTGlvRHBfcUs3OGhVMTdTTEowd0xOT21iUVlRYU9nTlF0UGtQWGtBZDd4a1duYmtTQnlxR2oxYkpnWFVSWXIxc1BZdkhVbm1ta0pGYVRBT0huMlp0bHlKQmJYdGNUOWhMdDhfR0xFUmlib3hJb1NBek56RGFpa3NQcVhiX2hQS0pRZUFtZXkteFhVUXJHY2t6bXJzMnVCUDVibllqUHNxWFZDRVhSRVdfWC1wZnpRSzhSN1c?oc=5",
      "source": "macau daily times 澳門每日時報",
@@ -418,60 +468,18 @@
      "date": "2026-11-30T00:25:46Z"
     },
     {
+     "title": "Weekly Recap: EBITDA market share rises to 28.1% and UBS assigns Buy rating with HKD 12 target",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUmlHRzlmN2lkQ05hSUdhVmNrWlFfM3p1YlptZnBUdDlGRXMyUVN4eXNLbUZ6ZlRod1VPSXp1dFlneHlVUWVYY01YSzJIWlVJR3ZXUERMaEJJSm9Zb0xFM3RSRTBXaE1mXzNUVGx4cVVWWlE2dFUxUWQyQWNtUjNjVzVBc3ZqWjdEcGhLTlJoV0VoQzJlcEh1aGpfVVlPRGZ5TEpmMlIxZEw5Z0lPeW01STdqU05ocTFIUW56QkRzRnp1SHdkWWNwbGs3cC1RUVpCWjlWQjhBLXB2R2lzUk1GcExBSl9weEtKR1E?oc=5",
+     "source": "TradingView",
+     "lang": "en",
+     "date": "2026-11-29T23:00:00Z"
+    },
+    {
      "title": "Sands China Ltd. (599.F) Seasonal returns chart",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DMGEzUlNnYThtRGsySktNbURxQjRkSk1aZU1OUFQ5Wjk2RVVYZzhkbzFDaHF5UEtBbGduclJraU5SUmhGb2pfYTN4NTdiSWRlZzMyQVdfczNBdEV4VEFMWE43cw?oc=5",
      "source": "Yahoo Finance UK",
      "lang": "en",
      "date": "2026-11-29T01:03:14Z"
-    },
-    {
-     "title": "Sands China (SEHK:1928) Stock Trades Below Fair Value On Cash Flow",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONEY5aWFnVHFsV1A2dEdXTUpBdFhDcUM4ME5CNjJaS0lEUzZldnRESV9RQ3d0WGxEM1dKMHpWTGVMTlJQWnB2SkxPcjZFWXVLNXZpY3lnU0UwelFzcWY1eUNncjRBSzVxeHVCQnFDNTY4Y0FFNGxrOU9FOGtwcUJvLXFYeXRQcVhhWFNncEYybWd2NUxQbmkw?oc=5",
-     "source": "Yahoo Finance",
-     "lang": "en",
-     "date": "2026-11-27T14:13:07Z"
-    },
-    {
-     "title": "大行評級｜花旗：微降金沙中國目標價至18.5港元，第二季物業EBITDA遜預期",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52TENydi15UU5wa3gza1hVVW1rM0JQS2c0VDh5emltUThEa3BYcmZWb3RLY0lEeGRPb2d2RVRzYnlPcEdkSFVpeUxzWlAtLUxfUzl0OWE0YV9HSE53MjBZdEJNQ1VJcWhTeXc?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-11-27T09:33:21Z"
-    },
-    {
-     "title": "2026金沙中國員工年度大獎頒獎盛典圓滿舉行100組傑出個人及團隊獲表揚- 港澳速遞",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iRzJKZzZCdWFKT013eTItSl95Ni1qRTNiNk5Ed1RsYVNYV3ByVTlzdV9WMlpaSkxlMjZLNkt1ZDZFS21fTW56cks0Rjdfdzg3UlhPTUUzOVFJT2ZNTVlOZXBrbTdtU3NJYnBzb3BiQjU?oc=5",
-     "source": "大公文匯網",
-     "lang": "zh",
-     "date": "2026-11-27T07:14:04Z"
-    },
-    {
-     "title": "港股異動丨多重利好助推，濠賭股持續回暖，金沙中國3連升",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXbml6YVhRNWVNLWVlWVBLb2VuVy12d1ljV2wtRDNFV3BQcmdmZHVfd3hfbjdhQUV4QVZ2aFotc0dfblU3NUl4cjBacGhMZlBvLVFtWG15Q2d5ODRrczlXVEhPa0YwX0N4dFE?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-11-27T06:29:37Z"
-    },
-    {
-     "title": "Voices Across Cities: Sands China A Cappella Fest 2026",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQTVUS2xYajZNaWFTZG12TTlBWFBvNWRVYUd4bVRnV1VpN0Z6RnFyLTdWRkNxenJyd042WDQ5VVFjVmhhbkRvTC0wRUN5aXdPS0tsUDJZbF96dkF1Z25Ya05ob3RQYlRLeXk3eGdaRnh6aDdiMDZ2SjBXN2o1d2tyTXdINnB2d3RpVC1rX25CRTMyUnc?oc=5",
-     "source": "macau daily times 澳門每日時報",
-     "lang": "en",
-     "date": "2026-11-27T00:44:28Z"
-    },
-    {
-     "title": "金沙員工年度大獎頒獎盛典舉行",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQS2FiVHRwMGlna0t5N2c3bnNsYTlUbDdyVVA0SkdPMWZLU01NaE1lT2hGYlcyUWhjemk3TEVaaWdGUjMzeFd2NEZXOVIxSU5aN1Fnc2VFR3I4YjVuRUdLWG5vZjgwVG9fRjlFNDdWVlNSeWZXMUw1WDhwNjRaTk1wd0p0UUp3WE9MRTYxRm96c21yeEx4Q2J2bmtpalE4c3JNeFRFTGxpUUhqV0lrN3BpbF9CMHdvNXhEV0VSMVkzb0hnQkdZZzZHZ0dwRGpoTzZSR2hNQUNuVGpvTnd4VWJPZlo0aWJKM2dVZEFaNWEyRXZkU3Fv?oc=5",
-     "source": "新華澳報",
-     "lang": "zh",
-     "date": "2026-11-26T19:47:46Z"
-    },
-    {
-     "title": "Sands China honours outstanding staff at annual awards ceremony",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxNFlWWnFoSURJbHZuQXI1bERoZE8xUzl2THdwVEFFTlh0My1BajJyU2IzWDctX0ZWeVEwTHFKLWFtZ2x2U2Z4dVY2ZTQ1a0JBTHNN?oc=5",
-     "source": "The Macau Post Daily",
-     "lang": "en",
-     "date": "2026-11-26T18:22:10Z"
     }
    ]
   },
@@ -587,13 +595,17 @@
     ],
     [
      "2026-11-30",
+     2
+    ],
+    [
+     "2026-12-01",
      1
     ]
    ],
-   "total": 230,
+   "total": 232,
    "by_lang": {
-    "zh": 118,
-    "en": 112
+    "en": 114,
+    "zh": 118
    },
    "publishers": [
     [
@@ -629,15 +641,29 @@
      6
     ],
     [
-     "澳門會展經濟報",
+     "Stock Titan",
      5
     ],
     [
-     "U Travel",
+     "澳門會展經濟報",
      5
     ]
    ],
    "articles": [
+    {
+     "title": "Melco expands iRad agreement to add aesthetic medicine at Studio City",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeW9kWGZ2aEFvMWR3cldwVGluM3dvcXhoTkI4TTd5NWR4VE42R0haT05uNHhDVE01MFFtcURvakFvclhiNGYtRnlsV2ZTR1JjTnRMa0N3S0NKOHhPVWFNT0VTendKVzZ6T2hjcjlCNzVOc1lDUVlfWVFaT01Zd2RXdmpZcGp3cDd3aE1OUFJkaEpEZkR2SnppQm5xYXIxakktU0djRkVERXo?oc=5",
+     "source": "macau daily times 澳門每日時報",
+     "lang": "en",
+     "date": "2026-12-01T00:36:02Z"
+    },
+    {
+     "title": "For iRad’s work at Studio City, Melco Resorts (MLCO) proposes a MOP 20.35M payment cap for 2027.",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnNlQjF4VnZBZXNRa19zYkQxMmt5X25kZms0U1B1UWxxQlY2ZmMwZ3pzLVpHNk9MRGo3NnA2Mzc3bGFCRXlybzhxZ1hVMXlFNXlUSWNoajk1djItOEdDZmNOQ0NmRzlFczF5a3RFQWcycWxJX05jYnA0VXdYam5nZ2hIRHEyemxmU0cwR3MzcUJHYmZIRzFob2dMN0xpaWp4bFFXSXhaNkZFN05BR1ZsYWRVWTRQalBrVmlrTWM3MF9OYjhMMGc?oc=5",
+     "source": "Stock Titan",
+     "lang": "en",
+     "date": "2026-11-30T11:04:21Z"
+    },
     {
      "title": "82MAJOR演唱會2027澳門｜門票12.4開賣$588起＋購票連結＋座位表",
      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNak9vS3g3dFpOYy0tSkNtdW8wWU1Ed0RDMmlRa0RBV2FPNk0yQ0R6ekxvSmdpQzNTVVE0TldSdjBUVGdXYkR6Q25SUnBQeWxHQ2xXWmFYdWJGR1UzckFNZXNWZzFYRzR2bnpuY01ONGYzX3NZdjhGOGFpQTNlZUxWLUZZeWlpNTBDY3FFNFoxLW0zYTZJY2ZlbzhGdWtMOElBQmdieF8zUWpCRjU4OUhLTE02aE5sY3V1U0VxU01iTzEwMWFqRGh3b29GR3ZRazd5am5sS0dTVHY1ZUthRll2dGptZ1JkUTd5N3pSelg4YnYzVkVJRFR2eGlpRUlnb1NJeUtJV0t2RlVOSTI3MGtBMUNYUElHQUJjS1NYN3BGTDNqQ0pyeExPWE9fclhmdnRUQ0VJWm5VWnpaeS1WcldfR3dZcENDTlJ6eTZReWJPX3lLYnM?oc=5",
@@ -693,20 +719,6 @@
      "source": "澳門商報",
      "lang": "zh",
      "date": "2026-11-28T10:19:45Z"
-    },
-    {
-     "title": "Melco Resorts & Entertainment (NASDAQ:MLCO) Stock Breaks Above 50 Day Moving Average - Here's What Happened",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLVJaOWpVZ3ppM01uSzVLXzVlY3JJck41OFpKSnJMcF90bTJROTR2Q0FOMXduRTZ1MV81QnRjd3BfaTdSUm9odTFudHpSRENpSE4yT0hwWGJjZzlfbktoR3lpWEItUUlqbXB4VnFQaDRLZjZkR1pIUy1aS3luRDVBckZYQmpTblNfRldTcXV6ZEJsMUZleHJwWUEzc0lGTndKVTVrcEU5aEV2T2x4WGduZTgwYWFxVWd3alhVOTlWQllRZDZTOXVaTFR0VU55RGhNd2tzZzRHODBEcHpDS3A4ZXY5ckdJd05WS0hzSGZ0emZvQQ?oc=5",
-     "source": "MarketBeat",
-     "lang": "en",
-     "date": "2026-11-28T09:55:13Z"
-    },
-    {
-     "title": "Melco Resorts Finance Q3 2026 Results: Revenue Falls 12.6%, Net Loss of US$8.7 Million",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbTJ6S3FqdTZacGVYWnRUUm5sZnVJY2RqZTBxR1hUX3J1dzJZckN3VFJSa3gyVmNYd3ptalRnS2Z5dG5DUk5LNDhQTm9vMWhLaU9HMUJtdjNBekI5ZWVOV1ZYMXM0RjJOa1RTM1dUUk8wQWk1YnRBYlVWQ0k0YzFvZ2ZLV2VGN2J4bVBRSTMxeXpYLTZoeVdqcVZvLXBJSUJJT0MyOWt1TmdBOFI5M3B6UVo5eVdKang1OHBGUXRic1RUc1MzV2xZc2h0ZFQ0YkdnU05rZURDUDRHeEdCRkxneWhqQlBmLVpjeXpVLUJEWVRtOW8wOHA1VQ?oc=5",
-     "source": "Minichart",
-     "lang": "en",
-     "date": "2026-11-28T07:06:00Z"
     }
    ]
   },
@@ -822,13 +834,17 @@
     ],
     [
      "2026-11-30",
+     2
+    ],
+    [
+     "2026-12-01",
      0
     ]
    ],
-   "total": 183,
+   "total": 185,
    "by_lang": {
-    "en": 105,
-    "zh": 78
+    "zh": 79,
+    "en": 106
    },
    "publishers": [
     [
@@ -860,19 +876,33 @@
      7
     ],
     [
+     "澳門會展經濟報",
+     6
+    ],
+    [
      "TipRanks",
      6
     ],
     [
      "信報網站",
      5
-    ],
-    [
-     "澳門會展經濟報",
-     5
     ]
    ],
    "articles": [
+    {
+     "title": "《財富》 科技創想國際峰會首次落地澳門",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UVDY4QlprUG1PTlF6OS1tLXZMSzJpMjg5US1EVWpUTkk5XzNaOWt3NVo0QmM3TDgyREF2WXM4WDlBRHFwTF9ISnRfSTJRaDNycURoU04zckZOTUgt?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-11-30T17:08:01Z"
+    },
+    {
+     "title": "Complete List of Consumer Cyclical - Travel & Leisure Stocks",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQmRXaW42Wmlta1oxbVB2c2hENjB5RENxZnZ5dmdmVVlYd205VFl5QmUyMk5ENktDaGZVU3ZFMWVwR01ranlHV2hvRWNKemExb0djWko0UUh0d3pqN2E5b2I4VjRxQ25kMGFzYkVYN1BzYnN3WU1Hb0JFWlNtYU9GLV85TGREWlpfZWpNaWhEZ0M0MnF0MVVOcW1ROUdaWk9qTXVz?oc=5",
+     "source": "GuruFocus",
+     "lang": "en",
+     "date": "2026-11-30T16:40:49Z"
+    },
     {
      "title": "MGM China declares US$350m special dividend, US$200m flows to MGM Resorts",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWnBWbjc4UkVnMktueXRMeDhVTGxyc3pXbHZ6aTFuazFTNTBCNGpjbS1rX1E1S0cwQjBHZXV4Z05nYTBaZkZFeUw5a3p3MnhwT3dfdEp0bHZtdV91UVhrd0dKUEdjN191Y1Y1T0Z2U0dWSzNfVktKMjh6SzJFejZZeGNqclp3NTFYY3VoWWhlaFpXT05qWTY3eEdjSXU5QkdSeGxmTzk5eVdsZGhYRVpWSDVR?oc=5",
@@ -928,20 +958,6 @@
      "source": "InterGame Online",
      "lang": "en",
      "date": "2026-11-26T14:02:08Z"
-    },
-    {
-     "title": "UNU Macau AI Conference 2026 Advances a Human-Centred Approach to AI and Education",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZzM0QldtQ21hWHlsV0hqdVliYUVlRDN0RTRzMlBSTnpTeVpJcGlFaWhGVFF4TnoxcHhTTGFZZERpNi0xclZBZEJuYldmV0s3ek82dmd3bFZnQVJvcGFsYjRGWUhwUEdsVUh4QWRTZ0FYQnZ2NjVyWHBrREdlLVdaSEl5YlU2RldTYnlvUnI3MlR4cXFTaTk1ZUtWTG1YWXBiU0tOc3J0NzNaNnI4ZWh0OTd0bjQtaEg0Y2c?oc=5",
-     "source": "greatreporter",
-     "lang": "en",
-     "date": "2026-11-26T12:00:28Z"
-    },
-    {
-     "title": "UNU Macau AI Conference 2026 Advances a Human-Centred Approach to AI and Education",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVklQY2czVm90SU9rMFlHY3VNS3F4OTRERTllOHd1Wlo5ZzlfQi04c0hRSWhNNi1EUF9ZQ05laXdrd0Q2WmtYc1JwUFdYUU0tVmF2Rm5DN0VZb2lDVFpoNlduZUVWVV83cEE4WEdKSmgxNGlHQndmTFdBMU16b3lhV2FMZTJHNGtwTm5lSnRZVFZ2NmlVQU5wYzE1dVdXckJPZ25rVjZNOA?oc=5",
-     "source": "UNU | United Nations University",
-     "lang": "en",
-     "date": "2026-11-26T09:59:45Z"
     }
    ]
   },
@@ -1058,6 +1074,10 @@
     [
      "2026-11-30",
      2
+    ],
+    [
+     "2026-12-01",
+     0
     ]
    ],
    "total": 168,
@@ -1293,6 +1313,10 @@
     [
      "2026-11-30",
      0
+    ],
+    [
+     "2026-12-01",
+     0
     ]
    ],
    "total": 126,
@@ -1416,5 +1440,9 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "melco:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%96%B0%E6%BF%A0%E5%8D%9A%E4%BA%9E%22+OR+%22%E6%96%B0%E6%BF%A0%E5%A4%A9%E5%9C%B0%22+OR+%22%E6%96%B0%E6",
+  "wynn:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%B0%B8%E5%88%A9%E6%BE%B3%E9%96%80%22+OR+%22%E6%B0%B8%E5%88%A9%E7%9A%87%E5%AE%AE%22+when%3A7d&hl=zh-HK",
+  "sjm:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%BE%B3%E5%8D%9A%E6%8E%A7%E8%82%A1%22+OR+%22%E6%96%B0%E8%91%A1%E4%BA%AC%22+OR+%22%E4%B8%8A%E8%91%A1%E4"
+ }
 }
