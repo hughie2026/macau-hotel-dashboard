@@ -5,12 +5,12 @@
   "info": {
    "hotels": 115
   },
-  "last_error": "RuntimeError: 所有 Overpass 鏡像失敗: 504 Server Error: Gateway Timeout for url: https://overpass.kumi.systems/api/interpreter",
-  "last_attempt": "2026-12-01T02:01:34+00:00"
+  "last_error": "RuntimeError: 所有 Overpass 鏡像失敗: HTTPSConnectionPool(host='overpass.kumi.systems', port=443): Read timed out. (read timeout=120)",
+  "last_attempt": "2026-12-02T02:27:39+00:00"
  },
  "pageviews": {
   "ok": true,
-  "updated": "2026-12-01T02:01:41+00:00",
+  "updated": "2026-12-02T02:27:47+00:00",
   "info": {
    "articles": 12,
    "missing": [
@@ -22,7 +22,7 @@
  },
  "stocks": {
   "ok": true,
-  "updated": "2026-12-01T02:01:43+00:00",
+  "updated": "2026-12-02T02:27:49+00:00",
   "info": {
    "tickers": 6
   }
@@ -75,12 +75,12 @@
     "sands"
    ]
   },
-  "last_error": "RuntimeError: GDELT 本次沒有更新任何集團。錯誤: {'galaxy': 'RuntimeError: 請求失敗：ReadTimeout', 'sands': '連續 3 次連線失敗（ReadTimeout）'}",
-  "last_attempt": "2026-12-01T02:03:16+00:00"
+  "last_error": "RuntimeError: GDELT 本次沒有更新任何集團。錯誤: {'galaxy': 'RuntimeError: 請求失敗：被限流', 'sands': 'RuntimeError: 請求失敗：被限流', 'mgm': 'RuntimeError: 請求失敗：ReadTimeout'}",
+  "last_attempt": "2026-12-02T02:30:30+00:00"
  },
  "financials": {
   "ok": true,
-  "updated": "2026-12-01T02:01:51+00:00",
+  "updated": "2026-12-02T02:27:57+00:00",
   "info": {
    "companies": 6,
    "errors": []
@@ -88,15 +88,11 @@
  },
  "news": {
   "ok": true,
-  "updated": "2026-12-01T02:02:08+00:00",
+  "updated": "2026-12-02T02:28:18+00:00",
   "info": {
-   "requests_ok": 9,
-   "new_articles": 12,
-   "errors": [
-    "melco:zh",
-    "wynn:zh",
-    "sjm:zh"
-   ]
+   "requests_ok": 12,
+   "new_articles": 52,
+   "errors": []
   }
  }
 }
