@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:44:57+00:00",
+ "updated": "2026-12-05T20:29:47+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-05",
@@ -125,30 +125,30 @@
     ],
     [
      "2026-12-02",
-     15
+     16
     ],
     [
      "2026-12-03",
-     12
+     13
     ],
     [
      "2026-12-04",
-     3
+     4
     ],
     [
      "2026-12-05",
-     0
+     2
     ]
    ],
-   "total": 251,
+   "total": 256,
    "by_lang": {
-    "zh": 133,
-    "en": 118
+    "zh": 136,
+    "en": 120
    },
    "publishers": [
     [
      "TradingView",
-     39
+     40
     ],
     [
      "macau daily times 澳門每日時報",
@@ -176,7 +176,7 @@
     ],
     [
      "澳門會展經濟報",
-     6
+     7
     ],
     [
      "力報",
@@ -188,6 +188,27 @@
     ]
    ],
    "articles": [
+    {
+     "title": "2026銀河娛樂澳門國際馬拉松嘉年華增添賽事氣氛",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrdk5pTlo4eDhwQU5TX3dfQTU3ako0d0Uxa1hRbTZNTjM3Z3BzRjFOOUdjVDBteDRIVjBCVmtISjR0T3FCcVFJYVFiRVlNUnIzMlhldGV3T1Z0UGgz?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-12-05T13:40:00Z"
+    },
+    {
+     "title": "2026 Galaxy Entertainment Macao International Marathon Carnival intensifies the competition’s atmosphere",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFaEN0SXlBYU1lc056Tk45N3RUSVVEUnF0UGphZ01XWEJKNHFoY0V2dlRNbkpHeGRSb05EMUZuTWhVcHE3c3ZxN2hB?oc=5",
+     "source": "澳門特別行政區政府入口網站",
+     "lang": "en",
+     "date": "2026-12-05T11:05:00Z"
+    },
+    {
+     "title": "Galaxy Entertainment Group Limited (GXYYY) Seasonal returns chart",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92WnZjemcyTDliU3dQcERhNG9XdjF2RUtVaUJVcTVRU3lROU1DcHAycl82djEwck9IenFfV2tGb0xNeENsVWdMR01OU3diZ0FabGxOdTVGc3cxNkVwaGlxNzE0OA?oc=5",
+     "source": "Yahoo Finance UK",
+     "lang": "en",
+     "date": "2026-12-04T20:28:24Z"
+    },
     {
      "title": "2026銀河娛樂澳門國際馬拉松12月6日起跑",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NcnR4bU5FRjFQVTFqVW9mS051eVVmMG1qMVpkRjF1N2NfTkNXSnpZRU1HNVV2Qk9jQ28xV3hTZ3IzeFQySFlxLVZxaTBIUjh3SWEw?oc=5",
@@ -236,27 +257,6 @@
      "source": "www.ski-nordique.net",
      "lang": "en",
      "date": "2026-12-03T13:30:00Z"
-    },
-    {
-     "title": "「澳門銀河」臻選粵菜餐廳「源·公館」 呈獻首場四手聯彈「雙源·同席」",
-     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQcXZ6SFN6TDNHTkppemx4ZkRhMUR6dzJqcGV6M0I1ZnVvT3ZqQ2NTWmRjRkhWWnZDakFMMmN0MzNBdHcwVkcyTWdCaDgwam5LZ01aQ1JYUDE2Y282QlFIVllWSGU4dnduak9Nd2JZVWliSk1uQWp2dTFEODBSLTdlaVN1UnJFbHhOVF81dlJVZ1Z2VEpmUFBVeE8wTnNVbUJrUmhaRDhESTM1eXR2X1FmZEYyWDJQSFliRDI5dTI2dlRfdkhVZXd2VGFhQzAwVGpSSVV1WVlnSGVWSWdYanNobXJLV2FuLXMwSE51RFFyLU9hU21vc2ZDdUNXallhNV8yM0Rua0hNcFkzX0RsTkpWQ1dlUUl0UU1QakpERGdFQ1VyU1RYVkVLS2JjOVhMM2pmTFpCcWpFM1lfMDI1b29YR0N3Z3lMamVIY1BJTHJkSllYbUtr?oc=5",
-     "source": "Yahoo",
-     "lang": "zh",
-     "date": "2026-12-03T09:55:00Z"
-    },
-    {
-     "title": "GEG Presents: Chinese Gymnastics Team Gala Line-up Further Enhanced",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnNzWFpQemNuVDFKQkVJUmFJR0xjYnM3d1otZDFqUGlNV0xxUWVyMllDaEJvY21UOWFGd1d2MVNlV2lmUG5EVEIzRzhUQzBMeWZ3X3RrR3B0ZFdBNFVhbm04cnhtd0F6T1VlU0hyamhLZDAyN1puZFBRSmZVZjlreFVucW1pRTRRd1pQNWtjYnA0S3ZBakRRVXpfU2JFcFdyNm5KZG5xOFNRVWlqSnJHajhPNWo0aEJlMlJ0czJGRmI?oc=5",
-     "source": "Plataforma Media",
-     "lang": "en",
-     "date": "2026-12-03T06:37:38Z"
-    },
-    {
-     "title": "銀河娛樂集團呈獻「騰風展藝體操大匯演」陣容升級",
-     "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPNF8tdVp3MXJTMElienB4QkxaODdqNW9faHk4aF9rYkNuc29FbzdhNEJISDRhTm9xTzRPTHp1a1FfeWN5bUVVQTUxYTJYRkF2UWRUQU9kMHdheXZQR2l3WEJUMjVHYThCV2FJdXRvMUg2N2hYN2dmZEw2WWZxanJvTUMyQzFoVnRqSmtfVnFGQWFvUWpKS0dxNm4xOEwtN0UtQVVhb2xQWEtVbUFIdFJfaGhnbEtPZEk1dzg3T242cVRYTkFTY2RlbnZFYzJidVl4MXFnb29ROE1zUG9LajZ5UFN5MVViNkxlekZxc21xZlJXZXZ5V1lmVl8wMUVKdUFLQ2NvMzZma0w4eXpxeVVubjNuRF90cml3MVlsM3N0VWpJWFBlRmhnY0V1NjZySzlIVGd0c3NFVWg5TVhnNUtRdlhPcldqTWlsQmJWNHpFSlNoLVZjQmszSGpscy1lNmZDcmR2MERuRzBRbHM?oc=5",
-     "source": "Plataforma Media",
-     "lang": "zh",
-     "date": "2026-12-03T06:36:51Z"
     }
    ]
   },
@@ -372,7 +372,7 @@
     ],
     [
      "2026-11-30",
-     10
+     11
     ],
     [
      "2026-12-01",
@@ -388,16 +388,16 @@
     ],
     [
      "2026-12-04",
-     8
+     10
     ],
     [
      "2026-12-05",
-     0
+     1
     ]
    ],
-   "total": 255,
+   "total": 259,
    "by_lang": {
-    "zh": 160,
+    "zh": 164,
     "en": 95
    },
    "publishers": [
@@ -438,11 +438,25 @@
      8
     ],
     [
-     "GGRAsia",
+     "AAstocks",
      7
     ]
    ],
    "articles": [
+    {
+     "title": "澳門聖誕好去處2026｜15+聖誕活動 倒掛聖誕樹/塔石市集/光影節",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQN0lvV05Ec0QzQjFHRkh5aVNlaU1lUWFJNThLczhfUzJTUkNvX0t2emZZY19YUlh6c25seWNtMVVrUjZGc2JiUFBMRjJhZDI0QmJKZ1Iwc2FlZGhvQm9BRmo1cU9tREowWDVvdkd4SDlYVlZ3UHVOa2FaN215MzBRTzlwZmtmRXN6SHY2X1hKTDNKaFJxTWJQZFVIQkxERnlFTDZhU000ZDY2X0JFV1o5Yl9HQUVmSGFZdmRLaUpJVjJ2NGhDek1ZczB0RVNZQi1JMzF1STdYXy1WVGRITEthb0kwSWtRbmc3YVZQY2VpdXYxQ1FzS2hnTmgwNE9yZXo1cHVLQWhFNjV6SC0yNmdoS2VaV3dMWVhySjE1aTc5WTNHRHY5UFlXMzY1VkpEMFVDS0hVcXQ0cU9CVUM4VldRc0phbnBqOWh3WUJncjQ5cEJFODZLNmp3VFpUbms3cjlBVlRZNzhlU3dLaFc2RHFYVXV3bk42aE5QSEtZZEFWRWI?oc=5",
+     "source": "香港01",
+     "lang": "zh",
+     "date": "2026-12-05T17:45:30Z"
+    },
+    {
+     "title": "港股美國預託證券與本港收市比較 造價普遍上升",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPYmNXRG51VVo1NWNiN1A0RU1xb1FJOXNJZnM4ZW1qSUN3WTVSZ3BrMkZPOWxpanpkSHVIVWtJTHBoZXQ1MEhSQ3NHVG9ibWljZVhqUk81YlZkWFM3X1dZRFJUb0c1WGtJWFR1emsxTmVTNk1NSFJYLWpjalE4cEc4RWRWYkpGM0s3RXBNemVSUjRwX1VEUzdQWG9MOTdJMmdfNVd6UmNqMUpvckREdUVWNFhjdzRfaUFtQTdzaEFDR3NHbU1XY2dDQ252V3QxUVprWHhNZFhmcUpXWkV3TFFQcWFCUERtZ09tU2ZPUkVEQzd3OEs4QUdjbjV1Z0JwVVNpVXkzUl9mRHItRTFTcS1PdFBjb2NtbXA2SW9zLVh6NWowTVc4VHExT2hERlh5QUR6RXdzNXlHYi1tVEtfanBibzREMA?oc=5",
+     "source": "TVB",
+     "lang": "zh",
+     "date": "2026-12-04T22:37:00Z"
+    },
     {
      "title": "FIF慈善音樂會2026｜楊千嬅、衛蘭、AGA、岑寧兒首度合體開騷！門票／票價／公開發售日期／座位表（不斷更新）",
      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxON2tMckMtd0ZKZEg0UXJ4NG5WbEp1UG9ubGp4dERjTDN5cVlkejFBYW1oSmRWWGE2a2FKVGR3cm9LVlhsVnJuQkRJN3daSjNCOG1TaEFHZXdKaEV2Q1FrSVlDaG1ZdDNLYlBxVkZDMnlsRmRNMGFUQmxuLTE5TDdWdm95MW5Nb2xXR3ZyTWZkZDI2b2J1TUZsZFlvUGhwQ3Ffc1BpbVJrMmV0YU5VYlFiVVV6S1pCa1Z0Rm9NT3hMc2R3dWZSbTQtdElaZWZlVWlDTHVzYVBMMllySDBXekhjRkFJZ29teW9lbEw3ZHZCT1gxM0EwSnBERTJnUFhGZUpuOEJUaXpsVVprNTVOeXVmcGtaZS00Mmp6cGlnOHo2dHhXYU1mTjBqSW02NF9NcUJnNVlobDdZTWtXQVVCTGRfNnF0aTgtRmFDTmpRazBnaFdxdE9wbEgyQVJRWVNUbE5SQlItNEY5WUNDMjJkU2JjT0YySFNwZUFJSXRQVWZMRXRxc0EwM0dkV051a21XMzZwQXdURVROM2hCbDBJS0llWXpPbFBUX0kyaTFEaHpJclB1THVmSmo5TzVSQk9ENm44TzZsM0xpdnJGbU0tWmxfN0tGaEtKZnNvVHZpRTA5dnh5RGNMOXBkQ3liT3QzX0NCUTFwRjJsN0JiY1RSOGNHVVB4ZEVqR1F2RGpINmVqZThJSkxqLXNJSGJVeXlpcjVzQThXeU9tM2w?oc=5",
@@ -479,6 +493,13 @@
      "date": "2026-12-04T09:45:55Z"
     },
     {
+     "title": "中國飛鶴(06186)出現大手賣出160萬股，成交價$2.945，涉資471.2萬",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80TEl5ZDEwWlBmUlQtcExjd3RSX0NkTklMSk0zeno0U3czV3Bld0NJNUVIV3VQYUVnamkxdTBURktfcnFfNVFLek9xMS1wa3pydFo2bnBaVkJjaW9fZFFsc25tMFd6cDl3b0d3LTl3WDZnMTQ?oc=5",
+     "source": "AAstocks",
+     "lang": "zh",
+     "date": "2026-12-04T09:03:52Z"
+    },
+    {
      "title": "Sands China Wins in ‘ESG Leading Enterprises 2026’ for ‘Employee Health and Well-being’ Strategy",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVmp1UGZ2Q0tNV1hqYnFhTWdZc2hxUGdVaUhPQ0pDb29RTGFwM2t2WjNVbk1vRUtOcWpvWTBneG5ha0RySXZyNy1RQkI0cVBtOE9USjBhVTRBSF85R1NwT1ZxcjVJYlNJcndrY0NjYXdTSWdtVTllQTRMaVQtU0FmdE8zR3ExYnYzOS1pR2x5cFlUVnk2VTFXYVBNNmtWanp2ckhaSEJ3dzlJMzM0bW1YVGY2TVRzVDJVNkYzLXJPcEFBS1lNMmdwLUZ1YzdZOEFzUlVXWV9vMVlTWFVDMWMxUERR?oc=5",
      "source": "Plataforma Media",
@@ -491,27 +512,6 @@
      "source": "Plataforma Media",
      "lang": "zh",
      "date": "2026-12-04T02:49:19Z"
-    },
-    {
-     "title": "Macao Orchestra draws sold-out crowd for open-air concert at Parisian",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzR4TUNJS2JlQVcyU3lnZmFZeTQxaFBMZGxBZW1KcVFtVGlRdFUxUlV6Z1lwb25sQ1N1TjROd2thYzJaazI1WkJJZ19WNVRlcnFORERLUVZacUhzdHJKRzU5Q2ZQZXRIb3NqVlZTbnBySjJ3MmQtUXh0emVUcmdtN1BXUzhYY3NqQ0o3S21LenFLMnRDVmh1QnRqUkdNQmQyX3IwTDVYbko?oc=5",
-     "source": "macau daily times 澳門每日時報",
-     "lang": "en",
-     "date": "2026-12-04T00:36:23Z"
-    },
-    {
-     "title": "AIE博覽會雙城開幕鏈接全球 推動新品首發資源向灣區匯聚",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUMHQxNkpwVmYtOVZxb3RtX3BXMG05NmJkWnRHSjVHek92cDBROWhueUFiWjhHQXZMeWJTeHFGVHJGYzgzdHFBcGQ1aUZKVFlrYWp3?oc=5",
-     "source": "力報",
-     "lang": "zh",
-     "date": "2026-12-03T23:05:28Z"
-    },
-    {
-     "title": "Wynn Macau Ltd increases annual cap paid to parent for marketing and secondment services over next three years to US$45 million",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQY1pYZTZINGtVc0lzR25iSnZLRHpPQ296aUNmOFNDbnlXTnlHODdrVFFzQnFvZE9HZmp4OWpLQ2wzMjZEUWthLXl0dmgyVy11a0FVam5TWHFHNUZwUDZqT2hnXzU1TmNuVFJKeUtoNWpxTFRZT2ZiczU3MUZFOHpJNnZnUkRSejhUQW9qbUMxWkxOMGlSU25pempKNFR1R2RLWXY4Si1wajV4RmdncVd6THdhbHpJNW9xTHVKNV9NZGhxLTVEN1NSaTJuMlZ1T3JsbjBiODZEWU1aTWVxREF6RkkxTWhCX3BCUG9JRw?oc=5",
-     "source": "IAG – Inside Asian Gaming",
-     "lang": "en",
-     "date": "2026-12-03T21:03:31Z"
     }
    ]
   },
@@ -627,15 +627,15 @@
     ],
     [
      "2026-11-30",
-     4
+     5
     ],
     [
      "2026-12-01",
-     13
+     14
     ],
     [
      "2026-12-02",
-     2
+     3
     ],
     [
      "2026-12-03",
@@ -650,15 +650,15 @@
      1
     ]
    ],
-   "total": 261,
+   "total": 264,
    "by_lang": {
-    "zh": 138,
-    "en": 123
+    "zh": 140,
+    "en": 124
    },
    "publishers": [
     [
      "TDM",
-     20
+     21
     ],
     [
      "TradingView",
@@ -673,15 +673,15 @@
      9
     ],
     [
+     "澳門會展經濟報",
+     7
+    ],
+    [
      "GGRAsia",
      7
     ],
     [
      "鏡週刊Mirror Media",
-     6
-    ],
-    [
-     "澳門會展經濟報",
      6
     ],
     [
@@ -762,11 +762,11 @@
      "date": "2026-12-02T16:00:00Z"
     },
     {
-     "title": "Melco Resorts chefs visit Hong Kong oyster farms as part of sustainability initiative",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXBTZ1VCWHVMUk91djhWYzNKclNkTjBKY0tHVzd6V2ExRUI1MjBTSnJ1T0Y1MHJnUDVzMXNSWlhFUnNqUzRCay1RcjhWNVpoVTlBZkJlYlVWa0plY2lHZTNELWxnaHltZTdpV3M5VTNIUEFRbEV0VndxckRGdG94MFNKMHNmcDN0QkdoZFhYSHJRYXJXdkIyMUctYTBiR2V4eDk5ajRkM0ExclZ6b2c?oc=5",
-     "source": "GGRAsia",
-     "lang": "en",
-     "date": "2026-12-02T09:20:14Z"
+     "title": "新濠舉辦第三屆可持續發展烹飪比賽",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fMGlSb0hVbWE1cVdPNXZVaUF0V0lzY3AwMVJJcGYtSGV6V0RSZ0l0Rk1tc21KeVdXQTAxTHg2emxJVFlMb2laVERzOE1jOXdJT2VRYnI4WHdGWHJr?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-12-02T09:26:48Z"
     }
    ]
   },
@@ -1141,7 +1141,7 @@
     ],
     [
      "2026-12-01",
-     11
+     12
     ],
     [
      "2026-12-02",
@@ -1153,17 +1153,17 @@
     ],
     [
      "2026-12-04",
-     15
+     17
     ],
     [
      "2026-12-05",
-     0
+     1
     ]
    ],
-   "total": 226,
+   "total": 230,
    "by_lang": {
-    "en": 111,
-    "zh": 115
+    "en": 112,
+    "zh": 118
    },
    "publishers": [
     [
@@ -1172,7 +1172,7 @@
     ],
     [
      "TDM",
-     17
+     18
     ],
     [
      "澳門日報",
@@ -1180,7 +1180,7 @@
     ],
     [
      "Wynn Newsroom",
-     9
+     10
     ],
     [
      "macau daily times 澳門每日時報",
@@ -1208,6 +1208,27 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Wynn Resorts, Limited (WYNN) stock price, news, quote and history",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLaVNITFlQc2F3RmdmNVdLU2Y3SWVjeS00R2dkYlJLR0p0T1RYWThRQm9wWUVrcnpJLVpvd3hmZDUtOF9VUDdQTV9XYWhldV9Wc2c?oc=5",
+     "source": "Yahoo Finance Australia",
+     "lang": "en",
+     "date": "2026-12-05T09:51:06Z"
+    },
+    {
+     "title": "永利連續二十一年支持同善堂「沿門勸捐」籌款活動",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZm5nRjBqY1J1ODkwdkstUUNJS3VON0xvbVZnSEtNcUltdkVJNGJVT1RNbzFfaWFrMS05RDVWak9DWmJWVnJfem1UanRtS0ZlVkFGcnlnR0R0N0tqYVI5YTR3M29zVTdCRUlnbzlwN0ZOXzRUajJLNTVrUkJ6QmFKN3N5QWRWRjNiWFRrZmFHa3NJdW1oQUJDQmhSY1NMNGVodTlPVmRRSWliT2ZVTHJSN3JGSGNBejRkdU9tNFNNWWp6ZENmMVQ3cXZGXzFPM1RYaktsSTdNT2dPbzQ0T0Fac21sLTJsVE02b2JDRmN1ZE93ZUZBcHh1Tk1aNFVPb2VMWE91MXJEZHI?oc=5",
+     "source": "Wynn Newsroom",
+     "lang": "zh",
+     "date": "2026-12-04T20:28:29Z"
+    },
+    {
+     "title": "永利連續二十一年支持同善堂沿門勸捐籌款活動",
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQcDhHRGE5ZFJpVUJSY3R6Qk9LQjVjVjhuMlV2ZVNLaUlWM215RnEzVGVzZHNyY2x2emtEZ3JzU0RENE1kdnluS2FlbndIeVNQdHZ1dTF4SXhuWGhoMEZpYmNSNUFfMjRLSjJkUDhiZTJiOGJMMmstWVVLV2lJY05NTHVnWUJUdnV3dV9Ba0kydG04MU1HTnN0OEUwOHBocWdpUjV0RTdGU2xWdEUtMU5qbUNpdUQ0dnhLMnowdkFvc0huM0Y2bmdHSUdseXRVZkJjbmhQMC01ZlZBYUpqb0xaWk5ZWURZRUdQWUt3RWtiZU9zZk43cHhpZXJUMjI4OWllTEp1eUxwTy1WdVdia0V4QVl3NEpIc1pDMjg1UDFFS3lCczhXeDhOd0F1UkttV3VVV3VRTG9RQ012WWJCSHU3WnhKdEhmZ2JT?oc=5",
+     "source": "新華澳報",
+     "lang": "zh",
+     "date": "2026-12-04T18:47:39Z"
+    },
     {
      "title": "Wynn Supports Tung Sin Tong's Annual Fundraising Campaign for the 21st Consecutive Year",
      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxObVMxTWM0Y1g5RWxyTzdnRzhoUTlmUzVLUXRlcTk0dFRmaGhLVV9jMU1mOEFkSFZBQTF1c1hfU29CcWFMVVNNZE8yM1I5Mmc0RDhjVld1dHQxT2dEaDNva21qa1NHZEdhYnIzS1hwSmoxQlo0SUFYWXNPUUo0UGxSUkY2bjE2Y0xoZkFGNlR2WEZya0Y0NWZWRFdEN2U4elVVdUZhR1ltYzZuNlpYdmFnamJSQVlSbVBMSXBWS01DZXZ4Sm81OTF6TmFGeExOb1FWSEItOUowcTVhV1RkbEZVNG1yNlA2dkVqajB1T0I5Q3ljamd6MFh2MnN3LUdPei13RVo2VXhraUFHSHgwNGhPVzlpQWdXbHM5WF9TMUdR?oc=5",
@@ -1256,27 +1277,6 @@
      "source": "Focus Gaming News",
      "lang": "en",
      "date": "2026-12-04T10:11:25Z"
-    },
-    {
-     "title": "永利呈獻璀璨冬日節慶體驗",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MU2hIS0FUbW50MlM1MHJGM09Hc1puWkdGS3ZaZWN4dXVEX1pVYnFKOFNfZC1iTjh4NWxwOW55SVo5TUdBblkwcEZLaGNudkIwVk1UbTdDRS1hZFp2?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-04T09:16:33Z"
-    },
-    {
-     "title": "永利呈獻璀璨冬日節慶體驗",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRjhubWpGN1VXX1hua2JhTnVCQWpzWk9KeVUyNFVMbTBqTFpBZW5uVFJ1eFVBcGw3R0NZYXlwQlo3alVFMVFEMGZvb2Fxc3E1blc2UjdTVVRvbWNLczgyMjF1YkowMHVveVJSclE5TnQ0WnQyMGx1bGNuTEdkeDdRdVVJTWFXd1Zmd0owdmVfZzdaSTZSODhFY2p2NXdqS2QzTjE4bUYtdENWbzJIX0d2ZU1uN0VZZEZkT2F5Q1NPa2xEcUpoSWlzS3dXenpaRnZIQlh0dENEVGd3OG8?oc=5",
-     "source": "Wynn Newsroom",
-     "lang": "zh",
-     "date": "2026-12-04T09:13:32Z"
-    },
-    {
-     "title": "Discover a Vibrant Season of Festive Wonders with Wynn",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcGNjWTZBS0g5Qlo5V3Z1ZE1yMFZsZWxXVzBpWFh4MHlnUWdRSVBLOGZXbmN2dVBSNVF2WnVZLXd1aWlhT2xYUlNzLWt5dGFrVXhKN21Bc0M5TndmWnUwRDlmbmVCY3d5TEU1NjRfX09memtkczZ6MkRYYmlSVWEzM0tyejQzSEdYelhNeTg0cFdwVGVkVzNibkpSSkxHZi0xR1ptYVY3Rm1DdlFvNVczdU5FQ3JRWkFkSjlhajdYa0hCU2RDemJrMWhzWlVzc1ppWnNUXzhzZlAwTE9zQm40WVp1NHdYdDdmREN4Nkdxb2xFdw?oc=5",
-     "source": "Wynn Newsroom",
-     "lang": "en",
-     "date": "2026-12-04T08:40:24Z"
     }
    ]
   },
@@ -1408,16 +1408,16 @@
     ],
     [
      "2026-12-04",
-     4
+     5
     ],
     [
      "2026-12-05",
      0
     ]
    ],
-   "total": 145,
+   "total": 146,
    "by_lang": {
-    "en": 62,
+    "en": 63,
     "zh": 83
    },
    "publishers": [
@@ -1469,6 +1469,13 @@
      "source": "GGRAsia",
      "lang": "en",
      "date": "2026-12-04T12:00:25Z"
+    },
+    {
+     "title": "SJM Holdings Renews Product, Service Contract with Controlling Shareholder",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVhYNGdaaEtjajVZUERzTFI3N2wwVTliQWg0RU5lQ0Y4a19SOXBpNEJDQ2E1VkExNm1wTGtnQTBSUGZMLVdjWElWRWVvQ3pLajVhVEdFNnVkZHJucjc0NE9UMmRpazBQVHpzSnhNTkREMUFKV2JTaE52TU5LLXZVbnVvUjJIdEt5SjQ5RkFrZl81VUNsVXU0SDNWaXREZkYyYnlyVFM0ZXBEYzRmV0lwT0lEM2VqX1hmelJTU2JhVm9XR0FX?oc=5",
+     "source": "www.marketscreener.com",
+     "lang": "en",
+     "date": "2026-12-04T10:23:52Z"
     },
     {
      "title": "SJM Holdings renews products and services agreement with STDM",
@@ -1525,13 +1532,6 @@
      "source": "TradingView",
      "lang": "en",
      "date": "2026-12-02T10:47:08Z"
-    },
-    {
-     "title": "HK-listed MO Casinos Subdued as UBS Says Nov GGR Slightly Misses; Policy Overhang and Weak Macro Weigh on Short-term Demand",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZm11OG5WQ1FwODFLX0RXaWNnYXFybEdublV4REF3RXhsTE12eUp5dVNxRFB1a2VuQmZJeVU4ZUJWNUNJX3lYX3RrR1ktdzlrVDczRl9UZk81WXZKTUIyaXczV1VPb0dyd2xObDZhM2JfWjd3SEF0U1NVemNwZ1h1eVhUTDJ3bzRDMUtZOUxNc2NlV3hFb3hlalloaWJOeldoLVF4UWlyZ2pwTXlsSkVJSTRpVnhRa29JbWpYcElMR0Fydy1sb3h6Q0R0VXMzY0RwYXhfRGRWOGtoR21rT183NGp2eG56T09Id09HTXNuWllKMEJIU0NGWUtCLWZEWTgxdEl4bEpDYXBnM2M?oc=5",
-     "source": "TradingView",
-     "lang": "en",
-     "date": "2026-12-02T10:01:10Z"
     }
    ]
   }

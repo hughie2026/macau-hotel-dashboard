@@ -1,14 +1,14 @@
 {
  "osm": {
   "ok": true,
-  "updated": "2026-12-05T07:44:18+00:00",
+  "updated": "2026-12-05T20:29:09+00:00",
   "info": {
    "hotels": 115
   }
  },
  "pageviews": {
   "ok": true,
-  "updated": "2026-12-05T07:44:26+00:00",
+  "updated": "2026-12-05T20:29:16+00:00",
   "info": {
    "articles": 12,
    "missing": [
@@ -20,7 +20,7 @@
  },
  "stocks": {
   "ok": true,
-  "updated": "2026-12-05T07:44:28+00:00",
+  "updated": "2026-12-05T20:29:18+00:00",
   "info": {
    "tickers": 6
   }
@@ -57,7 +57,7 @@
   "last_error": "未設定 SEC_CONTACT，已跳過（可選）"
  },
  "gdelt": {
-  "ok": true,
+  "ok": false,
   "updated": "2026-12-05T07:47:14+00:00",
   "info": {
    "refreshed": [
@@ -72,11 +72,13 @@
     "sjm",
     "galaxy"
    ]
-  }
+  },
+  "last_error": "RuntimeError: GDELT 本次沒有更新任何集團。錯誤: {'galaxy': 'RuntimeError: 請求失敗：ReadTimeout', 'sands': '連續 3 次連線失敗（ReadTimeout）'}",
+  "last_attempt": "2026-12-05T20:30:53+00:00"
  },
  "financials": {
   "ok": true,
-  "updated": "2026-12-05T07:44:35+00:00",
+  "updated": "2026-12-05T20:29:25+00:00",
   "info": {
    "companies": 6,
    "errors": []
@@ -84,7 +86,7 @@
  },
  "news": {
   "ok": true,
-  "updated": "2026-12-05T07:44:57+00:00",
+  "updated": "2026-12-05T20:29:47+00:00",
   "info": {
    "requests_ok": 12,
    "new_articles": 17,
