@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:31:09+00:00",
+ "updated": "2026-12-06T20:30:27+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-06",
@@ -141,13 +141,13 @@
     ],
     [
      "2026-12-06",
-     0
+     8
     ]
    ],
-   "total": 259,
+   "total": 267,
    "by_lang": {
-    "zh": 139,
-    "en": 120
+    "en": 123,
+    "zh": 144
    },
    "publishers": [
     [
@@ -167,6 +167,10 @@
      11
     ],
     [
+     "澳門會展經濟報",
+     9
+    ],
+    [
      "Plataforma Media",
      9
     ],
@@ -179,19 +183,71 @@
      9
     ],
     [
-     "澳門會展經濟報",
-     7
+     "The Macau Post Daily",
+     5
     ],
     [
      "力報",
      5
-    ],
-    [
-     "Yahoo",
-     5
     ]
    ],
    "articles": [
+    {
+     "title": "Kenya’s Kipchirchir, Ndambuki win 45th Macao Int’l Marathon",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WQkp1bmRXN2U5VmJUemIzSXdaTEI2WTN5YlNtTFVkbTdXR19GUXRZSGdEX0tsME9DZEZ0eURVa2x3Y0lCN18tajNBdHlSU0l5MmJR?oc=5",
+     "source": "The Macau Post Daily",
+     "lang": "en",
+     "date": "2026-12-06T18:57:17Z"
+    },
+    {
+     "title": "“2026銀河娛樂澳門國際馬拉松” 今日圓滿舉行",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXejNGMlhzcGtoRXlkNlJla0ltalNtSVV4U0ZrQmlLbVZTWGxNR1VDYUtSZEItenljblZMZmhVekY4Yk9jMWkxQ2FQS3NxYTRMV01rZ1NrM2E2Vk5U?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-12-06T14:36:15Z"
+    },
+    {
+     "title": "Kipchirchir defends Macao International Marathon title, fellow Kenyan Ndambuki wins women’s race",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkRxMThhdzVsb1JHaHNnZGtLZ2t2c2pDZGlTRncwTk5JMzBZNENnbHVRTlNkX3dSc1VjRGhJWWwyOVI1RWt3TkpqeFBvb0V6bGlGX2xTY2pmZXR0eS0yeVVhaFdqVVBFRUo0U3hDRUlwVVdJQ0NXT05WU1lEMjZxcmYtZUMyMDNHdGc0WjVkZjFoRW5HY1BGRFZ4cVdFanJzcUxuWTNOSEVBbmxPOG01N0hWckRZYU1scDFfQ0RR?oc=5",
+     "source": "Macau Business",
+     "lang": "en",
+     "date": "2026-12-06T14:20:44Z"
+    },
+    {
+     "title": "2026銀河娛樂澳門國際馬拉松圓滿舉行",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DQ0xVUmJ4bmowckNHbWhYY0dnbVA0cXVVemNkRWNDSF9seWFhTl9tcnVQZlFRTDNTSWExQVNsU1VJNk9VZEc4a1VwYnpSa0sxdVFSY1dYTTZMTGdK?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-12-06T14:15:58Z"
+    },
+    {
+     "title": "澳門國際馬拉松圓滿舉行 打造“體育+旅遊”雙享賽事",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRT0p4MF9reHJKQ1Vtalc3LWxRSFBSVnFTcU9sSFVRbXFsOERYU0sta2JkdXhhSTZORkpqV01tSTJIN3JRZGNOQjc4dmpTNVVPanA3Mjd3?oc=5",
+     "source": "澳門商報",
+     "lang": "zh",
+     "date": "2026-12-06T14:13:48Z"
+    },
+    {
+     "title": "2026 Galaxy Entertainment Macao International Marathon reaches successful conclusion",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU5EZmVvcXFKcV9rWEhuLVoyUWJxVFpqMnk1OVA0SGExdGRUQnJtXzN0NEhMajA5TDFYakdIT2Z2bEptclF4eEVrWVMxaGRTeXRDbUFmdlYwb3hNQTJrOTduempjQXR1TWVtYVAyWUJwMmdwMmhrb09nR3dmTGhvSVZJbjlhN1Q0MDFjY2VBckItMDR5M2tpZjZTQnNlakRzRHdiWnJ2aTUwTjhYM3cxNjlB?oc=5",
+     "source": "澳門特別行政區政府入口網站",
+     "lang": "en",
+     "date": "2026-12-06T11:09:00Z"
+    },
+    {
+     "title": "“2026銀河娛樂澳門國際馬拉松”開跑",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01LXpNMHhvQ09qMHJPSjJzMko5RjRMb0VUbzdCUkpEVW5uOHlJdGtKcktzVWxzcnhiVkhnUWZ2Wmx0ZUNfV2Z1V2VObkY1RUF3YXhKdHZBY1ZYcGFybWl6Q05scHM0ZE92b3N2aF9Caw?oc=5",
+     "source": "hkcna.hk",
+     "lang": "zh",
+     "date": "2026-12-06T07:35:00Z"
+    },
+    {
+     "title": "《逐玉》奪愛奇藝「年度劇王」 張凌赫田曦薇甜蜜互動令網民起哄",
+     "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPa083NlBHc3ZPS3ozaHpWY1NnQUk4VTI5ZTJzTUdtdnhOaF9uLXFvSlNSeWRCUHo4LXNRUERveHc1TWJ3QVlCc0dVMHNXSXVzMXBEb2RzSG0xY3JmcjVjbzZTLUk3ZWMtWl94V3JGRkgwN3VXZ0tEVFBSeTA5bWVPUEFJYzByc29scDhnOEVJX25CSWZuMUZ3Mk9OSW5KTnNFTFFKYTdGNkFKc1pPbWRBczVYTDU1bmVnYmdCckRXQzJGR2tSR2F3ZDFJdGVXaXlDek83ZEZDR1NQa0pyZEM1ZFJSZmJrZjVoY1IwZHEycGxKVDlENlRpNjFNYjVtUUZKRTVTaTlvSWpFWE9PZGVmUHJ4UlZZdE5Wa1pQWUZpZWJKMjZGbDRJZlBjTl95RG5YSjc5NkM3b3NCa1I5cEY1ZEVReU84eHpvOWtKT0RHMHk3dmlyNDFaOE9MZzlldkd4YjVWSUpRZmlpN3d6TmIyTk9QUzJBc0RsSGJ1c205RWhQZkZNZ0VmdTB1ZjZ3NTN3Ri03TnJFY19sbDc0eWVfUjRfRzNWQQ?oc=5",
+     "source": "香港01",
+     "lang": "zh",
+     "date": "2026-12-06T03:45:27Z"
+    },
     {
      "title": "2026銀河娛樂澳門國際馬拉松嘉年華增添賽事氣氛",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrdk5pTlo4eDhwQU5TX3dfQTU3ako0d0Uxa1hRbTZNTjM3Z3BzRjFOOUdjVDBteDRIVjBCVmtISjR0T3FCcVFJYVFiRVlNUnIzMlhldGV3T1Z0UGgz?oc=5",
@@ -205,62 +261,6 @@
      "source": "澳門特別行政區政府入口網站",
      "lang": "en",
      "date": "2026-12-05T11:05:00Z"
-    },
-    {
-     "title": "Galaxy Entertainment Group Limited (GXYYY) Seasonal returns chart",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92WnZjemcyTDliU3dQcERhNG9XdjF2RUtVaUJVcTVRU3lROU1DcHAycl82djEwck9IenFfV2tGb0xNeENsVWdMR01OU3diZ0FabGxOdTVGc3cxNkVwaGlxNzE0OA?oc=5",
-     "source": "Yahoo Finance UK",
-     "lang": "en",
-     "date": "2026-12-04T20:28:24Z"
-    },
-    {
-     "title": "2026銀河娛樂澳門國際馬拉松12月6日起跑",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NcnR4bU5FRjFQVTFqVW9mS051eVVmMG1qMVpkRjF1N2NfTkNXSnpZRU1HNVV2Qk9jQ28xV3hTZ3IzeFQySFlxLVZxaTBIUjh3SWEw?oc=5",
-     "source": "力報",
-     "lang": "zh",
-     "date": "2026-12-04T15:27:11Z"
-    },
-    {
-     "title": "​銀娛澳門馬拉松周日開跑 上屆男女冠軍、多名葡語系運動員及本澳健兒出戰",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Nd1pTX2VHdm1hZmp2Wl9WSDZKMFpQME5uRy12OWZ0SFkzMGhYUXUxanlfX2dWWUc5X2tkTG5YTEJtdm1LQVEyQjBBQmR6cjhCblVSTXl3?oc=5",
-     "source": "大衆報",
-     "lang": "zh",
-     "date": "2026-12-04T10:37:33Z"
-    },
-    {
-     "title": "2026 Galaxy Entertainment Macao International Marathon to kick off on December 6",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0Q1JvNUZGXzJ5QWowTnRjN0djcUJPVXJqNEs5RGlkMDgyZVVha2VIZTdJRDVON3J4OW1WZWlmZ05oNzdIT2FRdlhB?oc=5",
-     "source": "澳門特別行政區政府入口網站",
-     "lang": "en",
-     "date": "2026-12-04T10:03:00Z"
-    },
-    {
-     "title": "澳門國際馬拉松週日開跑 澳特邀跑手馮瑛瑋、趙彤彤均以安全完賽為先",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCOEhNbjFKQlE2cWxxZk1wVnNJeUMzY094MWRUWElJbHFkQ2xwTThQYWhsSElwa3Z5VDZnLU91akJsNkhHbDZqZmFVZ0RXcDNyay1sRVFreHlmX0paMHFHemlhUHZwcnVweHdrYkxYZEhiMTA5QWlOamJNZXg?oc=5",
-     "source": "澳門體育週報",
-     "lang": "zh",
-     "date": "2026-12-04T09:45:18Z"
-    },
-    {
-     "title": "大行評級｜瑞銀：澳門博彩收入按周改善對行業維持正面 首選新濠及銀河娛樂",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDalFPRXhHNnFheklfVkRuMGxmWU56azBGVVRVSWVyWWt5MjVVUTNPRWNvbGo5TmtHSFYya21KVzdnUnZ1YWc1ZlVtVHNMQWxFanVZVTZnUllNeGNHempOTUtPdTVTVk16bXc?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-03T22:27:28Z"
-    },
-    {
-     "title": "Galaxy Entertainment Group Limited (GXYYY) Seasonal returns chart",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jMVJFVzhENzl6b3dvM09YaGpYM3RndW5WV0VxSjNEeU4yLUZlV05RN0x1ZHo4RW1aMGJtYW9JQ3BPejJoSzBnTjNxTXpUTlZXYjQ1T2xITk96dHJCQ3pMMU5MZw?oc=5",
-     "source": "Yahoo Finance Australia",
-     "lang": "en",
-     "date": "2026-12-03T20:39:17Z"
-    },
-    {
-     "title": "華僑報",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qdUJOMHJGbUs5Qk9iQV9Vb2FVTDBHSTM3Wm5XT2FvSHN2UGpWS1p0dnBOYVNmSzNVcXZMbW1hWDluR3ZSc0VVNUdvOEQ1ZHhfVG53?oc=5",
-     "source": "華僑報",
-     "lang": "zh",
-     "date": "2026-12-03T19:28:32Z"
     }
    ]
   },
@@ -400,12 +400,12 @@
     ],
     [
      "2026-12-06",
-     0
+     3
     ]
    ],
-   "total": 262,
+   "total": 265,
    "by_lang": {
-    "zh": 167,
+    "zh": 170,
     "en": 95
    },
    "publishers": [
@@ -414,12 +414,12 @@
      24
     ],
     [
-     "Plataforma Media",
+     "澳門會展經濟報",
      22
     ],
     [
-     "澳門會展經濟報",
-     21
+     "Plataforma Media",
+     22
     ],
     [
      "澳門力報",
@@ -430,16 +430,16 @@
      13
     ],
     [
+     "香港經濟日報HKET",
+     12
+    ],
+    [
      "The Macau Post Daily",
      11
     ],
     [
-     "香港經濟日報HKET",
-     11
-    ],
-    [
      "澳門日報",
-     9
+     10
     ],
     [
      "AAstocks",
@@ -451,6 +451,27 @@
     ]
    ],
    "articles": [
+    {
+     "title": "金沙中國登大中華最佳職場榜",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10MDhvb25tSHRoamluWW45c3JHUWI0VEIySnBxVDdtOTVGZ1NUS2F4RUtSeTJ0UmdPZi1Qd1JvVHh0NUtlN1BuV1RMejZISDBBNjlNWVByeWF4TnRNMXgzVnpxZFZRT3Jm?oc=5",
+     "source": "澳門日報",
+     "lang": "zh",
+     "date": "2026-12-06T19:07:36Z"
+    },
+    {
+     "title": "金沙中國3間酒店璀璨節慶裝置",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94U01VRWF0WnB4QjlVWWF4ektKNmI4NHdCOWd0eFpnOVk5Z1Z0TldDZmhWajFCWnY1Z2JuWUJKSlliU1hydFVqbE9nVDVObldO?oc=5",
+     "source": "香港經濟日報HKET",
+     "lang": "zh",
+     "date": "2026-12-06T16:09:35Z"
+    },
+    {
+     "title": "金沙中國首度榮登“大中華區Best Workplaces™️” 榜單",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EV3lNR1dvcEZaSm5WZ0tKbTYwS0Y3dlpjZVl2RTQwUWU1Rkh6X1FsNG5JY3V6XzZLc19ONjJfLU9nRHFjdTRrNE5vLUotOWJBZExLSTVlUmxFWjV2?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-12-06T14:05:58Z"
+    },
     {
      "title": "澳門聖誕好去處2026｜15+聖誕活動 倒掛聖誕樹/塔石市集/光影節",
      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQN0lvV05Ec0QzQjFHRkh5aVNlaU1lUWFJNThLczhfUzJTUkNvX0t2emZZY19YUlh6c25seWNtMVVrUjZGc2JiUFBMRjJhZDI0QmJKZ1Iwc2FlZGhvQm9BRmo1cU9tREowWDVvdkd4SDlYVlZ3UHVOa2FaN215MzBRTzlwZmtmRXN6SHY2X1hKTDNKaFJxTWJQZFVIQkxERnlFTDZhU000ZDY2X0JFV1o5Yl9HQUVmSGFZdmRLaUpJVjJ2NGhDek1ZczB0RVNZQi1JMzF1STdYXy1WVGRITEthb0kwSWtRbmc3YVZQY2VpdXYxQ1FzS2hnTmgwNE9yZXo1cHVLQWhFNjV6SC0yNmdoS2VaV3dMWVhySjE1aTc5WTNHRHY5UFlXMzY1VkpEMFVDS0hVcXQ0cU9CVUM4VldRc0phbnBqOWh3WUJncjQ5cEJFODZLNmp3VFpUbms3cjlBVlRZNzhlU3dLaFc2RHFYVXV3bk42aE5QSEtZZEFWRWI?oc=5",
@@ -499,27 +520,6 @@
      "source": "Plataforma Media",
      "lang": "en",
      "date": "2026-12-04T10:12:07Z"
-    },
-    {
-     "title": "巴西 Arkmeds 摘初創組桂冠 第六屆「929中葡創新創業挑戰賽」總決賽圓滿舉行",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hZnp1eExJMlY5bG5OS1JGdHNaLXRLT1lYUnJwbHg0allteV9vejkxbm0xS25VTm56cTdXR012UGt4VmdzTDZxQ1RRVTNaZFcyd2FR?oc=5",
-     "source": "力報",
-     "lang": "zh",
-     "date": "2026-12-04T09:45:55Z"
-    },
-    {
-     "title": "中國飛鶴(06186)出現大手賣出160萬股，成交價$2.945，涉資471.2萬",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80TEl5ZDEwWlBmUlQtcExjd3RSX0NkTklMSk0zeno0U3czV3Bld0NJNUVIV3VQYUVnamkxdTBURktfcnFfNVFLek9xMS1wa3pydFo2bnBaVkJjaW9fZFFsc25tMFd6cDl3b0d3LTl3WDZnMTQ?oc=5",
-     "source": "AAstocks",
-     "lang": "zh",
-     "date": "2026-12-04T09:03:52Z"
-    },
-    {
-     "title": "Sands China Wins in ‘ESG Leading Enterprises 2026’ for ‘Employee Health and Well-being’ Strategy",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVmp1UGZ2Q0tNV1hqYnFhTWdZc2hxUGdVaUhPQ0pDb29RTGFwM2t2WjNVbk1vRUtOcWpvWTBneG5ha0RySXZyNy1RQkI0cVBtOE9USjBhVTRBSF85R1NwT1ZxcjVJYlNJcndrY0NjYXdTSWdtVTllQTRMaVQtU0FmdE8zR3ExYnYzOS1pR2x5cFlUVnk2VTFXYVBNNmtWanp2ckhaSEJ3dzlJMzM0bW1YVGY2TVRzVDJVNkYzLXJPcEFBS1lNMmdwLUZ1YzdZOEFzUlVXWV9vMVlTWFVDMWMxUERR?oc=5",
-     "source": "Plataforma Media",
-     "lang": "en",
-     "date": "2026-12-04T03:10:46Z"
     }
    ]
   },
@@ -643,7 +643,7 @@
     ],
     [
      "2026-12-02",
-     3
+     4
     ],
     [
      "2026-12-03",
@@ -662,9 +662,9 @@
      2
     ]
    ],
-   "total": 268,
+   "total": 269,
    "by_lang": {
-    "en": 127,
+    "en": 128,
     "zh": 141
    },
    "publishers": [
@@ -902,11 +902,11 @@
     ],
     [
      "2026-12-02",
-     21
+     22
     ],
     [
      "2026-12-03",
-     5
+     6
     ],
     [
      "2026-12-04",
@@ -921,15 +921,15 @@
      0
     ]
    ],
-   "total": 229,
+   "total": 231,
    "by_lang": {
     "en": 124,
-    "zh": 105
+    "zh": 107
    },
    "publishers": [
     [
      "TradingView",
-     38
+     39
     ],
     [
      "IAG – Inside Asian Gaming",
@@ -1005,6 +1005,13 @@
      "date": "2026-12-03T19:28:39Z"
     },
     {
+     "title": "華僑報",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LZjdPTUhaLVdONGtEaWx4bEI5dDNyM3RRRXc5QjdPbTV3Rl9RU2RNQmpsU3YtZXRsNXl6bzBhV2p2cXRIVlM5T3BqQjVYNWswM2d3?oc=5",
+     "source": "華僑報",
+     "lang": "zh",
+     "date": "2026-12-03T19:28:32Z"
+    },
+    {
      "title": "MGM Osaka floor design approved",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05Y2VyQnZ4SVdpaktyYWF1VUFNNF9CM3VqUGZSNDBYNnFjNTRyaWQxMXRSR2tKT0hVQ2t1MTRTQ19kLXlKMXFQNERHQlVtODRSMHlfWXdkXy0tOWNvQzVMMnBIRzB3RU4tSDZWNUN4RUdSSVd3enZMNjRmeTM?oc=5",
      "source": "Focus Gaming News",
@@ -1031,13 +1038,6 @@
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-03T03:11:26Z"
-    },
-    {
-     "title": "《財富》科技創想國際峰會首度登澳 謝永強：200億引導基金助科企拓全球",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSS1JfM1Y2cnZVUUVUdXlqVEotNDhVX1R6UGxmUlc4UUtkeDJVOFBUMGdCRERLc1dQMDNFckpRdjVvbU5tRnB1OGlWcERBVkM0TDJR?oc=5",
-     "source": "力報",
-     "lang": "zh",
-     "date": "2026-12-02T23:06:14Z"
     }
    ]
   },
@@ -1161,11 +1161,11 @@
     ],
     [
      "2026-12-02",
-     7
+     8
     ],
     [
      "2026-12-03",
-     20
+     21
     ],
     [
      "2026-12-04",
@@ -1180,15 +1180,15 @@
      1
     ]
    ],
-   "total": 231,
+   "total": 233,
    "by_lang": {
-    "zh": 119,
-    "en": 112
+    "zh": 120,
+    "en": 113
    },
    "publishers": [
     [
      "TradingView",
-     40
+     41
     ],
     [
      "TDM",
@@ -1560,9 +1560,5 @@
    ]
   }
  },
- "errors": {
-  "mgm:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22MGM+China%22+OR+%22MGM+Macau%22+OR+%22MGM+Cotai%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-  "wynn:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Wynn+Macau%22+OR+%22Wynn+Palace%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-  "sjm:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22SJM+Holdings%22+OR+%22SJM+Resorts%22+OR+%22Grand+Lisboa%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
- }
+ "errors": {}
 }
