@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T20:29:47+00:00",
+ "updated": "2026-12-06T07:31:09+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
- "until": "2026-12-05",
- "days": 33,
+ "until": "2026-12-06",
+ "days": 34,
  "groups": {
   "galaxy": {
    "volume": [
@@ -125,7 +125,7 @@
     ],
     [
      "2026-12-02",
-     16
+     18
     ],
     [
      "2026-12-03",
@@ -133,16 +133,20 @@
     ],
     [
      "2026-12-04",
-     4
+     5
     ],
     [
      "2026-12-05",
      2
+    ],
+    [
+     "2026-12-06",
+     0
     ]
    ],
-   "total": 256,
+   "total": 259,
    "by_lang": {
-    "zh": 136,
+    "zh": 139,
     "en": 120
    },
    "publishers": [
@@ -231,6 +235,13 @@
      "date": "2026-12-04T10:03:00Z"
     },
     {
+     "title": "澳門國際馬拉松週日開跑 澳特邀跑手馮瑛瑋、趙彤彤均以安全完賽為先",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCOEhNbjFKQlE2cWxxZk1wVnNJeUMzY094MWRUWElJbHFkQ2xwTThQYWhsSElwa3Z5VDZnLU91akJsNkhHbDZqZmFVZ0RXcDNyay1sRVFreHlmX0paMHFHemlhUHZwcnVweHdrYkxYZEhiMTA5QWlOamJNZXg?oc=5",
+     "source": "澳門體育週報",
+     "lang": "zh",
+     "date": "2026-12-04T09:45:18Z"
+    },
+    {
      "title": "大行評級｜瑞銀：澳門博彩收入按周改善對行業維持正面 首選新濠及銀河娛樂",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDalFPRXhHNnFheklfVkRuMGxmWU56azBGVVRVSWVyWWt5MjVVUTNPRWNvbGo5TmtHSFYya21KVzdnUnZ1YWc1ZlVtVHNMQWxFanVZVTZnUllNeGNHempOTUtPdTVTVk16bXc?oc=5",
      "source": "TradingView",
@@ -250,13 +261,6 @@
      "source": "華僑報",
      "lang": "zh",
      "date": "2026-12-03T19:28:32Z"
-    },
-    {
-     "title": "Macao International Marathon 2026: Results and Live Tracking",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTVJzZGJ2Rlh4THRSOVBWNGF4cXpkVXU0aERiRWRXLTVIVkZPZGNsY3pTcnlUWjFiWXRwM3J1T1h6VEl5TnZIVU8tQk81WjlUbDBTc3E2SUROWlZ2dldiTU40RXliQ1FmM2oyVmdXNUdNWUU1NnZ5UzBZU0pTWGhTQ09BY1FuM1B5Z3F5U2w1bGZLeTViZ20wZ29QOWhFcC1vWFNSRC1hdDBZQmJp?oc=5",
-     "source": "www.ski-nordique.net",
-     "lang": "en",
-     "date": "2026-12-03T13:30:00Z"
     }
    ]
   },
@@ -380,7 +384,7 @@
     ],
     [
      "2026-12-02",
-     21
+     23
     ],
     [
      "2026-12-03",
@@ -388,16 +392,20 @@
     ],
     [
      "2026-12-04",
-     10
+     11
     ],
     [
      "2026-12-05",
      1
+    ],
+    [
+     "2026-12-06",
+     0
     ]
    ],
-   "total": 259,
+   "total": 262,
    "by_lang": {
-    "zh": 164,
+    "zh": 167,
     "en": 95
    },
    "publishers": [
@@ -430,16 +438,16 @@
      11
     ],
     [
-     "IAG – Inside Asian Gaming",
-     8
-    ],
-    [
      "澳門日報",
-     8
+     9
     ],
     [
      "AAstocks",
-     7
+     9
+    ],
+    [
+     "IAG – Inside Asian Gaming",
+     8
     ]
    ],
    "articles": [
@@ -470,6 +478,13 @@
      "source": "力報",
      "lang": "zh",
      "date": "2026-12-04T15:22:10Z"
+    },
+    {
+     "title": "金沙中國奪ESG兩項殊榮",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sSmlzQy0xbUNvUEZfcTZJYl9oY3pKdGRkOEozRWJUcWVDM2xsVjlGdmtPVnlGamVEWUFvUnBleVNwR2MxM2g2TXVGUjczaks3aThhOGE3S2dmQTdIZ2ZvSXcxU2lXN0VH?oc=5",
+     "source": "澳門日報",
+     "lang": "zh",
+     "date": "2026-12-04T13:44:14Z"
     },
     {
      "title": "《星光‧草地‧交響樂》戶外草地音樂會圓滿舉行",
@@ -505,13 +520,6 @@
      "source": "Plataforma Media",
      "lang": "en",
      "date": "2026-12-04T03:10:46Z"
-    },
-    {
-     "title": "金沙中國「員工健康與福祉」策略榮獲「ESG領先企業2026」特別組別獎項",
-     "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQR2dhajJpTk02VGRabHhLandSbHM3dTk3M3FtalVzdkcwNmw1NEZuNFplT3Z6c2lRX3Q5QlJfYlJmbFF3UmNpS1JfdnJPWTZkXzdheURva3lOR2JYVWphNGEyU0dnQWcwZENWYzNGMGpTTWpOUXlNZjdxT1FzMjM3YVRwbkVzX2FLTDFUQUk2S3dPZThUcERDcFZndU81a1JHVmhRdWhTRERSZ000aDF4ZUJsODNkOTZLWGRNc3VrQjlVZWZCXzY4bm9RcWFPdHg0SnpTOXI1MFJqZkpWdDZrbjNlMjJZR19KempwNEFjT3QwbU9RSTlNMzdMSzlJcjFBYXY2THRjNFY4NnlmUUw3RFJRc3M0VkdlT0NWTGNxMG03ZEkydGJWSVZjRXNVZHhSN3NJTnpXQ1dCVDcxYkdBWDdqZWkyTjJxZHlHUVhJeWhZb21PZ0VTdG8yY1RPSTNSbUE?oc=5",
-     "source": "Plataforma Media",
-     "lang": "zh",
-     "date": "2026-12-04T02:49:19Z"
     }
    ]
   },
@@ -631,7 +639,7 @@
     ],
     [
      "2026-12-01",
-     14
+     15
     ],
     [
      "2026-12-02",
@@ -639,7 +647,7 @@
     ],
     [
      "2026-12-03",
-     3
+     4
     ],
     [
      "2026-12-04",
@@ -648,12 +656,16 @@
     [
      "2026-12-05",
      1
+    ],
+    [
+     "2026-12-06",
+     2
     ]
    ],
-   "total": 264,
+   "total": 268,
    "by_lang": {
-    "zh": 140,
-    "en": 124
+    "en": 127,
+    "zh": 141
    },
    "publishers": [
     [
@@ -698,6 +710,20 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Para Club and Club MOP Run Nightlife on Macau's Cotai Strip",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSkRSQmF5czFUVnE3WlRMdzdOSWp3VE40emNmakRISHFMV1ZSV0p5VlhucnNlRU91b0lHX2tLM1F2ekxxRmVSenJmZjNCeXVCbnV0dmwxaTVuUUNjbzVkemFMSElEaEJmRjgyRmlJQUxCemtBT1Z3aHBzdjdqNXdXNGtIdXQ5cldSYmxiZEZR?oc=5",
+     "source": "Loopliner",
+     "lang": "en",
+     "date": "2026-12-06T06:21:00Z"
+    },
+    {
+     "title": "崔勝鉉T.O.P演唱會2027澳門｜門票攻略＋購票連結＋座位表",
+     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOZHp4eHAteGxIbXVqRzZtWmpaSzliYmFENGh1ekpReF9uUmYzZHZwNnlvbkw0cERVeTd2WHZhQnZXVlRIaUVSVElkSWZrMzRPU1NMSExyRVlCRDd5RHZFZmwzMDhWN3A1Nmw5YU1PY3RXZmk0MVFtQmdoSVY5dnBPaU1ZNk03QkU2UFFxbGxMVTJkcUNvZ1o0YjRrc0p1aU1iT3BxSzJoSEJIYUFCeElYZEw0OWpZbVhtd1VxVjlmc2w4Nk41cUY5THBDZFdoZWJ3bUxOWWNpTlJSdlZvOVJ3TlhUQjJXS0JIWlI3LTh2blg4MXItWnN6YVFLZDk4WjhFdW9BSFlzX3F3eU54WUdVaXdoNnlLZWNUSnhzbU1XbDBpOUxmQVY4ZnNYR1FrMUgwaFk1LWtMZDAxMlB6NGMyQkJqWEd3cWF2ckVmejdjOTlsOGZFTklpbGp5d3p5QQ?oc=5",
+     "source": "香港01",
+     "lang": "zh",
+     "date": "2026-12-06T01:00:46Z"
+    },
     {
      "title": "澳門旅遊必看《水舞間》！1700萬公升巨型水池打造震撼演出，還能登上18米高空俯瞰劇場",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLWkFuRkZyR0x6ZlZPQzIyTjNmaFA0akxCMGpTTGNQUEpmaTJ0YUJxNENSNG5vM1AzN01NQlFpNTB0TEh0RTJwa2dxaGhGRDBxdTl1V2owUl9zc01rSkQ0?oc=5",
@@ -753,20 +779,6 @@
      "source": "PChome Online新聞",
      "lang": "zh",
      "date": "2026-12-03T04:09:06Z"
-    },
-    {
-     "title": "澳門美食2026｜澳門新濠影滙W酒店「嬅 DIVA」冬季菜單登場！必試椰皇燉花膠、砂鍋焗糕蟹",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOEYtVl9PM2JGY09ib2wwWm5LdnplRzc5cUFrd3hzdEJmWVFfcXNpNUx0aW4xcDBuQ1ZvWG9PS3FtUlVoRjNzVDdPTDc0U0JpVWZhazRyRmlCMjI0RmFHSmsyeDFCV09lQjVmZ1lNTk11ZnlIUG9xcUhEWmQzb3YzSTR4MA?oc=5",
-     "source": "https://www.jessicahk.com/",
-     "lang": "zh",
-     "date": "2026-12-02T16:00:00Z"
-    },
-    {
-     "title": "新濠舉辦第三屆可持續發展烹飪比賽",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fMGlSb0hVbWE1cVdPNXZVaUF0V0lzY3AwMVJJcGYtSGV6V0RSZ0l0Rk1tc21KeVdXQTAxTHg2emxJVFlMb2laVERzOE1jOXdJT2VRYnI4WHdGWHJr?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-02T09:26:48Z"
     }
    ]
   },
@@ -903,6 +915,10 @@
     [
      "2026-12-05",
      1
+    ],
+    [
+     "2026-12-06",
+     0
     ]
    ],
    "total": 229,
@@ -1158,12 +1174,16 @@
     [
      "2026-12-05",
      1
+    ],
+    [
+     "2026-12-06",
+     1
     ]
    ],
-   "total": 230,
+   "total": 231,
    "by_lang": {
-    "en": 112,
-    "zh": 118
+    "zh": 119,
+    "en": 112
    },
    "publishers": [
     [
@@ -1208,6 +1228,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "永利澳門調高服務費上限 每年上限4,500萬美元",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZZUttLUE4UkJ0R1QtQmVHNWFiTWtEUWRZZXQ1LTNRLVkzb19VTGdCWVRhUENvaG15VXlGQkpTV1lmdnhKTExXek91U21hb05YWXZr?oc=5",
+     "source": "力報",
+     "lang": "zh",
+     "date": "2026-12-06T05:26:50Z"
+    },
     {
      "title": "Wynn Resorts, Limited (WYNN) stock price, news, quote and history",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLaVNITFlQc2F3RmdmNVdLU2Y3SWVjeS00R2dkYlJLR0p0T1RYWThRQm9wWUVrcnpJLVpvd3hmZDUtOF9VUDdQTV9XYWhldV9Wc2c?oc=5",
@@ -1270,13 +1297,6 @@
      "source": "The Globe and Mail",
      "lang": "en",
      "date": "2026-12-04T10:31:50Z"
-    },
-    {
-     "title": "Wynn Macau raises annual marketing cap to US$45m for 2027-2029",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BLTF4LVNmYUtIX1ZwUnNpcWs0WWV0RlMyLXM0RTJMMVhLR3ZTdFN4SmhLVTZjQy1LdGNfWXI3alVXUVBwdTV2WWlqZEpLX3UwS0t0VzdENng0a1dqaUdxWDNKZFRpZUZF?oc=5",
-     "source": "Focus Gaming News",
-     "lang": "en",
-     "date": "2026-12-04T10:11:25Z"
     }
    ]
   },
@@ -1413,6 +1433,10 @@
     [
      "2026-12-05",
      0
+    ],
+    [
+     "2026-12-06",
+     0
     ]
    ],
    "total": 146,
@@ -1536,5 +1560,9 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "mgm:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22MGM+China%22+OR+%22MGM+Macau%22+OR+%22MGM+Cotai%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+  "wynn:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Wynn+Macau%22+OR+%22Wynn+Palace%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+  "sjm:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22SJM+Holdings%22+OR+%22SJM+Resorts%22+OR+%22Grand+Lisboa%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+ }
 }
