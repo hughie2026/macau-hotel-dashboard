@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:59:22+00:00",
+ "updated": "2026-12-08T18:23:42+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-08",
@@ -145,26 +145,30 @@
     ],
     [
      "2026-12-07",
-     7
+     8
     ],
     [
      "2026-12-08",
-     1
+     3
     ]
    ],
-   "total": 283,
+   "total": 286,
    "by_lang": {
-    "en": 130,
-    "zh": 153
+    "zh": 156,
+    "en": 130
    },
    "publishers": [
     [
      "TradingView",
-     43
+     44
     ],
     [
      "macau daily times 澳門每日時報",
      14
+    ],
+    [
+     "Plataforma Media",
+     11
     ],
     [
      "香港經濟日報HKET",
@@ -175,7 +179,7 @@
      11
     ],
     [
-     "Plataforma Media",
+     "Investing.com 香港 - 股市報價& 財經新聞",
      10
     ],
     [
@@ -185,10 +189,6 @@
     [
      "IAG – Inside Asian Gaming",
      10
-    ],
-    [
-     "Investing.com 香港 - 股市報價& 財經新聞",
-     9
     ],
     [
      "力報",
@@ -201,6 +201,20 @@
    ],
    "articles": [
     {
+     "title": "花旗：澳門博彩業11月市佔率料銀河娛樂(00027)成最大贏家金沙中國(01928)流失最多份額作者智通財經",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaOGMyTnE3WUhIZjVEWE8yOExTWEVFMnJLZVhnd1EwOGtMOTRvNDZQeG5ianJSbFRrX1B2bXFseFM0S3pOZzkzMXM2SDZFbW83bE9VQmxTbTFSZlFJYmpkSUkxQmFXZDJVRHJid2dHWS0?oc=5",
+     "source": "Investing.com 香港 - 股市報價& 財經新聞",
+     "lang": "zh",
+     "date": "2026-12-08T13:12:16Z"
+    },
+    {
+     "title": "大行評級｜傑富瑞：澳門賭收進入12月開局疲弱，重申對短期前景保持審慎",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45N0pJQXFVSjNGT1V2WEEwUWhza1VFVHoyRE5oQ1BhTUNSc0FzU1VEZjY5QmFPWWU2UkgweFNHbFI2cFRoczA4NHczUDJTdExpcERlcU1EU3YwZ0tjU0FsWEJ5bUkycWJnbGhJ?oc=5",
+     "source": "TradingView",
+     "lang": "zh",
+     "date": "2026-12-08T03:05:00Z"
+    },
+    {
      "title": "Galaxy supports local SMEs through ‘Made in Macau’ food market",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQkhQWTc5UFdfSmdpQ2hZTUtuMjJfQ3FXT3paeW9UMmE3NGRSTkk2dW1oV0N3VVlCN1B6Nm5NSjJVcG5VdFNlVEtDcTZvdFZsOG9tVnFEWWNjTGtLQU5VMWI1elN3bkhPME5UanZXaW1iWWh0aVE2VkwySmlVdVVvTWg4VE5yU1FuSG9hR1RFRjdWUW5KM2xHOVA2X3I?oc=5",
      "source": "macau daily times 澳門每日時報",
@@ -212,6 +226,13 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMkVXRzZRU284N281YVRFVEhhVE9qOHM2SlhNWTN6YXlpUFBZaXYyQ25pVUN4T3F3d0tUd292V2U3WVFmelZGVWFxeGxVc3M4U1BzajhWRERNREttQU5UbHc2TVJZVXRnSW9lbHpuQkREOV9RWmVFSnU0VkFpYVlsTmMtcEVsSF9qVFNTclRELWZUbkhMUGJ0M0x5ZmdPamJqVy1NV3VLN3hHUFlNdnpFUGozVGRFdExER1FZeUgxcGh0VVE?oc=5",
      "source": "Plataforma Media",
      "lang": "en",
+     "date": "2026-12-07T16:32:34Z"
+    },
+    {
+     "title": "銀娛攜手中總舉辦「澳門製造」美食市集 匯聚本地餐飲中小企拓展商機",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYVQ0c0owUS1iMUFSMlliaDhGT2MxZ1BmNENrWUJ2VEpTNDcyck1YejJfdU9XQmNYcW0yZmw4R2YycGFzaVRqcGhKcmFFTG43RF92aDJsclRHLU53ZWJTdGtUMEZaZ185R25NRWV2VlY5eFFUbGFfM2xkMXBFUWx1TWZVeWNJeFBhcnQyQm94amNkNjk0U2xNNkJpeXM3N3c5eDN0RS1jN1VnOXBiSTlDQ1BRQ0s2cVdwdzZ2alRuZXFkcFluN3UxVUZR?oc=5",
+     "source": "Plataforma Media",
+     "lang": "zh",
      "date": "2026-12-07T16:32:34Z"
     },
     {
@@ -248,27 +269,6 @@
      "source": "IAG – Inside Asian Gaming",
      "lang": "en",
      "date": "2026-12-07T02:12:19Z"
-    },
-    {
-     "title": "Style Edit: Galaxy Macau reunites 2 opera legends for Valentine’s Day",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUmhPOVlBTDhIeERZaUVIdWpFanA4MEg2RU9oTnc3UE1IbDM2STdHT3UtOS1KcWVzdE1OZ2x5OHphNzRCUEZZNUQ0LUd1YlJhNWpuSDQzbHAtaFNybUZUM2NZUGxKeEx6YUsxeTdHRDdVUllIV1NTOXRUdk5KZHgzQzNZN18tZW8xUjN0NXk4VnZYeWFhUlQyaUNiV010RmZZQmM5ZmJkaVcwbHoxbnQ0VFRKeUhIOHg5MTgzMG9yT2NURGFPZ09wa0V0Y2tzNnR0TjRzd2F5MUctY0l6d01YUnBvT2pLenhyMWhwbklnUk10d9IB8gFBVV95cUxNQml1TmhSLWdqMFdPWDhGME11MkJnbk9yM1RCeDNLSEl3ZkgwMy05TjJFb211NTJqSDFTUkhBSkg4QTI4d1Uyb1JVTjJaZnhra2ZqOEtvUFdTRzYycDZvM3g5UF9XVmlCV2VhZVZ4S0NrZEQtN3U5OVlQTHd3VGQ2azVxU2NwOFR4ZUwtdHEwcG1TeDRVNXo5S3lwUGVGbGNjcWpDTEFrUUw3MlZsUW56cC0xVFc1VTlHUTR5ejZUc1llZFM0Z1V1eFhDM0JPQzFMakEzRDR5THhmcjZYSjMyV1FmanA5MnI1ZHlNeHliaHdDdw?oc=5",
-     "source": "South China Morning Post",
-     "lang": "en",
-     "date": "2026-12-07T02:00:08Z"
-    },
-    {
-     "title": "銀娛澳馬萬二跑手競逐 肯尼亞選手稱王封后",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02TWpNYzV6bWRTNXBKSThQZ1RPSXloWmJtc3FtN015bkl6bVZTbW9SZWxFVnh0cUl4OWVNRmk1TUo0aDFKNlFRaVhzOFRvVmdwTENWVDRrMWgwb0tGQzIxcA?oc=5",
-     "source": "力報",
-     "lang": "zh",
-     "date": "2026-12-06T20:06:15Z"
-    },
-    {
-     "title": "第四十五屆銀河娛樂澳門國際馬拉松各項成績",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vbnhBQ2UxOHFKaDc1VmZqbUFFTlFlaTR5MHhKUE5IQVFjcnNqQ0daZ0NYNU5RYjcwOHZXYUMzTzFOUnhfdXJkUEs5QVVzdUxHd3B1dVZpMDZoWDdBbjBQbWltVmVOblhS?oc=5",
-     "source": "澳門日報",
-     "lang": "zh",
-     "date": "2026-12-06T19:31:11Z"
     }
    ]
   },
@@ -392,7 +392,7 @@
     ],
     [
      "2026-12-02",
-     23
+     24
     ],
     [
      "2026-12-03",
@@ -416,26 +416,30 @@
     ],
     [
      "2026-12-08",
-     0
+     11
     ]
    ],
-   "total": 276,
+   "total": 288,
    "by_lang": {
-    "zh": 178,
-    "en": 98
+    "zh": 187,
+    "en": 101
    },
    "publishers": [
     [
      "TradingView",
-     25
+     27
+    ],
+    [
+     "Plataforma Media",
+     23
     ],
     [
      "澳門會展經濟報",
      22
     ],
     [
-     "Plataforma Media",
-     22
+     "AAstocks",
+     16
     ],
     [
      "澳門力報",
@@ -454,10 +458,6 @@
      11
     ],
     [
-     "AAstocks",
-     10
-    ],
-    [
      "澳門日報",
      10
     ],
@@ -468,74 +468,74 @@
    ],
    "articles": [
     {
-     "title": "從威尼斯、巴黎到倫敦！澳門金沙三大度假村換上節慶新裝 奇幻燈飾一路嗨到2027年初",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85VGtaWFdsM24zZThpdURfbFhQNUhNN2Q0Zlh1R2d3QUxfVVBkRkpqT0poaGo4Mm5uaGZzcXh6TmM4Tm1pM0l4NWhxR3V1cERIdmk2bnYzTVQtNWQw?oc=5",
-     "source": "鏡週刊Mirror Media",
+     "title": "瑞銀：澳門博彩過去六日博彩收入仍偏淡靜首選金沙中國(01928)及美高梅中國(02282) 作者智通財經",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MWUtDZFFkYWFlT0hKUU43Nl91MGVqNFNxQi1SY0x6YmhxWFMxNmpmMEVSZWhUeDZ4RkdzM3ZCYmZxZW1uZVRnLUJwa0dIVl9QUUVocXEwTHdGM2s3d0hMbHB4VEt2YjE4MThBMWNwQ00?oc=5",
+     "source": "Investing.com 香港 - 股市報價& 財經新聞",
      "lang": "zh",
-     "date": "2026-12-07T23:47:00Z"
+     "date": "2026-12-08T13:12:16Z"
     },
     {
-     "title": "Wrapped Sands China Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1TGpKTzBYM1hXZ0RxNU5wYU5jdnFVbWdBTDlkV0VFS2RKV09sMXcyNF9Rc1hnRFJ0MzIxazlOeFd4RlFEQUhnTEZQWHV3eEF6Tm1TLW1KTGNIY253dFZpU3gtWVU1Z1BDUGFmV0ZXTUpWaUVmUjBvUUNn?oc=5",
-     "source": "CryptoRank",
-     "lang": "en",
-     "date": "2026-12-07T05:57:26Z"
-    },
-    {
-     "title": "金沙中國首度榮登「大中華區Best Workplaces™️」榜單",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsREVkUXRiY093cWthcUR6MUNMa2w5MmRMcGNwUnpST2JfTTQ2eDhZNU9WY3JFM2VwVkU0RXF1ZDV0OFdNaTBTNTJybmdoektJWl9B?oc=5",
-     "source": "力報",
+     "title": "花旗：澳門博彩業11月市佔率料銀河娛樂(00027)成最大贏家金沙中國(01928)流失最多份額作者智通財經",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaOGMyTnE3WUhIZjVEWE8yOExTWEVFMnJLZVhnd1EwOGtMOTRvNDZQeG5ianJSbFRrX1B2bXFseFM0S3pOZzkzMXM2SDZFbW83bE9VQmxTbTFSZlFJYmpkSUkxQmFXZDJVRHJid2dHWS0?oc=5",
+     "source": "Investing.com 香港 - 股市報價& 財經新聞",
      "lang": "zh",
-     "date": "2026-12-07T05:25:50Z"
+     "date": "2026-12-08T13:12:16Z"
     },
     {
-     "title": "Gold jewellery among key drivers this year for Sands China’s Cotai malls biz: operator",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMTZoaXdzeHJES1dKaC1KVlgtcTM3dkhINUJQNnVOMTl0TVJSOGZValdPSG5QSzhXU2M3NjFieFJEN2kwWl83X3BPaW9zY2EtOEp4SnhnYWxtS2JfTm1pcV9FUlBXOTZpRV9LSC04NVBZTzJtNnY3eVotNFFWaDAzQmdZdHVsRVhfc0FsOVhiR1NVS3hfbkYxVWJZeDMzaWlBZTAwdW9HMzhRbUJI?oc=5",
-     "source": "GGRAsia",
-     "lang": "en",
-     "date": "2026-12-07T04:15:50Z"
-    },
-    {
-     "title": "大行評級｜大摩：下調金沙中國目標價至18港元 維持“與大市同步”評級",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JSTVXYkdSMFRLTWFyRTYxcldhWGctS0drallBWGZJOUhTQjV1QVVIb1BWemtSd2wxZ1dUQ2tHeE9GTmlUVl83UUxHdERxR3Jqb3VaamNWS25sZlRNX1JPUWxDN1hOSkFNSGc?oc=5",
+     "title": "大行評級｜瑞銀：澳門博彩板塊中偏好金沙中國及美高梅中國，列首選股，評級“買入”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRc0RWM016X2RINnRjZ3c2dUlyZ1B1cEFnX0FXXzNnZXJfWTJ3cHNZQVRXa2pnWnYtd0hKZEQwYzZZQTlMYmgxTDUxRkFiWkVSSFA0dVRoM20talFKX0R2cEloYkdQNjZINWc?oc=5",
      "source": "TradingView",
      "lang": "zh",
-     "date": "2026-12-07T03:00:35Z"
+     "date": "2026-12-08T07:52:41Z"
     },
     {
-     "title": "今年訪澳門旅客突破4,000萬人次創歷史新高財經新聞Financial News",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHlzanF4VzFrcHR5SjM1WmliMFE1eGpDM21QOWZhdm91dU1vRVFFV1N0N29DQXlCRWpoRmlGRVd0OHdxbEQ4MDZfU3YxaWxfY2xscTZwUlN2ZS1sSUlYSmlvMU12UTFsXzItdnFqWTlTdmZjdG5PekFNWXU1elp5LWhhRGsxUQ?oc=5",
+     "title": "Sands China Earns Spot on ‘Best Workplaces in Greater China’ List",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV19HbHdPLXZ3aFpuZVFUZXl2a21Ca05COXlhTHphWjl2bUMwTHN2YVJoSWExb1MzQ2tEc3ZlSElaazFLWGp0S3cwM3BtS3VKTDBJd2JsWG1rcm1oQkJZbHdIeDZTeks5MEYzOUpLZzNJRUg1aEJpYU5WcWpyZFlYVXQ3YkFrNFJVYzRXQkpGVXlfWUxJQUNidmhncmRRZ3pfQllhelBMdF9fVXQxcU1r?oc=5",
+     "source": "Plataforma Media",
+     "lang": "en",
+     "date": "2026-12-08T06:50:56Z"
+    },
+    {
+     "title": "UBS: Macau GGR Remains Relatively Weak Over Past 6 Days; Top Picks SANDS CHINA LTD (01928.HK) and MGM CHINA (02282.HK)",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYmFnOURETmc4VGhCcTB4NHZGRVNaWWxWSE9qMXJXNFZTQ1k1Znlvb2xEbnFGendORFQ4UXEybm1MYU9hLUFrZUk5QkI0QnhpZUE0RVA2eDVsd2J2anBUUXpZbjNfSm5IMGcwVWRZaWxacmI1dVc3V0o1bFIzMFpsVUxPSDMwQQ?oc=5",
+     "source": "AAstocks",
+     "lang": "en",
+     "date": "2026-12-08T04:41:00Z"
+    },
+    {
+     "title": "《大行》瑞銀：澳門博彩過去六日賭收仍偏淡靜 首選金沙中國(01928.HK)及美高梅中國(02282.HK)",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNENnbGlLWnZBZzRYZkN1ZFRuNUlYalhiM052aHZHT2JqYUVIdy1zM0Zodnk2a0VtSVFiX3I1djI0UGNKTDBzWnNRdklnYkdHcDZabkJnOUhFaHNtVFRKdUtKRi0tSk9JYUVLdnVVeXpEb3BmUXk3YVdDZ2VDN3JYRVVEV1J1Nk9aYVFF?oc=5",
      "source": "AAstocks",
      "lang": "zh",
-     "date": "2026-12-07T02:30:00Z"
+     "date": "2026-12-08T04:41:00Z"
     },
     {
-     "title": "Anson Lo化身李英俊 2027年2月澳門倫敦人開騷 情人節限定！",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0V0hWa1BDakMzZjJDY1dGOTF0Y2xYNWxRWDdKdlRZSjB6dldabnhHOEc1cHliSTl5RG82UG1rNXl4azBUc29qNDllb0wzakVRTFNnTS1yRkVxYjU1SkpKcw?oc=5",
-     "source": "力報",
-     "lang": "zh",
-     "date": "2026-12-07T01:02:22Z"
-    },
-    {
-     "title": "Sands China recognized for employee health and well-being strategy",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd25yR2RoMURhNmp4YWh1b1dCbE5iaVFPbXVtNU10SkZDZ0JmeWtxV0Zob2oxSlBLUlRCM1I0dmJpcUxWWVZXRk1aRi1JTVZnSkhqdVFFSmdEdDdTeGRyanMxcVZJNDJzbXBEbFpuWEFOS09JZ0k1a0k4YjRGa3NoSE11Tlc5UFlqSVZwdC1EdVUyemJmUV9xNThnOF9CY3lGOV9ySw?oc=5",
-     "source": "macau daily times 澳門每日時報",
+     "title": "Citi Expects GALAXY ENT (00027.HK) to Be Biggest Winner in Macau Gaming Market Share in Nov; SANDS CHINA LTD (01928.HK) Loses Most ShareFinancial News",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU0N6enhza25OVUxBYWk3WW1GOXRua0ZTU0JGVERVX3VFRzJxNV8tMnplU1hfZ2JDNnRNWWZCV2NaMEplMTRWcVRsTldwTWcxcmpuNTFLVUNWOHdFZ1ZXZXRKd1dfaDZlRm1kRDBqZ2JUQ1JybUdfNTdIZWktNWZ0VHQzcDVZUQ?oc=5",
+     "source": "AAstocks",
      "lang": "en",
-     "date": "2026-12-07T00:26:19Z"
+     "date": "2026-12-08T04:13:00Z"
     },
     {
-     "title": "929中葡雙創賽總決賽移師AIE舉辦 陳祖榮：發揮澳門中葡科技交流樞紐作用",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QXzdDZXZwMEtTZnlabDhrdGdUb3ZXWWQyZzN1NE5QUVJIdW55cHh5Y3BlYVF0UFpyakwxWE9pcXlCNFdTdUVmYVpydFIwTGxHR0lz?oc=5",
-     "source": "力報",
+     "title": "《大行》花旗：澳門博彩業11月市佔率料銀娛(00027.HK)成最大贏家 金沙中國(01928.HK)流失最多份額",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDJwem5EaUl5NHBISkhfUHRKNm1WcEdQX2t4ZXlrRUZaTzdsOUZpTnlHWEtPM1FKaGRaME4xSU1Bc2JpRjdySFZHU0xFR2c2TXc4S09zT01wQklweHZ2dl9LdkFfcTBEaTAxQkdGMVVmMVU3eEk4aHo1bF9YUXlqbXBzZng3UQ?oc=5",
+     "source": "AAstocks",
      "lang": "zh",
-     "date": "2026-12-06T23:05:08Z"
+     "date": "2026-12-08T04:13:00Z"
     },
     {
-     "title": "金沙中國登大中華最佳職場榜",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10MDhvb25tSHRoamluWW45c3JHUWI0VEIySnBxVDdtOTVGZ1NUS2F4RUtSeTJ0UmdPZi1Qd1JvVHh0NUtlN1BuV1RMejZISDBBNjlNWVByeWF4TnRNMXgzVnpxZFZRT3Jm?oc=5",
-     "source": "澳門日報",
+     "title": "《大行》花旗：澳門博彩業11月市佔率料銀娛(00027.HK)成最大贏家 金沙中國(01928.HK)流失最多份額",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdC0wck1ZdGpGNTVQdy1YR2Z3NDE3NzVxVnJvM2hUaTUwelp4OWFUWkRIZDdIQlJBSlgwNDJoamhXdEo0U2RFdVpkWXpjdXhDdGcwLVk1dE5KYXF1UFczamZmZTZUN0NpM0MwTnVXMy0ybVRZbHAwZ1hXYl9kUERTM2o1ZTBqZw?oc=5",
+     "source": "AAstocks",
      "lang": "zh",
-     "date": "2026-12-06T19:07:36Z"
+     "date": "2026-12-08T04:13:00Z"
+    },
+    {
+     "title": "《大行》花旗維持澳門12月賭收預測按年跌2%不變",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RblJPZWhIOFI5d0loRktscjgwaU5faFZoLVpSU0J0dXJqbmdNQ2Q4Y0E1OGRweEdqSXEzMHZMNkNWR2hrdXRQSXFaLTliX2hfaFpiVDdiU2JnWWlHTFQwN0dPblBKbXlDOXhROGo0NFo?oc=5",
+     "source": "AAstocks",
+     "lang": "zh",
+     "date": "2026-12-08T03:16:00Z"
     }
    ]
   },
@@ -659,11 +659,11 @@
     ],
     [
      "2026-12-02",
-     4
+     5
     ],
     [
      "2026-12-03",
-     4
+     5
     ],
     [
      "2026-12-04",
@@ -683,13 +683,13 @@
     ],
     [
      "2026-12-08",
-     0
+     1
     ]
    ],
-   "total": 279,
+   "total": 282,
    "by_lang": {
-    "en": 132,
-    "zh": 147
+    "zh": 149,
+    "en": 133
    },
    "publishers": [
     [
@@ -710,7 +710,7 @@
     ],
     [
      "澳門會展經濟報",
-     7
+     8
     ],
     [
      "GGRAsia",
@@ -734,6 +734,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "一生必朝聖的水上傳奇！澳門新濠天地《水舞間》這樣看最享受",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VX2JpZzVtOFFNamNpMngyOU90V2NxZjdzRE5Hc1BWR08wUnFiODRUdkJ6ZkFQbkZRbnpnNVM2dHhFVDQ1c0VqdWpZT2tsa1Bf?oc=5",
+     "source": "自由時報",
+     "lang": "zh",
+     "date": "2026-12-08T08:00:00Z"
+    },
     {
      "title": "Melco Resorts and Entertainment Ltd (MAS.MU) Seasonal Returns Chart - Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42WjdxQ0NxOTZiUTFEZU5Kc2lDMVNWVG1LOVRTQ3lYcmxjdU16V2g4TE5BYV9hd2Z5Z1BGRE5uQ2hVRXdIY2JSWUcxMTVuNGRfTXoxWGQzQ0xlY2N0MVVZaDhiaG0?oc=5",
@@ -796,13 +803,6 @@
      "source": "LINE TODAY",
      "lang": "zh",
      "date": "2026-12-04T18:06:25Z"
-    },
-    {
-     "title": "新濠博亞第三季淨收入3.4萬美元",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLTI4dGxmSThaM0NtRWhEeV9SUDJOZF83bnlmWFJsNktRSC1sYUNLeVBSOWFrMzFSR2pKOHJKbWdhSlZPQVppOVFlS05iVzZmdFFWUVZsMDEyUk5lM1JKeGRlWUNJSTFNRDRPZW1qQ0djY0VXRXlLZjJpZENFSFJ0aVdENDZLVWNS?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-04T08:00:00Z"
     }
    ]
   },
@@ -926,7 +926,7 @@
     ],
     [
      "2026-12-02",
-     23
+     24
     ],
     [
      "2026-12-03",
@@ -946,29 +946,33 @@
     ],
     [
      "2026-12-07",
-     7
+     10
     ],
     [
      "2026-12-08",
-     1
+     10
     ]
    ],
-   "total": 240,
+   "total": 253,
    "by_lang": {
-    "en": 125,
-    "zh": 115
+    "zh": 125,
+    "en": 128
    },
    "publishers": [
     [
      "TradingView",
-     41
+     43
     ],
     [
-     "macau daily times 澳門每日時報",
-     12
+     "AAstocks",
+     19
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
+     14
+    ],
+    [
+     "macau daily times 澳門每日時報",
      12
     ],
     [
@@ -976,16 +980,12 @@
      12
     ],
     [
-     "AAstocks",
-     11
-    ],
-    [
      "澳門力報",
      11
     ],
     [
      "澳門會展經濟報",
-     8
+     9
     ],
     [
      "GGRAsia",
@@ -1002,74 +1002,74 @@
    ],
    "articles": [
     {
+     "title": "瑞銀：澳門博彩過去六日博彩收入仍偏淡靜首選金沙中國(01928)及美高梅中國(02282) 作者智通財經",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MWUtDZFFkYWFlT0hKUU43Nl91MGVqNFNxQi1SY0x6YmhxWFMxNmpmMEVSZWhUeDZ4RkdzM3ZCYmZxZW1uZVRnLUJwa0dIVl9QUUVocXEwTHdGM2s3d0hMbHB4VEt2YjE4MThBMWNwQ00?oc=5",
+     "source": "Investing.com 香港 - 股市報價& 財經新聞",
+     "lang": "zh",
+     "date": "2026-12-08T13:12:16Z"
+    },
+    {
+     "title": "美高梅中國(02282)12月8日斥資529.35萬港元回購55萬股 作者 智通財經",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSjNRS0JkQlFnekhPZC1WVTJzV1hfamFIRXZOYjlUMTZSSVNKbUNsMDE2TExqS3RvcDhhaTh6T1FFSkNnNjBpVjFaWkJrOFBhNjFqTExoQk9UXzcxd2NGZXVUdzhMcnlGX2J2VHd4OXY?oc=5",
+     "source": "Investing.com 香港 - 股市報價& 財經新聞",
+     "lang": "zh",
+     "date": "2026-12-08T10:31:36Z"
+    },
+    {
+     "title": "大行評級｜瑞銀：澳門博彩板塊中偏好金沙中國及美高梅中國，列首選股，評級“買入”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRc0RWM016X2RINnRjZ3c2dUlyZ1B1cEFnX0FXXzNnZXJfWTJ3cHNZQVRXa2pnWnYtd0hKZEQwYzZZQTlMYmgxTDUxRkFiWkVSSFA0dVRoM20talFKX0R2cEloYkdQNjZINWc?oc=5",
+     "source": "TradingView",
+     "lang": "zh",
+     "date": "2026-12-08T07:52:41Z"
+    },
+    {
+     "title": "美高梅夢幻光影點亮佳節時光",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TZG0tNUpqb3Z5V21vck95M19RWmFqSDdZM3JDYldCYlN6V1hWWS1jRXhETnU1UkNnUDVySkJCRmgxbkpweC1IYno1LXBtaGdNT21LTjVaN2VZZHR4?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-12-08T07:52:19Z"
+    },
+    {
+     "title": "UBS: Macau GGR Remains Relatively Weak Over Past 6 Days; Top Picks SANDS CHINA LTD (01928.HK) and MGM CHINA (02282.HK)",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYmFnOURETmc4VGhCcTB4NHZGRVNaWWxWSE9qMXJXNFZTQ1k1Znlvb2xEbnFGendORFQ4UXEybm1MYU9hLUFrZUk5QkI0QnhpZUE0RVA2eDVsd2J2anBUUXpZbjNfSm5IMGcwVWRZaWxacmI1dVc3V0o1bFIzMFpsVUxPSDMwQQ?oc=5",
+     "source": "AAstocks",
+     "lang": "en",
+     "date": "2026-12-08T04:41:00Z"
+    },
+    {
+     "title": "《大行》瑞銀：澳門博彩過去六日賭收仍偏淡靜 首選金沙中國(01928.HK)及美高梅中國(02282.HK)",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNENnbGlLWnZBZzRYZkN1ZFRuNUlYalhiM052aHZHT2JqYUVIdy1zM0Zodnk2a0VtSVFiX3I1djI0UGNKTDBzWnNRdklnYkdHcDZabkJnOUhFaHNtVFRKdUtKRi0tSk9JYUVLdnVVeXpEb3BmUXk3YVdDZ2VDN3JYRVVEV1J1Nk9aYVFF?oc=5",
+     "source": "AAstocks",
+     "lang": "zh",
+     "date": "2026-12-08T04:41:00Z"
+    },
+    {
+     "title": "Citi Expects GALAXY ENT (00027.HK) to Be Biggest Winner in Macau Gaming Market Share in Nov; SANDS CHINA LTD (01928.HK) Loses Most ShareFinancial News",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU0N6enhza25OVUxBYWk3WW1GOXRua0ZTU0JGVERVX3VFRzJxNV8tMnplU1hfZ2JDNnRNWWZCV2NaMEplMTRWcVRsTldwTWcxcmpuNTFLVUNWOHdFZ1ZXZXRKd1dfaDZlRm1kRDBqZ2JUQ1JybUdfNTdIZWktNWZ0VHQzcDVZUQ?oc=5",
+     "source": "AAstocks",
+     "lang": "en",
+     "date": "2026-12-08T04:13:00Z"
+    },
+    {
+     "title": "《大行》花旗：澳門博彩業11月市佔率料銀娛(00027.HK)成最大贏家金沙中國(01928.HK)流失最多份額",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBQkc0YkxBcEZqOGd0T3VXcmFwMEF5LXQ2T243elNTenZrTFNVb21pMTJabXZDbm81MEpBNWFCZnVsRnYxRmZOSFctOFNpUF96NzBBWklKVk1yVFdDT3BPVEQ4YWxkeDVGZ05mTjUwSUM?oc=5",
+     "source": "AAstocks",
+     "lang": "zh",
+     "date": "2026-12-08T04:13:00Z"
+    },
+    {
+     "title": "《大行》花旗：澳門博彩業11月市佔率料銀娛(00027.HK)成最大贏家 金沙中國(01928.HK)流失最多份額",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDJwem5EaUl5NHBISkhfUHRKNm1WcEdQX2t4ZXlrRUZaTzdsOUZpTnlHWEtPM1FKaGRaME4xSU1Bc2JpRjdySFZHU0xFR2c2TXc4S09zT01wQklweHZ2dl9LdkFfcTBEaTAxQkdGMVVmMVU3eEk4aHo1bF9YUXlqbXBzZng3UQ?oc=5",
+     "source": "AAstocks",
+     "lang": "zh",
+     "date": "2026-12-08T04:13:00Z"
+    },
+    {
      "title": "MGM Chef Nic festival draws 10,000 visitors to Macau",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdklwSHc2Z0s1eWRNUGlsQ2ZZNWxQSmVRZDVFaDYyTDZ3aWd6bkZ0MUU0MEJQd2otY1ctYnFEOGw3R2lhWGpLZm1kckd5c053WTNEOUFqWUhORjQ5cVdnZDRzMWpISEZTSGthdFZGNnJvVnN6WUxRdXBMT0RCbzQ5bjItT2FHMHBXWVZJcHZGbHA?oc=5",
      "source": "macau daily times 澳門每日時報",
      "lang": "en",
      "date": "2026-12-08T00:21:36Z"
-    },
-    {
-     "title": "美高梅中國(02282)12月7日斥資約445.99萬港元回購47.2萬股 作者 智通財經",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtd1NFSGFtamZnSzJqa1h1cDc3d1VwZDA4bnFYaG5XX2hBOTJid1Jvc1YyVTVNTXE1YjB4dlluejFFWFFTYkJLdldvRkNlQktfeHdPQXBVYzNCdnc3VndZMERkaUdlNHcwWW1NOGJSRmg?oc=5",
-     "source": "Investing.com 香港 - 股市報價& 財經新聞",
-     "lang": "zh",
-     "date": "2026-12-07T10:50:17Z"
-    },
-    {
-     "title": "「美獅鋒味搖滾美食節2026」圓滿落幕",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qNGRzTmJwRm5LY2s5U3RYT1ZmRjA5TTBrNXBNdU1XMHZ1ZHVBLV8tenVrdlljSkxwLXFUOGZjYmZqLVgzakFLbDlVclY4SkJ1YURkd0U3QzNsZVVXVHpKNw?oc=5",
-     "source": "力報",
-     "lang": "zh",
-     "date": "2026-12-07T10:20:22Z"
-    },
-    {
-     "title": "謝霆鋒澳門鋒味搖滾美食節 2026｜告五人、衛蘭與實景相",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbWlKS0FYSGRTTzd4Mmt1R0NhbHhza1pYQ2VpVTg3OXUzWFBRU2NabGlSNm80VWF5SjQtd1BDbWY4MDR2a19UTEs2VnZOYTR2cElCRGJJbW9xWFRGTVJGRHFsMmlrSmRJbFRpcHVUdUdSV1hSWk90eVBjaUZmdmJOSHc4RQ?oc=5",
-     "source": "KONGGOK",
-     "lang": "zh",
-     "date": "2026-12-07T10:06:34Z"
-    },
-    {
-     "title": "美高梅中國(02282.HK)周一回購47.2萬股 涉446萬元",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vYjZOWUxKdmNkeXVBbjBxY3FDalYtcDNSVVJNaWliZThqcTZqTkJacjl3YjlibUJUUzJCVjcyV3QyS2pobmhRQmN6WmtqeUNQTFJmQThkMWM4UGVvSXF6LXlCMXl2aFJwT1ZZQW44bDU?oc=5",
-     "source": "AAstocks",
-     "lang": "zh",
-     "date": "2026-12-07T09:51:00Z"
-    },
-    {
-     "title": "美高梅中國(02282.HK)周一回購47.2萬股 涉446萬元",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzdUYmlIdXluX2NwMjl3Z3FkMDluUktnMGk3TE5yRzVEX0ZSbmhJSjExQi1ubjU5blNod3VxcVFaZDFxMzlnbklGOEdYVDdDYmdiNXJyYTJxQUpwRFRBcjQ0N08xOW9qT1M0VTV3clktMkVDV2RpT3hpOXZMLVFXbVcwTQ?oc=5",
-     "source": "AAstocks",
-     "lang": "zh",
-     "date": "2026-12-07T09:51:00Z"
-    },
-    {
-     "title": "美高梅中國(02282.HK)12月7日耗資446萬港元回購47.2萬股",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxRl9LUEN3MWMySllwbFRJQUFnRU1vUWszQWRUcFRxTzJvbXg4a3BmU1VlLWZBbFEzZTJqejF0MUFmVTZ5Uk9GSVBndkoxeEdYVExCZ05Jb01FcHg3dmxGb2lUdUdad3RNeHdj?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-07T09:47:39Z"
-    },
-    {
-     "title": "美高梅中國(02282.HK)上周三回購35萬股 涉360萬元",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRTlOemNkWFNOb1Bsb0dmXzVJMVhiSXl4T2xrcWNOYkxDU0VKZjJFajJWcWZseGl3c2t2VDdGXzAxei1Yd1dEX1dRMTRTb0tHNHdPLTl0VE1kbkhBVDlwaDNTMXd0M0hGS19pcHhJX204YWRza3ZOWGhZZGlPMTZEdDhMaw?oc=5",
-     "source": "AAstocks",
-     "lang": "zh",
-     "date": "2026-12-07T09:45:00Z"
-    },
-    {
-     "title": "MGM China cuts 2027 branding fee cap by 16.6% to US$157 million",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWFpGZVlMbXIxRW1WWUpHQ1J3NVBCVDlQV2xZNm1JVXJYWVo3LUh5akt4a2Q0bGpFbm5fa3dUbHBWNllFdEI2NHdFUzZqOVFzeGxYemhxNzc4bTFlUXItRlN3M1V3QjNmV1lnRUI0d0FsTEx2blBKZ1ZnYTNkeksxdWYwUWszX1EtQjNQOFUyMFFfalptU0dKN3dQTkxicndPbGpsM09nYw?oc=5",
-     "source": "Asia Gaming Brief",
-     "lang": "en",
-     "date": "2026-12-05T01:00:00Z"
-    },
-    {
-     "title": "美高梅中國(02282)出現大手賣出79.32萬股，成交價$10.01，涉資793.993萬",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhTm9PVW5nc0dtMnFoVjhta3B0eU1WY0p2YzA5VG1WVUl4UE12NkRmWEpWSVg4N294RlYzcDdwRW5qbHVadXlacE9SZEY2LUV0dWwtRUpicWdvbnZzNTRWY2R4bVBTY09CSk94Z3l1MndDcEE?oc=5",
-     "source": "AAstocks",
-     "lang": "zh",
-     "date": "2026-12-04T08:28:49Z"
     }
    ]
   },
@@ -1205,7 +1205,7 @@
     ],
     [
      "2026-12-05",
-     2
+     3
     ],
     [
      "2026-12-06",
@@ -1213,17 +1213,17 @@
     ],
     [
      "2026-12-07",
-     3
+     4
     ],
     [
      "2026-12-08",
-     0
+     1
     ]
    ],
-   "total": 244,
+   "total": 247,
    "by_lang": {
-    "en": 117,
-    "zh": 127
+    "en": 118,
+    "zh": 129
    },
    "publishers": [
     [
@@ -1232,7 +1232,7 @@
     ],
     [
      "TDM",
-     19
+     20
     ],
     [
      "澳門日報",
@@ -1269,6 +1269,13 @@
    ],
    "articles": [
     {
+     "title": "Macau Breaks Visitor Record But Casino Revenue Remains Stagnant",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFBuaUxFTFdfNzZrSW5YS0Z5blEtYVRoaE5KQXhTZ2p2UWRuRnpuUUFZVWdkUGFLUm1pVW9yYmpvQm1JaGN4eVZIX1ZzWjJOeXNZblJWRTgzNzktOXBNMG4xM1hQck1haExHWk1WVXFHZHZpRm9QMkVNeVZGSXUtSVVueTFILW1ZZUFkTlczYmNhWXM2Rzc3TVRwdk9HQmc?oc=5",
+     "source": "Gambling News",
+     "lang": "en",
+     "date": "2026-12-08T15:36:00Z"
+    },
+    {
      "title": "Hunter Street Hospitality opens Shokunin in Southbank",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDJFaThYM0pQSE9DX3c0NEZIbi1heWNvUVQtZHRldDZadXdROVNGdkRPcGpRbHlZT0ZTU3J4SENVR29ZVHRFc0h3eUs1VVBxdG9XMDRwY2ozS0FoNWt6SzRiSU1wNGFHQUs2NUxRenNYbG9wYXB5TENnZHdrRVB3dk04VUcxUGJiNDFQanNaS0lFWU9VVW8zWA?oc=5",
      "source": "hospitality | Magazine",
@@ -1281,6 +1288,13 @@
      "source": "Moomoo",
      "lang": "en",
      "date": "2026-12-07T07:52:48Z"
+    },
+    {
+     "title": "TRAVEL｜永利璀璨冬日節慶體驗 星級美饌水療節慶市集",
+     "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOdW4wa0doRjRGTWdub2lnMmJ3QlJKNXlKVzQxdUQ2NU11T0VNUEpoS2pycWN1LUY3RExWUWJiMmRNbUc2NmI1RzFnQTJDYVBYSFZTMmhyWVlJUldxdzJkTHhLcjhIalRoZ1hMdHVMRnZHb0xFMVN4Vjd3VGZtWWYyaE5UVk9XMDNkWmE0UVk5M09yWmtzLTN6Njc4dFpFbU12MFc4MU5pN2JsVnNRSDdlTWJuX19CZzdtaVpDdlI2dlhkM1FXZmVlc0w3Q3VrS3hjTzU5WDF1ZjFZbkd6Uk5NT0NOaDNMTHZpRWpubElKQWxWa3BvSUh5NWlLMmtGS2ZjdlB1LU9xaUFFM2VkN183TWQ1eUF4bE1laVh3WEtsQ2ZoNUlZeWNKWjJtb1BWaFdVZVZEdzQ2dlJCcGhvVy1PSjJsNWt3X2VacU80LVdyeHEzNFB4cEI0Q0VIVk4tWElIMkZiVFp0M3A1S0F1QVE?oc=5",
+     "source": "香港經濟日報HKET",
+     "lang": "zh",
+     "date": "2026-12-07T07:19:24Z"
     },
     {
      "title": "Wynn Macau Ltd donates US$97k to Tung Sin Tong in 21st year of support",
@@ -1304,6 +1318,13 @@
      "date": "2026-12-06T05:26:50Z"
     },
     {
+     "title": "永利澳門第三季業務經營收入1.08億美元",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UbFlhTHZnVVBEc1BjRE5jV2RxLTRUaklUSU1fejJYTTdWTUotTTJadzJuS21ULVpOWk9BeHE0TTZJQk8tTlVuM3F3cXVRM05TcFVRWm1SWmpIdw?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-05T22:02:29Z"
+    },
+    {
      "title": "Wynn Resorts, Limited (WYNN) stock price, news, quote and history",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nUDdzdkwzanNrOVlsWnVDSzhPeTJNZ21nWFN2ZGtEODVZZzBOZVY0Q0JycDlwQlRzZk1ta1RDM0U1dm5VSWFJay1GQ1pYU1Rta1E?oc=5",
      "source": "Yahoo Finance Singapore",
@@ -1316,27 +1337,6 @@
      "source": "Yahoo Finance Australia",
      "lang": "en",
      "date": "2026-12-05T09:51:06Z"
-    },
-    {
-     "title": "永利連續二十一年支持同善堂「沿門勸捐」籌款活動",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZm5nRjBqY1J1ODkwdkstUUNJS3VON0xvbVZnSEtNcUltdkVJNGJVT1RNbzFfaWFrMS05RDVWak9DWmJWVnJfem1UanRtS0ZlVkFGcnlnR0R0N0tqYVI5YTR3M29zVTdCRUlnbzlwN0ZOXzRUajJLNTVrUkJ6QmFKN3N5QWRWRjNiWFRrZmFHa3NJdW1oQUJDQmhSY1NMNGVodTlPVmRRSWliT2ZVTHJSN3JGSGNBejRkdU9tNFNNWWp6ZENmMVQ3cXZGXzFPM1RYaktsSTdNT2dPbzQ0T0Fac21sLTJsVE02b2JDRmN1ZE93ZUZBcHh1Tk1aNFVPb2VMWE91MXJEZHI?oc=5",
-     "source": "Wynn Newsroom",
-     "lang": "zh",
-     "date": "2026-12-04T20:28:29Z"
-    },
-    {
-     "title": "永利連續二十一年支持同善堂沿門勸捐籌款活動",
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQcDhHRGE5ZFJpVUJSY3R6Qk9LQjVjVjhuMlV2ZVNLaUlWM215RnEzVGVzZHNyY2x2emtEZ3JzU0RENE1kdnluS2FlbndIeVNQdHZ1dTF4SXhuWGhoMEZpYmNSNUFfMjRLSjJkUDhiZTJiOGJMMmstWVVLV2lJY05NTHVnWUJUdnV3dV9Ba0kydG04MU1HTnN0OEUwOHBocWdpUjV0RTdGU2xWdEUtMU5qbUNpdUQ0dnhLMnowdkFvc0huM0Y2bmdHSUdseXRVZkJjbmhQMC01ZlZBYUpqb0xaWk5ZWURZRUdQWUt3RWtiZU9zZk43cHhpZXJUMjI4OWllTEp1eUxwTy1WdVdia0V4QVl3NEpIc1pDMjg1UDFFS3lCczhXeDhOd0F1UkttV3VVV3VRTG9RQ012WWJCSHU3WnhKdEhmZ2JT?oc=5",
-     "source": "新華澳報",
-     "lang": "zh",
-     "date": "2026-12-04T18:47:39Z"
-    },
-    {
-     "title": "Wynn Supports Tung Sin Tong's Annual Fundraising Campaign for the 21st Consecutive Year",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxObVMxTWM0Y1g5RWxyTzdnRzhoUTlmUzVLUXRlcTk0dFRmaGhLVV9jMU1mOEFkSFZBQTF1c1hfU29CcWFMVVNNZE8yM1I5Mmc0RDhjVld1dHQxT2dEaDNva21qa1NHZEdhYnIzS1hwSmoxQlo0SUFYWXNPUUo0UGxSUkY2bjE2Y0xoZkFGNlR2WEZya0Y0NWZWRFdEN2U4elVVdUZhR1ltYzZuNlpYdmFnamJSQVlSbVBMSXBWS01DZXZ4Sm81OTF6TmFGeExOb1FWSEItOUowcTVhV1RkbEZVNG1yNlA2dkVqajB1T0I5Q3ljamd6MFh2MnN3LUdPei13RVo2VXhraUFHSHgwNGhPVzlpQWdXbHM5WF9TMUdR?oc=5",
-     "source": "Wynn Newsroom",
-     "lang": "en",
-     "date": "2026-12-04T16:47:32Z"
     }
    ]
   },
@@ -1460,7 +1460,7 @@
     ],
     [
      "2026-12-02",
-     4
+     9
     ],
     [
      "2026-12-03",
@@ -1468,42 +1468,42 @@
     ],
     [
      "2026-12-04",
-     7
+     8
     ],
     [
      "2026-12-05",
-     0
-    ],
-    [
-     "2026-12-06",
      1
     ],
     [
+     "2026-12-06",
+     3
+    ],
+    [
      "2026-12-07",
-     0
+     2
     ],
     [
      "2026-12-08",
      0
     ]
    ],
-   "total": 151,
+   "total": 162,
    "by_lang": {
-    "en": 64,
-    "zh": 87
+    "en": 69,
+    "zh": 93
    },
    "publishers": [
     [
      "TradingView",
-     20
+     21
+    ],
+    [
+     "TDM",
+     16
     ],
     [
      "澳門日報",
      14
-    ],
-    [
-     "TDM",
-     12
     ],
     [
      "GGRAsia",
@@ -1518,6 +1518,10 @@
      6
     ],
     [
+     "澳門力報",
+     5
+    ],
+    [
      "IAG – Inside Asian Gaming",
      5
     ],
@@ -1526,21 +1530,52 @@
      4
     ],
     [
-     "華僑報",
-     4
-    ],
-    [
-     "澳門力報",
+     "Moomoo",
      4
     ]
    ],
    "articles": [
+    {
+     "title": "SJM Lifts 2027 Hotel Payment Cap for Parent STDM by 40.5%, Citing Lisboa Renovations",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUR2V3FDNHBkR2ktOFAxT2poc3lva3FYM2xPcHZGTThfbnpjbmUtU2pJLU1WRm1rbXA1bmQyUnBnd0hFS2N1RXRZek1MYUFyLV9Fb2UwYzlYV0RyUVREeDVvckZzemNYdTlaa0xzZmZqWjRmWDVqTVBwSlVYY01aeEgzd3M1Umg2dmVUTGFTTUx2Z0RfeVZrVGE4ZXdkNEdNS0JveXdqcnNYYmNISlFuRDBB?oc=5",
+     "source": "iGamingToday.com",
+     "lang": "en",
+     "date": "2026-12-07T23:01:15Z"
+    },
+    {
+     "title": "SJM Holdings Ltd (STU:3MG) Stock Price, Trades & News",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pU2s3cGNhMEdlVUthU2pCblNzMElJZ2VMblJ2OE1SQk1qQVhrdmt0TnlwQ0lxTzNuU2VLS2lTcUVUWHoyd0ViMFNQVlFHWHViMlowNWYwRTBQNWc?oc=5",
+     "source": "GuruFocus",
+     "lang": "en",
+     "date": "2026-12-07T08:00:00Z"
+    },
+    {
+     "title": "國際年度威士忌盛事圓滿舉行 Whisky Live & Fine Spirits Macau 2026",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIeENGWnBycEVicFdmd3FZNEU2aFAtVnpYblo5TkRyN0o3TDhiVW14M0xBVFJCSWpsQVcwNUR1NGdKRHJHb2FUVk9vbzJtbTc4QWF6VHFtRlByam5KaHowVg?oc=5",
+     "source": "澳門力報",
+     "lang": "zh",
+     "date": "2026-12-06T20:06:15Z"
+    },
+    {
+     "title": "澳博控股第3季虧損3.97億港元",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWjYzekhQa2dGaTRqLTlDMEZXRHhFQWNRVURTcXREai1tQmxnZUMzQU1hTWFnT3FyODhYZThVeVNsQ1ZEckdsNFFQUEo0LTJhOW9zdk92X1luVWxBQ19HekRTSHJmZFREbTdOTXhIS19aejA5T0R4MzdKbndCeVdqU0YyS0swLWg0RmZ4UGdlNktlMDEwZHVhbnR3?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-06T07:36:03Z"
+    },
     {
      "title": "SJM renews STDM services agreement with hotel accommodation cap rising to over US$30 million by 2029",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTFk5UnAySkRGbFJQa1Z6QWpoT2hNRlZCQVVlOU45X1J5aEdXa2ZuX2xWelozQkpBWEpBd09EOWFUdXNUM1FNZGJJa1FBNS1oSWdzN3NmMmllZ1lVcU9aQWk3MnJJX0tUbkhJMVhQNVJzS3ZHUURIb3drYWRkM25aWWYtU3BjcUZnTTZub0N5V1pLVUctQmhtRWE1Tmtfbll3b2wxUGpBMHYwelhmTUtTUXRyVWVFOThqZ1IxNzZ4Q2RWaFFweVh5dw?oc=5",
      "source": "IAG – Inside Asian Gaming",
      "lang": "en",
      "date": "2026-12-06T04:24:19Z"
+    },
+    {
+     "title": "永利澳門第三季業務經營收入1.08億美元",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UbFlhTHZnVVBEc1BjRE5jV2RxLTRUaklUSU1fejJYTTdWTUotTTJadzJuS21ULVpOWk9BeHE0TTZJQk8tTlVuM3F3cXVRM05TcFVRWm1SWmpIdw?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-05T22:02:29Z"
     },
     {
      "title": "41pct rise in cap for hotel fees payable by Macau’s SJM to privately-held parent STDM",
@@ -1569,41 +1604,6 @@
      "source": "TipRanks",
      "lang": "en",
      "date": "2026-12-04T09:12:07Z"
-    },
-    {
-     "title": "澳博控股第三季收益52.87億港元",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaTZsWnhZNzNRRlA2Rkplb2tUNVpXNEl4dXVEY0tpa1Zuay1wZ2NncDdIWFA3WVNXY3ZrSy1pUXl4b28tdVN5a0VZYjR2TG9LZlRzUWt1am54QXlUTHk5R0ZGaHNkbDNjXy1rb1JYdGR4cjh4V3J0Z1pQOFE4eFNIVUdieVBLOGtaOENZSnItVnVudw?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-04T08:00:00Z"
-    },
-    {
-     "title": "澳博控股第3季虧損3.97億港元",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTi1Da0NQUnc0QVp3Y0NydkxmQmlNenhSSFF2dnN4THpFTGk4TEUtZThOdXZZSVJHVkZ0TnBQWGdxaTNtNS1MWGJ1MmVfd2I1MDYtSUxNekNTX0VNQ0t0NG55TUFXTV9mcldJM1lib1hyWExhR3MyU0ZxSUFXcVdQdEdGM2d2dXdPTjhKVXhxTjBxUQ?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-04T08:00:00Z"
-    },
-    {
-     "title": "SJM says its 2026 Macau responsible gaming campaign drew nearly 35k participants",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeFVKT1lxc1ZESW9la3JVMjVRYUtMMm81OHQ3RUpvRjQyeHhMbklocFR3UmVoeWJCRFk3QjRiYmZSZEdLUkVhWW1sOVh2b0FRN3g5eHdDVGVtZFU3SE5VT0U5cVVvbXdkdjNMS0FqOGZkYXpVQmpPcGdTSnlQczBzS0hqMmE2UXNvTVVWTHRPVXZhSjRXS29wNWVrVmpfb1VZYUQ3dHMzTQ?oc=5",
-     "source": "GGRAsia",
-     "lang": "en",
-     "date": "2026-12-04T02:34:55Z"
-    },
-    {
-     "title": "SJM launches occupational safety-themed carnival for staff",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KT004WjZqRzNlaGRIU3FVMXpDWG91Y3BsbDVQTncwUWhSelB2SlhYdkwxS0gzTzF4aElnOEEyWEFFbnRhM3gxTzlfZTg0VUVibTlF?oc=5",
-     "source": "The Macau Post Daily",
-     "lang": "en",
-     "date": "2026-12-03T18:53:23Z"
-    },
-    {
-     "title": "於澳門上葡京竹味居 Bamboo Hut 薈萃泛亞風尚的熱鬧市集美饌盛宴",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWx5bVVGX1JFeFo5MzlyV1djWUlqZ1dzeUdneWN6NHhUY1JvNUthSWtOTDFNdVlfc19qa09KQ2RPU3BVd1pNNlpKWFFvcHFZSTRhY1B1bDNGVDIxalhCS3BRVGFxX2dUSEtzdWxSVERHdFdLMElVZGZrcTdPaFI5YjJYdlJGYVl1cEE?oc=5",
-     "source": "Harper's BAZAAR HK",
-     "lang": "zh",
-     "date": "2026-12-03T08:58:01Z"
     }
    ]
   }
