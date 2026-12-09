@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:45:39+00:00",
+ "updated": "2026-12-09T08:14:48+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-09",
@@ -400,7 +400,7 @@
     ],
     [
      "2026-12-03",
-     17
+     18
     ],
     [
      "2026-12-04",
@@ -420,16 +420,16 @@
     ],
     [
      "2026-12-08",
-     18
+     20
     ],
     [
      "2026-12-09",
      1
     ]
    ],
-   "total": 296,
+   "total": 299,
    "by_lang": {
-    "zh": 193,
+    "zh": 196,
     "en": 103
    },
    "publishers": [
@@ -439,7 +439,7 @@
     ],
     [
      "Plataforma Media",
-     23
+     24
     ],
     [
      "澳門會展經濟報",
@@ -447,7 +447,7 @@
     ],
     [
      "AAstocks",
-     20
+     21
     ],
     [
      "澳門力報",
@@ -532,17 +532,17 @@
      "date": "2026-12-08T06:50:56Z"
     },
     {
+     "title": "金沙中國首度榮登「大中華區Best Workplaces™️」榜單",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQRllCdjF1a1FoMVpCa25FSi02VzZUVDdvQUtwZGpRc3pjM3NweWRuaTNNd2h3VUl4dnZ3ZnVPV1RwUUQ0a2VFSUJKNVpmcEtGQTNyN1ZoODBGN2JZUm50aFBUOG82V3pINmpiODNELTFIYkpxY2piRjJDcmtMYjVwRGlZU1ZZbG5ZVnhWWlM1dWticndSMktTQTUtUjAtVDVHMUNINFZha0l5WW5FNndJaWcxb2M0c0wxV29kcU92UnNObE5nSkhHQl9maHExaFZQNkw1bHdmdlhEbjU4RzYxQnpOSHNLTDBWdFpMSGtQMElpc2FmSWpyLU1yYjRYTXJha00weDhMRENEaXpzRFVZZXNTMkNRODdOQkNydVh2SFMwZDNkYWdTT3F3Y0FaZDhMOFpuTTdjdjRwZjZnd2p2S2Jn?oc=5",
+     "source": "Plataforma Media",
+     "lang": "zh",
+     "date": "2026-12-08T06:50:56Z"
+    },
+    {
      "title": "UBS: Macau GGR Remains Relatively Weak Over Past 6 Days; Top Picks SANDS CHINA LTD (01928.HK) and MGM CHINA (02282.HK)",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYmFnOURETmc4VGhCcTB4NHZGRVNaWWxWSE9qMXJXNFZTQ1k1Znlvb2xEbnFGendORFQ4UXEybm1MYU9hLUFrZUk5QkI0QnhpZUE0RVA2eDVsd2J2anBUUXpZbjNfSm5IMGcwVWRZaWxacmI1dVc3V0o1bFIzMFpsVUxPSDMwQQ?oc=5",
      "source": "AAstocks",
      "lang": "en",
-     "date": "2026-12-08T04:41:00Z"
-    },
-    {
-     "title": "《大行》瑞銀：澳門博彩過去六日賭收仍偏淡靜 首選金沙中國(01928.HK)及美高梅中國(02282.HK)",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNENnbGlLWnZBZzRYZkN1ZFRuNUlYalhiM052aHZHT2JqYUVIdy1zM0Zodnk2a0VtSVFiX3I1djI0UGNKTDBzWnNRdklnYkdHcDZabkJnOUhFaHNtVFRKdUtKRi0tSk9JYUVLdnVVeXpEb3BmUXk3YVdDZ2VDN3JYRVVEV1J1Nk9aYVFF?oc=5",
-     "source": "AAstocks",
-     "lang": "zh",
      "date": "2026-12-08T04:41:00Z"
     }
    ]
@@ -687,7 +687,7 @@
     ],
     [
      "2026-12-07",
-     5
+     6
     ],
     [
      "2026-12-08",
@@ -698,9 +698,9 @@
      2
     ]
    ],
-   "total": 296,
+   "total": 297,
    "by_lang": {
-    "zh": 161,
+    "zh": 162,
     "en": 135
    },
    "publishers": [
@@ -733,15 +733,15 @@
      7
     ],
     [
+     "香港01",
+     6
+    ],
+    [
      "macau daily times 澳門每日時報",
      6
     ],
     [
      "stylemaster",
-     6
-    ],
-    [
-     "Moomoo",
      6
     ]
    ],
@@ -789,6 +789,13 @@
      "date": "2026-12-08T04:13:00Z"
     },
     {
+     "title": "澳門聖誕好去處2026｜15+聖誕活動 倒掛聖誕樹/塔石市集/光影節",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQN0lvV05Ec0QzQjFHRkh5aVNlaU1lUWFJNThLczhfUzJTUkNvX0t2emZZY19YUlh6c25seWNtMVVrUjZGc2JiUFBMRjJhZDI0QmJKZ1Iwc2FlZGhvQm9BRmo1cU9tREowWDVvdkd4SDlYVlZ3UHVOa2FaN215MzBRTzlwZmtmRXN6SHY2X1hKTDNKaFJxTWJQZFVIQkxERnlFTDZhU000ZDY2X0JFV1o5Yl9HQUVmSGFZdmRLaUpJVjJ2NGhDek1ZczB0RVNZQi1JMzF1STdYXy1WVGRITEthb0kwSWtRbmc3YVZQY2VpdXYxQ1FzS2hnTmgwNE9yZXo1cHVLQWhFNjV6SC0yNmdoS2VaV3dMWVhySjE1aTc5WTNHRHY5UFlXMzY1VkpEMFVDS0hVcXQ0cU9CVUM4VldRc0phbnBqOWh3WUJncjQ5cEJFODZLNmp3VFpUbms3cjlBVlRZNzhlU3dLaFc2RHFYVXV3bk42aE5QSEtZZEFWRWI?oc=5",
+     "source": "香港01",
+     "lang": "zh",
+     "date": "2026-12-07T14:30:59Z"
+    },
+    {
      "title": "Melco Resorts and Entertainment Ltd (MAS.MU) Seasonal Returns Chart - Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42WjdxQ0NxOTZiUTFEZU5Kc2lDMVNWVG1LOVRTQ3lYcmxjdU16V2g4TE5BYV9hd2Z5Z1BGRE5uQ2hVRXdIY2JSWUcxMTVuNGRfTXoxWGQzQ0xlY2N0MVVZaDhiaG0?oc=5",
      "source": "Yahoo! Finance Canada",
@@ -808,13 +815,6 @@
      "source": "Prestige Online Singapore",
      "lang": "zh",
      "date": "2026-12-07T08:40:12Z"
-    },
-    {
-     "title": "幻夢之外 心隨意動 「REM 幻宇」BEYOND LUXURY: INSIDE REM MACAU",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nLVluTXA0QXpNeXllbkpMTC1vejlTc2hCOFNlRV95TW5WWHZnSE5WWnBTYzBSUW1nR2s2RC04WG5GT2JGeXAzR2g3MDlGbktaaXNremdwUmVCQ29PNXpNWHBXTU1wS2tPdnZCWmlOdG1CdWZ3bFpJb3RlRzVRd9IBgwFBVV95cUxNR2J1Mzd3QlhjaExBcmNoSndCS3lKa0U5UFIzbHB3WkdHVTRWTTdYdjctS3RIblN0UU1EbkJiNTVXbE0wOElBemhxWHR0NTQ5bnlnZTJ2THA3T2RVRGk4UXJsTnRaZjJoN2RMQWhEVk82Q2FTdGMtS19iZVlVWWwwSlEwOA?oc=5",
-     "source": "Prestige Online Singapore",
-     "lang": "zh",
-     "date": "2026-12-07T06:25:33Z"
     }
    ]
   },
@@ -958,21 +958,21 @@
     ],
     [
      "2026-12-07",
-     10
+     11
     ],
     [
      "2026-12-08",
-     14
+     15
     ],
     [
      "2026-12-09",
      0
     ]
    ],
-   "total": 257,
+   "total": 259,
    "by_lang": {
-    "zh": 127,
-    "en": 130
+    "zh": 128,
+    "en": 131
    },
    "publishers": [
     [
@@ -981,7 +981,7 @@
     ],
     [
      "AAstocks",
-     22
+     24
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1067,6 +1067,13 @@
      "date": "2026-12-08T04:41:00Z"
     },
     {
+     "title": "UBS: Macau GGR Remains Relatively Weak Over Past 6 Days; Top Picks SANDS CHINA LTD (01928.HK) and MGM CHINA (02282.HK)",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zaWROZTg2ZDBQS0pBaENPeDFLYUxmYUpYOUhQd0Z3QUt1My1fX1hCU0praG9FcHJwcXlpQzA5Rm4tT3dFWmlKYnlUTldvRzVqOG5oNFp6SUs5bHMzUXg2MEwtRW0zV2RWWnNuMGxaVkM?oc=5",
+     "source": "AAstocks",
+     "lang": "en",
+     "date": "2026-12-08T04:41:00Z"
+    },
+    {
      "title": "Citi Expects GALAXY ENT (00027.HK) to Be Biggest Winner in Macau Gaming Market Share in Nov; SANDS CHINA LTD (01928.HK) Loses Most ShareFinancial News",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU0N6enhza25OVUxBYWk3WW1GOXRua0ZTU0JGVERVX3VFRzJxNV8tMnplU1hfZ2JDNnRNWWZCV2NaMEplMTRWcVRsTldwTWcxcmpuNTFLVUNWOHdFZ1ZXZXRKd1dfaDZlRm1kRDBqZ2JUQ1JybUdfNTdIZWktNWZ0VHQzcDVZUQ?oc=5",
      "source": "AAstocks",
@@ -1076,13 +1083,6 @@
     {
      "title": "《大行》花旗：澳門博彩業11月市佔率料銀娛(00027.HK)成最大贏家金沙中國(01928.HK)流失最多份額",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBQkc0YkxBcEZqOGd0T3VXcmFwMEF5LXQ2T243elNTenZrTFNVb21pMTJabXZDbm81MEpBNWFCZnVsRnYxRmZOSFctOFNpUF96NzBBWklKVk1yVFdDT3BPVEQ4YWxkeDVGZ05mTjUwSUM?oc=5",
-     "source": "AAstocks",
-     "lang": "zh",
-     "date": "2026-12-08T04:13:00Z"
-    },
-    {
-     "title": "《大行》花旗：澳門博彩業11月市佔率料銀娛(00027.HK)成最大贏家 金沙中國(01928.HK)流失最多份額",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDJwem5EaUl5NHBISkhfUHRKNm1WcEdQX2t4ZXlrRUZaTzdsOUZpTnlHWEtPM1FKaGRaME4xSU1Bc2JpRjdySFZHU0xFR2c2TXc4S09zT01wQklweHZ2dl9LdkFfcTBEaTAxQkdGMVVmMVU3eEk4aHo1bF9YUXlqbXBzZng3UQ?oc=5",
      "source": "AAstocks",
      "lang": "zh",
      "date": "2026-12-08T04:13:00Z"
@@ -1233,16 +1233,16 @@
     ],
     [
      "2026-12-08",
-     2
+     3
     ],
     [
      "2026-12-09",
      0
     ]
    ],
-   "total": 250,
+   "total": 251,
    "by_lang": {
-    "en": 119,
+    "en": 120,
     "zh": 131
    },
    "publishers": [
@@ -1303,6 +1303,13 @@
      "date": "2026-12-08T04:13:00Z"
     },
     {
+     "title": "Citi Expects GALAXY ENT (00027.HK) to Be Biggest Winner in Macau Gaming Market Share in Nov; SANDS CHINA LTD (01928.HK) Loses Most Share",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVdlVzZXpCbGJXaFVCOUpEQ1Ztb1B0dW81RVJ4b3JMLW9sS3VnMTZfN2xPM3BqUUpseGNOcWhEampKVTQtNXNZY2lPX2hXd0c3UUhBa3ZEMTM5Vm12aFZ6TVVZdEJ6V3NLRDU5UG1UREM?oc=5",
+     "source": "AAstocks",
+     "lang": "en",
+     "date": "2026-12-08T04:13:00Z"
+    },
+    {
      "title": "Hunter Street Hospitality opens Shokunin in Southbank",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDJFaThYM0pQSE9DX3c0NEZIbi1heWNvUVQtZHRldDZadXdROVNGdkRPcGpRbHlZT0ZTU3J4SENVR29ZVHRFc0h3eUs1VVBxdG9XMDRwY2ozS0FoNWt6SzRiSU1wNGFHQUs2NUxRenNYbG9wYXB5TENnZHdrRVB3dk04VUcxUGJiNDFQanNaS0lFWU9VVW8zWA?oc=5",
      "source": "hospitality | Magazine",
@@ -1350,13 +1357,6 @@
      "source": "TDM",
      "lang": "zh",
      "date": "2026-12-05T22:02:29Z"
-    },
-    {
-     "title": "Wynn Resorts, Limited (WYNN) stock price, news, quote and history",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nUDdzdkwzanNrOVlsWnVDSzhPeTJNZ21nWFN2ZGtEODVZZzBOZVY0Q0JycDlwQlRzZk1ta1RDM0U1dm5VSWFJay1GQ1pYU1Rta1E?oc=5",
-     "source": "Yahoo Finance Singapore",
-     "lang": "en",
-     "date": "2026-12-05T10:58:18Z"
     }
    ]
   },
@@ -1480,7 +1480,7 @@
     ],
     [
      "2026-12-02",
-     9
+     10
     ],
     [
      "2026-12-03",
@@ -1500,7 +1500,7 @@
     ],
     [
      "2026-12-07",
-     3
+     4
     ],
     [
      "2026-12-08",
@@ -1511,10 +1511,10 @@
      0
     ]
    ],
-   "total": 164,
+   "total": 166,
    "by_lang": {
     "en": 71,
-    "zh": 93
+    "zh": 95
    },
    "publishers": [
     [
@@ -1530,11 +1530,11 @@
      14
     ],
     [
-     "GGRAsia",
-     8
+     "澳門會展經濟報",
+     9
     ],
     [
-     "澳門會展經濟報",
+     "GGRAsia",
      8
     ],
     [
@@ -1572,6 +1572,13 @@
      "source": "iGamingToday.com",
      "lang": "en",
      "date": "2026-12-07T23:01:15Z"
+    },
+    {
+     "title": "年度威士忌盛會澳門圓滿舉行 亞洲調酒新銳激發創意火花",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNbGFULWdpN3RsaW1hcGRpV082STBSemJzLV9NcEplTWh1UklIdE5JdnlyZnoxZlNmSmdYeFk5bE1sZlh0VE1pd2VjVmQ3OXBJMTVmQjhYNTFjMkY3QUtzcVRRakk0eGg3ekJEQnVTWUVuTUtmTUk5UFhEVDc2Y05qTkhnV2dkX1FmMVoyNkVGY3kycmtqdXFyQllIY2lFdUVwdFJOem1SOHF6TjJfY002dzJ6YmtEajRaOTNEdVMzSTh6OV9CZHdteUVscWhWUWhKLUduRlNfLXJsMTlWOWJvSUtWTW1rcDBzZ3FSdDhHUFZSalVtZloyYnROd3B2NjJhbXJHcUtEWU5EODI5eUxsMUJuM3RvSHBxbTQwanR4dWlYN3Fvd0pEQTVWMUlISHotZXdva3hRemQ4eGtGeFR5T3pkd0ROZHJfQzMtVm1fRnZidDhQdWwxbDY3Q29WWVdBaTBHaDBud2FrcGVRZ2dHeFBQWTBocTlMelpySVNjSUk?oc=5",
+     "source": "香港經濟日報HKET",
+     "lang": "zh",
+     "date": "2026-12-07T16:09:25Z"
     },
     {
      "title": "SJM Holdings Ltd (STU:3MG) Stock Price, Trades & News",
@@ -1621,13 +1628,6 @@
      "source": "GGRAsia",
      "lang": "en",
      "date": "2026-12-04T12:00:25Z"
-    },
-    {
-     "title": "SJM Holdings Renews Product, Service Contract with Controlling Shareholder",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVhYNGdaaEtjajVZUERzTFI3N2wwVTliQWg0RU5lQ0Y4a19SOXBpNEJDQ2E1VkExNm1wTGtnQTBSUGZMLVdjWElWRWVvQ3pLajVhVEdFNnVkZHJucjc0NE9UMmRpazBQVHpzSnhNTkREMUFKV2JTaE52TU5LLXZVbnVvUjJIdEt5SjQ5RkFrZl81VUNsVXU0SDNWaXREZkYyYnlyVFM0ZXBEYzRmV0lwT0lEM2VqX1hmelJTU2JhVm9XR0FX?oc=5",
-     "source": "www.marketscreener.com",
-     "lang": "en",
-     "date": "2026-12-04T10:23:52Z"
     }
    ]
   }
