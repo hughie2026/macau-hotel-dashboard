@@ -6,7 +6,7 @@
   <title data-i18n="page.title">澳門酒店業品牌分析 | Macau Hotel Brand Analytics</title>
   <meta name="theme-color" content="#57068c">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <a class="skip-link" href="#overview" data-i18n="skip">跳到主要內容</a>
@@ -201,7 +201,7 @@
       </div>
     </section>
 
-    <section class="band band-alt" id="esg">
+    <section class="band" id="esg">
       <div class="container">
         <p class="eyebrow">ESG Disclosure</p>
         <h2 data-i18n="esg.title">ESG 披露</h2>
@@ -211,70 +211,96 @@
         </p>
         <p class="note" id="esg-stats"></p>
         <div class="callout" data-i18n="esg.caveat">
-          跨公司比較前請留意：各集團披露邊界並不一致，銀河的集團口徑包含建築材料分部，
-          新濠為全球合併口徑，澳博以澳門業務為主；部分年度的數值沿用上一年度報告；
-          範圍二排放亦有地點法與市場法之分。每張圖下方會標示所選指標的實際口徑。
+          跨公司比較前請留意：各集團披露邊界並不一致。銀河為博彩及娛樂業務口徑，不含建築材料分部；
+          新濠為新濠國際發展的全球合併口徑，含澳門以外項目；澳博以澳門業務為主，部分歷史數據採重列值。
+          範圍二排放亦有地點法與市場法之分，圖表採用各公司報告列示值。
         </div>
 
-        <article class="card spaced">
-          <h3 data-i18n="esg.coverage">披露覆蓋度</h3>
-          <div class="controls" id="esg-cov-controls"></div>
-          <div id="chart-esg-coverage" class="chart"></div>
-          <p class="note" data-i18n="esg.coverage.note">
-            格內數字為該公司該年度已提取的實際數據筆數（含分項）。數值偏低或為空白代表本資料集未提取到，
-            不等於企業沒有披露。
-          </p>
+        <h3 class="pillar-head" data-i18n="esg.e.head">環境（E）· 碳排放</h3>
+        <article class="card">
+          <h3 data-i18n="esg.e.fig">圖 E1　六家博企碳排放量變化趨勢</h3>
+          <p class="figure-sub" data-i18n="esg.e.fig.sub">2021–2025 年｜範圍 1 及範圍 2 排放量合計（tCO₂e）</p>
+          <div id="chart-esg-e-trend" class="chart tall"></div>
+          <p class="note" data-i18n="esg.e.fig.note">統計邊界與排放方法存在差異，跨企業比較宜結合報告口徑解讀。澳博 2021 年範圍一為異常高值，須核對邊界與方法。</p>
         </article>
 
         <article class="card spaced">
-          <h3 data-i18n="esg.browser">指標比較</h3>
-          <div class="controls" id="esg-controls"></div>
-          <div id="chart-esg-metric" class="chart tall"></div>
-          <p class="note" id="esg-metric-note"></p>
-          <div class="table-wrap esg-detail">
-            <table id="esg-detail">
+          <h3 data-i18n="esg.e.tab">表 E1　2025 年碳排放關鍵指標比較</h3>
+          <p class="figure-sub" data-i18n="esg.e.tab.sub">單位：tCO₂e</p>
+          <div class="table-wrap">
+            <table id="esg-e-table">
               <thead>
                 <tr>
-                  <th data-i18n="esg.th.company">公司</th>
-                  <th data-i18n="esg.th.year">年度</th>
-                  <th data-i18n="esg.th.value">數值</th>
-                  <th data-i18n="esg.th.entity">披露實體</th>
-                  <th data-i18n="esg.th.basis">數據基礎</th>
-                  <th data-i18n="esg.th.source">來源</th>
+                  <th data-i18n="esg.th.company">企業名稱</th>
+                  <th class="num" data-i18n="esg.th.s1">2025 範圍 1</th>
+                  <th class="num" data-i18n="esg.th.s2">2025 範圍 2</th>
+                  <th class="num" data-i18n="esg.th.s12">2025 範圍 1+2</th>
+                  <th class="num" data-i18n="esg.th.s3">2025 範圍 3</th>
+                  <th class="num" data-i18n="esg.th.chg">2025 較 2021 變化率</th>
                 </tr>
               </thead>
               <tbody></tbody>
             </table>
           </div>
+          <p class="note" data-i18n="esg.e.tab.note">範圍 1+2 為合計值；破折號表示未取得可核實數據。範圍三各公司涵蓋的類別不同，不宜直接比較絕對值。</p>
         </article>
 
-        <div class="grid">
-          <article class="card">
-            <h3 data-i18n="esg.breakdown">分項結構</h3>
-            <div class="controls" id="esg-bd-controls"></div>
-            <div id="chart-esg-breakdown" class="chart"></div>
-            <p class="note" id="esg-bd-note"></p>
-          </article>
-          <article class="card">
-            <h3 data-i18n="esg.targets">目標與基準</h3>
-            <div class="table-wrap">
-              <table id="esg-targets">
-                <thead>
-                  <tr>
-                    <th data-i18n="esg.th.company">公司</th>
-                    <th data-i18n="esg.th.metric">指標</th>
-                    <th data-i18n="esg.th.baseline">基準</th>
-                    <th data-i18n="esg.th.target">目標</th>
-                    <th data-i18n="esg.th.latest">最新實際</th>
-                    <th data-i18n="esg.th.progress">進度</th>
-                  </tr>
-                </thead>
-                <tbody></tbody>
-              </table>
-            </div>
-            <p class="note" id="esg-targets-note"></p>
-          </article>
-        </div>
+        <h3 class="pillar-head" data-i18n="esg.s.head">社會（S）· 員工規模</h3>
+        <article class="card">
+          <h3 data-i18n="esg.s.fig">圖 S1　2025 年員工規模比較</h3>
+          <p class="figure-sub" data-i18n="esg.s.fig.sub">按員工總數排序（人）</p>
+          <div id="chart-esg-s" class="chart"></div>
+          <p class="note" data-i18n="esg.s.fig.note">新濠採全球永久員工口徑；銀河採博彩及娛樂業務口徑，並非完全同質樣本。</p>
+        </article>
+
+        <article class="card spaced">
+          <h3 data-i18n="esg.s.tab">表 S1　2025 年員工規模與女性員工披露情況</h3>
+          <p class="figure-sub" data-i18n="esg.s.tab.sub">單位：人；比例為 %</p>
+          <div class="table-wrap">
+            <table id="esg-s-table">
+              <thead>
+                <tr>
+                  <th data-i18n="esg.th.company">企業名稱</th>
+                  <th class="num" data-i18n="esg.th.staff">2025 員工總數</th>
+                  <th class="num" data-i18n="esg.th.fstaff">2025 女性員工</th>
+                  <th class="num" data-i18n="esg.th.fstaffpct">2025 女性員工比例</th>
+                  <th data-i18n="esg.th.remark">說明</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p class="note" data-i18n="esg.s.tab.note">女性員工比例僅在可核實披露時列示。各公司對員工口徑（永久員工、全職／兼職、地區範圍）定義不同，使用時需留意。</p>
+        </article>
+
+        <h3 class="pillar-head" data-i18n="esg.g.head">管治（G）· 董事會結構</h3>
+        <article class="card">
+          <h3 data-i18n="esg.g.fig">圖 G1　董事獨立性與性別多元化比較</h3>
+          <p class="figure-sub" data-i18n="esg.g.fig.sub">最新可得披露｜以董事會佔比計</p>
+          <div id="chart-esg-g" class="chart"></div>
+          <p class="note" data-i18n="esg.g.fig.note">此圖反映治理結構的兩項核心橫向比較指標，不等於公司治理質量的完整評價。</p>
+        </article>
+
+        <article class="card spaced">
+          <h3 data-i18n="esg.g.tab">表 G1　董事會結構比較（最新可得披露）</h3>
+          <p class="figure-sub" data-i18n="esg.g.tab.sub">單位：人；比例為 %</p>
+          <div class="table-wrap">
+            <table id="esg-g-table">
+              <thead>
+                <tr>
+                  <th data-i18n="esg.th.company">企業名稱</th>
+                  <th class="num" data-i18n="esg.th.board">董事會總人數</th>
+                  <th class="num" data-i18n="esg.th.indep">獨立董事人數</th>
+                  <th class="num" data-i18n="esg.th.indeppct">獨立董事比例</th>
+                  <th class="num" data-i18n="esg.th.fdir">女性董事人數</th>
+                  <th class="num" data-i18n="esg.th.fdirpct">女性董事比例</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p class="note" data-i18n="esg.g.tab.note">本表採最新可取得的董事會結構快照。由於各公司改選時間不同，並非嚴格同一日期的快照。</p>
+        </article>
       </div>
     </section>
 
@@ -327,7 +353,7 @@
           <div>
             <h3 data-i18n="about.esg.title">ESG 披露數據</h3>
             <p data-i18n="about.esg">
-              六大博企 ESG 報告、可持續發展報告及年報的量化披露，人工提取後整理成長表。按年更新。
+              六大博企 ESG 報告、可持續發展報告及年報的量化披露，人工提取後整理。按年更新。
               各公司披露邊界與統計口徑不同，比較時以圖表標示的口徑為準。
             </p>
           </div>
@@ -356,6 +382,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>
