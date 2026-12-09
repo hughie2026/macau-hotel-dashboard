@@ -36,7 +36,26 @@ a:hover { color: var(--violet-bright); }
 
 /* 頂部工具欄 */
 .utility-bar { background: var(--violet-dark); color: var(--white); font-size: 12px; letter-spacing: .04em; }
-.utility-inner { display: flex; justify-content: space-between; padding-top: 7px; padding-bottom: 7px; }
+.utility-inner {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding-top: 6px; padding-bottom: 6px;
+}
+.utility-right { display: flex; align-items: center; gap: 16px; }
+
+/* 語言切換 */
+.lang-switch { display: flex; }
+.lang-switch button {
+  font: inherit; font-size: 12px; letter-spacing: .04em;
+  background: transparent; color: var(--white);
+  border: 1px solid rgba(255, 255, 255, .45);
+  padding: 3px 10px; cursor: pointer;
+}
+.lang-switch button + button { border-left: none; }
+.lang-switch button:hover { background: rgba(255, 255, 255, .18); }
+.lang-switch button[aria-pressed="true"] {
+  background: var(--white); color: var(--violet-dark); border-color: var(--white); font-weight: 700;
+}
+.lang-switch button:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
 
 /* 頁首 */
 .site-header {
@@ -184,7 +203,7 @@ td a { font-weight: 600; text-decoration: none; }
 }
 @media (max-width: 600px) {
   .container { padding: 0 16px; }
-  .utility-inner span:last-child { display: none; }
+  .utility-update { display: none; }
   .hero { padding: 48px 0 40px; }
   .band { padding: 48px 0; }
   .card { padding: 16px; }
