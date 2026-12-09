@@ -1,29 +1,35 @@
 {
- "updated": "2026-12-09T04:31:14+00:00",
+ "updated": "2026-12-09T04:35:20+00:00",
  "source": "Wikimedia Pageviews API (user agent)",
  "langs": {
   "en": {
    "name": "英文",
+   "name_en": "English",
    "color": "#57068c"
   },
   "zh": {
    "name": "中文",
+   "name_en": "Chinese",
    "color": "#b5121b"
   },
   "zh-yue": {
    "name": "粵語",
+   "name_en": "Cantonese",
    "color": "#d36b00"
   },
   "ja": {
    "name": "日文",
+   "name_en": "Japanese",
    "color": "#1f5aa6"
   },
   "ko": {
    "name": "韓文",
+   "name_en": "Korean",
    "color": "#00857c"
   },
   "pt": {
    "name": "葡文",
+   "name_en": "Portuguese",
    "color": "#c99700"
   }
  },
