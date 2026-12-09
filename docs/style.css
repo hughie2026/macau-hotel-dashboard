@@ -163,6 +163,46 @@ a:hover { color: var(--violet-bright); }
 .news-list .group-tag { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--muted); }
 .news-meta { font-size: 13px; color: var(--muted); }
 
+/* ESG 區塊 */
+.callout {
+  border-left: 4px solid var(--violet);
+  background: var(--white);
+  padding: 16px 20px;
+  margin: 0 0 8px;
+  font-size: 15px;
+  color: #404040;
+  max-width: 860px;
+}
+
+.controls { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-bottom: 16px; }
+.control { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.control > span { font-weight: 700; color: var(--muted); }
+.control select {
+  font: inherit; font-size: 15px;
+  padding: 8px 10px; max-width: 340px;
+  border: 2px solid var(--black); border-radius: 0; background: var(--white);
+}
+.control select:focus-visible { outline: 3px solid var(--violet-bright); outline-offset: 1px; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0; }
+.chips button {
+  font: inherit; font-size: 14px; font-weight: 600;
+  padding: 6px 14px; cursor: pointer;
+  background: var(--white); color: var(--text);
+  border: 1px solid var(--border);
+}
+.chips button + button { border-left: none; }
+.chips button:hover { background: var(--violet-light); }
+.chips button[aria-pressed="true"] {
+  background: var(--violet); color: var(--white); border-color: var(--violet);
+}
+.chips button:focus-visible { outline: 2px solid var(--violet-bright); outline-offset: 1px; }
+
+.esg-detail { max-height: 360px; }
+.esg-detail table { font-size: 14px; }
+#esg-targets { font-size: 14px; }
+tbody tr.carried td { color: var(--muted); font-style: italic; }
+
 /* 表格 */
 .search-label { display: block; font-size: 14px; font-weight: 700; margin: 16px 0 6px; }
 #search {
@@ -209,4 +249,5 @@ td a { font-weight: 600; text-decoration: none; }
   .card { padding: 16px; }
   .kpi-value { font-size: 36px; }
   #map { height: 400px; }
+  .control select { max-width: 100%; }
 }
