@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T05:35:25+00:00",
+ "updated": "2026-12-09T05:45:10+00:00",
  "source": "Yahoo Finance via yfinance",
  "tickers": {
   "1928.HK": {
    "group": "sands",
    "currency": "HKD",
-   "last": 10.16,
-   "change_1y_pct": -46.73,
+   "last": 10.17,
+   "change_1y_pct": -46.68,
    "data": [
     [
      "2025-12-09",
@@ -994,15 +994,15 @@
     ],
     [
      "2026-12-09",
-     10.16
+     10.17
     ]
    ]
   },
   "0027.HK": {
    "group": "galaxy",
    "currency": "HKD",
-   "last": 33.2,
-   "change_1y_pct": -11.61,
+   "last": 33.18,
+   "change_1y_pct": -11.66,
    "data": [
     [
      "2025-12-09",
@@ -1990,7 +1990,7 @@
     ],
     [
      "2026-12-09",
-     33.2
+     33.18
     ]
    ]
   },
