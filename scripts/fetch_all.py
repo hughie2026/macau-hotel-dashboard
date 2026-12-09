@@ -187,7 +187,7 @@ def fetch_pageviews(days: int = 180):
     save("pageviews", {
         "updated": now_iso(),
         "source": "Wikimedia Pageviews API (user agent)",
-        "langs": WIKI_LANGS,
+        "langs": WIKI_LANGS,          # 含 name 與 name_en，前端雙語直接取用
         "articles": articles,
         "missing": missing,
         "errors": errors[:20],
@@ -640,7 +640,16 @@ def fetch_gdelt():
 def main():
     meta = load_previous("meta")
     meta.pop("wikidata", None)
-    meta["groups"] = {k: {"name": g["name"], "color": g["color"]} for k, g in GROUPS.items()}
+
+    # 這裡同時寫入中英文名稱，前端的語言切換直接讀 meta.json
+    meta["groups"] = {
+        k: {
+            "name": g["name"],
+            "name_en": g.get("name_en", g["name"]),
+            "color": g["color"],
+        }
+        for k, g in GROUPS.items()
+    }
 
     # 穩定的數據源在前，可選的 SEC 和 GDELT 在最後
     jobs = [
