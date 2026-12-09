@@ -166,42 +166,23 @@ a:hover { color: var(--violet-bright); }
 /* ESG 區塊 */
 .callout {
   border-left: 4px solid var(--violet);
-  background: var(--white);
+  background: var(--gray-bg);
   padding: 16px 20px;
   margin: 0 0 8px;
   font-size: 15px;
   color: #404040;
   max-width: 860px;
 }
-
-.controls { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-bottom: 16px; }
-.control { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
-.control > span { font-weight: 700; color: var(--muted); }
-.control select {
-  font: inherit; font-size: 15px;
-  padding: 8px 10px; max-width: 340px;
-  border: 2px solid var(--black); border-radius: 0; background: var(--white);
+.pillar-head {
+  margin: 52px 0 18px;
+  padding-bottom: 8px;
+  font-size: 22px; font-weight: 800; letter-spacing: -.01em;
+  border-bottom: 2px solid var(--violet);
 }
-.control select:focus-visible { outline: 3px solid var(--violet-bright); outline-offset: 1px; }
-
-.chips { display: flex; flex-wrap: wrap; gap: 0; }
-.chips button {
-  font: inherit; font-size: 14px; font-weight: 600;
-  padding: 6px 14px; cursor: pointer;
-  background: var(--white); color: var(--text);
-  border: 1px solid var(--border);
-}
-.chips button + button { border-left: none; }
-.chips button:hover { background: var(--violet-light); }
-.chips button[aria-pressed="true"] {
-  background: var(--violet); color: var(--white); border-color: var(--violet);
-}
-.chips button:focus-visible { outline: 2px solid var(--violet-bright); outline-offset: 1px; }
-
-.esg-detail { max-height: 360px; }
-.esg-detail table { font-size: 14px; }
-#esg-targets { font-size: 14px; }
-tbody tr.carried td { color: var(--muted); font-style: italic; }
+.pillar-head:first-of-type { margin-top: 36px; }
+.figure-sub { margin: -8px 0 16px; font-size: 14px; color: var(--muted); }
+#esg .card h3 { margin-bottom: 4px; }
+#esg .table-wrap { max-height: none; }
 
 /* 表格 */
 .search-label { display: block; font-size: 14px; font-weight: 700; margin: 16px 0 6px; }
@@ -219,6 +200,7 @@ th {
   background: var(--violet); color: var(--white);
   font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
 }
+th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 tbody tr:hover { background: var(--violet-light); }
 td a { font-weight: 600; text-decoration: none; }
 .group-tag { border-left: 3px solid; padding-left: 8px; white-space: nowrap; }
@@ -249,5 +231,5 @@ td a { font-weight: 600; text-decoration: none; }
   .card { padding: 16px; }
   .kpi-value { font-size: 36px; }
   #map { height: 400px; }
-  .control select { max-width: 100%; }
+  .pillar-head { margin-top: 36px; font-size: 19px; }
 }
