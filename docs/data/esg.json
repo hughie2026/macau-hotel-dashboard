@@ -1,0 +1,51 @@
+{
+ "updated": "2026-12-09T00:00:00+00:00",
+ "years": [2021, 2022, 2023, 2024, 2025],
+ "companies": {
+  "sands":  {"zh": "金沙中國",   "en": "Sands China",          "code": "HKEX:1928", "url": "https://hk.sandschina.com/esg/download-reports.html"},
+  "galaxy": {"zh": "銀河娛樂",   "en": "Galaxy Entertainment", "code": "HKEX:0027", "url": "https://www.galaxyentertainment.com/en/corp/reports"},
+  "wynn":   {"zh": "永利澳門",   "en": "Wynn Macau",           "code": "HKEX:1128", "url": "https://www.wynnmacaulimited.com/zh-hant/corporate-responsibility/sustainability"},
+  "mgm":    {"zh": "美高梅中國", "en": "MGM China",            "code": "HKEX:2282", "url": "https://en.mgmchinaholdings.com/disclosures"},
+  "sjm":    {"zh": "澳博控股",   "en": "SJM Holdings",         "code": "HKEX:0880", "url": "https://www.sjmholdings.com/en/investor-relations/environmental-social-and-governance-report"},
+  "melco":  {"zh": "新濠國際",   "en": "Melco International",  "code": "HKEX:0200", "url": "https://www.melco-group.com/tc/OurCommunity-CSR-report.html"}
+ },
+ "env": {
+  "unit": "tCO₂e",
+  "trend": {
+   "sands":  [541785, 380194, 465705, 381832, 401330],
+   "galaxy": [267543, 189042, 234840.55, 256959.99, 265759.46],
+   "wynn":   [204464, 147817, 160758, 160327, 163234],
+   "mgm":    [157986, 111640, 125573, 131387, 136620],
+   "sjm":    [391468.45, 180674.87, 190416.37, 188022.46, 184602.03],
+   "melco":  [226953, 227505, 272557, 293317, 301393]
+  },
+  "latest": {
+   "sands":  {"s1": 132689,   "s2": 268641,    "s12": 401330,    "s3": 1000178,   "chg": -25.92},
+   "galaxy": {"s1": 18531.18, "s2": 247228.28, "s12": 265759.46, "s3": 116761.14, "chg": -0.67},
+   "wynn":   {"s1": 12284,    "s2": 150950,    "s12": 163234,    "s3": null,      "chg": -20.16},
+   "mgm":    {"s1": 12327,    "s2": 124293,    "s12": 136620,    "s3": null,      "chg": -13.52},
+   "sjm":    {"s1": 9902.67,  "s2": 174699.36, "s12": 184602.03, "s3": 93517.46,  "chg": -52.84},
+   "melco":  {"s1": 31038,    "s2": 270355,    "s12": 301393,    "s3": 519755,    "chg": 32.80}
+  }
+ },
+ "social": {
+  "latest": {
+   "sands":  {"total": 28098, "female": 14303, "female_pct": 50.90, "remark": {"zh": "披露女性員工數", "en": "Female headcount disclosed"}},
+   "galaxy": {"total": 20422, "female": null,  "female_pct": null,  "remark": {"zh": "未見可核實女性員工數", "en": "No verifiable figure found"}},
+   "wynn":   {"total": 11620, "female": 5791,  "female_pct": 49.84, "remark": {"zh": "披露女性員工數", "en": "Female headcount disclosed"}},
+   "mgm":    {"total": 13793, "female": null,  "female_pct": null,  "remark": {"zh": "未見可核實女性員工數", "en": "No verifiable figure found"}},
+   "sjm":    {"total": 19312, "female": null,  "female_pct": null,  "remark": {"zh": "未見可核實女性員工數", "en": "No verifiable figure found"}},
+   "melco":  {"total": 22972, "female": null,  "female_pct": null,  "remark": {"zh": "未見可核實女性員工數", "en": "No verifiable figure found"}}
+  }
+ },
+ "gov": {
+  "latest": {
+   "sands":  {"board": 9,  "indep": 5, "indep_pct": 55.56, "female": 3, "female_pct": 33.33},
+   "galaxy": {"board": 9,  "indep": 3, "indep_pct": 33.33, "female": 2, "female_pct": 22.22},
+   "wynn":   {"board": 10, "indep": 5, "indep_pct": 50.00, "female": 4, "female_pct": 40.00},
+   "mgm":    {"board": 12, "indep": 4, "indep_pct": 33.33, "female": 4, "female_pct": 33.33},
+   "sjm":    {"board": 9,  "indep": 3, "indep_pct": 33.33, "female": 3, "female_pct": 33.33},
+   "melco":  {"board": 7,  "indep": 3, "indep_pct": 42.86, "female": 1, "female_pct": 14.29}
+  }
+ }
+}
