@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:54:41+00:00",
+ "updated": "2026-12-09T10:10:44+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-09",
@@ -962,16 +962,16 @@
     ],
     [
      "2026-12-08",
-     15
+     16
     ],
     [
      "2026-12-09",
-     0
+     1
     ]
    ],
-   "total": 259,
+   "total": 261,
    "by_lang": {
-    "zh": 128,
+    "zh": 130,
     "en": 131
    },
    "publishers": [
@@ -981,7 +981,7 @@
     ],
     [
      "AAstocks",
-     24
+     26
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1017,6 +1017,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "美高梅中國(02282.HK)回購55萬股 涉資約524.53萬元",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1RnBFVzBtUl9QcmNfSzhWZlZDMGtnd29CVDVwVS1CSGRwSjVQdzRVdUtYMFBkazlHWVFldkdOT3J4QnAwRGpGTk5vdE1mRnlWVldkYk5ySnZVZWtOU0trUzdGaWNRLUM4T2pBUVRfSkY?oc=5",
+     "source": "AAstocks",
+     "lang": "zh",
+     "date": "2026-12-09T09:54:00Z"
+    },
     {
      "title": "美獅鋒味美食節拓澳門文旅版圖 藝人訪「休」遊巴士引客入區",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JdUwzaVZjT2lTcWZFQjBrWTBMT1FIT2N5NG8xWVVJTzJ2OHFwOWtxVER3Z1lyT0tUam1LS1RpbE5RMmhienc2RDNoY3RaUHYyNXAzNVkxS3FjOVp3TGNObQ?oc=5",
@@ -1074,18 +1081,11 @@
      "date": "2026-12-08T04:41:00Z"
     },
     {
-     "title": "Citi Expects GALAXY ENT (00027.HK) to Be Biggest Winner in Macau Gaming Market Share in Nov; SANDS CHINA LTD (01928.HK) Loses Most ShareFinancial News",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU0N6enhza25OVUxBYWk3WW1GOXRua0ZTU0JGVERVX3VFRzJxNV8tMnplU1hfZ2JDNnRNWWZCV2NaMEplMTRWcVRsTldwTWcxcmpuNTFLVUNWOHdFZ1ZXZXRKd1dfaDZlRm1kRDBqZ2JUQ1JybUdfNTdIZWktNWZ0VHQzcDVZUQ?oc=5",
-     "source": "AAstocks",
-     "lang": "en",
-     "date": "2026-12-08T04:13:00Z"
-    },
-    {
-     "title": "《大行》花旗：澳門博彩業11月市佔率料銀娛(00027.HK)成最大贏家金沙中國(01928.HK)流失最多份額",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBQkc0YkxBcEZqOGd0T3VXcmFwMEF5LXQ2T243elNTenZrTFNVb21pMTJabXZDbm81MEpBNWFCZnVsRnYxRmZOSFctOFNpUF96NzBBWklKVk1yVFdDT3BPVEQ4YWxkeDVGZ05mTjUwSUM?oc=5",
+     "title": "《大行》瑞銀：澳門博彩過去六日賭收仍偏淡靜 首選金沙中國(01928.HK)及美高梅中國(02282.HK)",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2ZTRGpIMi1sXzduYUhpYzBJNTltcktSWmRDWUhVWGRja1NFc2pRVEwybXRsWHVPRlF2ektaWFlZaGxfVExDNzU5eTBYM0J3a0Fwb2F2ZjBJQk43dU1uYkJUckRUajJSbDByTmdGTjBwVEREeWxlZUlWc1cyVEpzTjIzWHFSaXRBajdZ?oc=5",
      "source": "AAstocks",
      "lang": "zh",
-     "date": "2026-12-08T04:13:00Z"
+     "date": "2026-12-08T04:41:00Z"
     }
    ]
   },
