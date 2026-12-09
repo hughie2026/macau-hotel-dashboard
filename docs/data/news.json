@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:42:23+00:00",
+ "updated": "2026-12-09T09:54:41+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-09",
@@ -149,22 +149,22 @@
     ],
     [
      "2026-12-08",
-     5
+     6
     ],
     [
      "2026-12-09",
      0
     ]
    ],
-   "total": 294,
+   "total": 295,
    "by_lang": {
-    "zh": 163,
+    "zh": 164,
     "en": 131
    },
    "publishers": [
     [
      "TradingView",
-     47
+     48
     ],
     [
      "macau daily times 澳門每日時報",
@@ -219,6 +219,13 @@
      "date": "2026-12-08T12:25:03Z"
     },
     {
+     "title": "大行评级｜杰富瑞：澳门赌收进入12月开局疲弱，重申对短期前景保持审慎",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56ZDhFVE5kRWdNTV9icXRDc0gyQ1JjS0o2Z2NEQUxfZUJ3MjE1T3BUVE9LY3BsU2lEdEJ2VW5FSG1rS2JZeDFqM19yVEE1SHRPSlZpNElNc09SX254NGZwZTBZZVBORkdaZkE?oc=5",
+     "source": "TradingView",
+     "lang": "zh",
+     "date": "2026-12-08T07:38:30Z"
+    },
+    {
      "title": "大行評級｜傑富瑞：澳門賭收進入12月開局疲弱，重申對短期前景保持審慎",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ea3hmS0RFX0QyeDRuT1JzYUxRNERVbUM5d0NRRFNjT0JDR2s3WVMyYkpUb09NUjZkcE5HQXlTOTJfdjdRUWR6bHRCSlhjY210TkY5WkdRTXlRVDNXMFdQb052N2xITzYxOXc?oc=5",
      "source": "TradingView",
@@ -266,13 +273,6 @@
      "source": "macau daily times 澳門每日時報",
      "lang": "en",
      "date": "2026-12-07T10:31:25Z"
-    },
-    {
-     "title": "銀娛攜手中總於後勤區舉辦“澳門製造” 美食市集",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZN19kRWJBRHJLVUlmd3RjeWNsczdwSjhYMFljb1NNS09kWXd5WHVtQ1pkQUh4MjZRbldMS3U2dEtXZTVveUpsQjV3VG5lalV2b3ZKamt3b01rVWlL?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-07T09:47:01Z"
     }
    ]
   },
