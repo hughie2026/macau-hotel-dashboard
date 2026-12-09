@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:59:27+00:00",
+ "updated": "2026-12-09T09:38:33+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-09",
@@ -125,11 +125,11 @@
     ],
     [
      "2026-12-02",
-     20
+     21
     ],
     [
      "2026-12-03",
-     16
+     17
     ],
     [
      "2026-12-04",
@@ -149,22 +149,22 @@
     ],
     [
      "2026-12-08",
-     4
+     5
     ],
     [
      "2026-12-09",
      0
     ]
    ],
-   "total": 291,
+   "total": 294,
    "by_lang": {
-    "zh": 160,
+    "zh": 163,
     "en": 131
    },
    "publishers": [
     [
      "TradingView",
-     45
+     47
     ],
     [
      "macau daily times 澳門每日時報",
@@ -220,6 +220,13 @@
     },
     {
      "title": "大行評級｜傑富瑞：澳門賭收進入12月開局疲弱，重申對短期前景保持審慎",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ea3hmS0RFX0QyeDRuT1JzYUxRNERVbUM5d0NRRFNjT0JDR2s3WVMyYkpUb09NUjZkcE5HQXlTOTJfdjdRUWR6bHRCSlhjY210TkY5WkdRTXlRVDNXMFdQb052N2xITzYxOXc?oc=5",
+     "source": "TradingView",
+     "lang": "zh",
+     "date": "2026-12-08T03:05:19Z"
+    },
+    {
+     "title": "大行評級｜傑富瑞：澳門賭收進入12月開局疲弱，重申對短期前景保持審慎",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45N0pJQXFVSjNGT1V2WEEwUWhza1VFVHoyRE5oQ1BhTUNSc0FzU1VEZjY5QmFPWWU2UkgweFNHbFI2cFRoczA4NHczUDJTdExpcERlcU1EU3YwZ0tjU0FsWEJ5bUkycWJnbGhJ?oc=5",
      "source": "TradingView",
      "lang": "zh",
@@ -266,13 +273,6 @@
      "source": "澳門會展經濟報",
      "lang": "zh",
      "date": "2026-12-07T09:47:01Z"
-    },
-    {
-     "title": "Gold jewellery among key drivers this year for Sands China’s Cotai malls biz: operator",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMTZoaXdzeHJES1dKaC1KVlgtcTM3dkhINUJQNnVOMTl0TVJSOGZValdPSG5QSzhXU2M3NjFieFJEN2kwWl83X3BPaW9zY2EtOEp4SnhnYWxtS2JfTm1pcV9FUlBXOTZpRV9LSC04NVBZTzJtNnY3eVotNFFWaDAzQmdZdHVsRVhfc0FsOVhiR1NVS3hfbkYxVWJZeDMzaWlBZTAwdW9HMzhRbUJI?oc=5",
-     "source": "GGRAsia",
-     "lang": "en",
-     "date": "2026-12-07T04:15:50Z"
     }
    ]
   },
@@ -695,12 +695,12 @@
     ],
     [
      "2026-12-09",
-     3
+     4
     ]
    ],
-   "total": 299,
+   "total": 300,
    "by_lang": {
-    "zh": 164,
+    "zh": 165,
     "en": 135
    },
    "publishers": [
@@ -733,15 +733,15 @@
      7
     ],
     [
+     "LINE TODAY",
+     6
+    ],
+    [
      "香港01",
      6
     ],
     [
      "macau daily times 澳門每日時報",
-     6
-    ],
-    [
-     "stylemaster",
      6
     ]
    ],
@@ -759,6 +759,13 @@
      "source": "鏡週刊Mirror Media",
      "lang": "zh",
      "date": "2026-12-09T05:04:00Z"
+    },
+    {
+     "title": "澳門過節說走就走！新濠天地濠夢聖誕、新濠影滙冰FUN嘉年華冰雪世界與夢幻馴鹿花園一次玩遍| 鏡週刊",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54U3VtZG5GT1otTmNEZmRzSkw1bG5SS21DUnVFUnV0RnlGUG1adGlLRFhVWWpWLVdmRlV2Z2xWSkhacGlRclRmVlpmaEtoSXhONXgxTk9IdF9KbHhfTy1Bb3VVM1R6NmVzZVNMYTM2TExxQ195MFQtYnhB?oc=5",
+     "source": "LINE TODAY",
+     "lang": "zh",
+     "date": "2026-12-09T03:47:05Z"
     },
     {
      "title": "澳門過節說走就走！新濠天地濠夢聖誕、新濠影滙冰FUN嘉年華冰雪世界與夢幻馴鹿花園一次玩遍",
@@ -808,13 +815,6 @@
      "source": "Yahoo! Finance Canada",
      "lang": "en",
      "date": "2026-12-07T11:31:48Z"
-    },
-    {
-     "title": "Studio City International Holdings (MSC) director Ho bought 1,200 shares for $336 at $0.28",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQXZ2dGdQa3JvTzBUNlpjRmk0VklTUmU1c01McUltRFdKUHNfbk9oc3E2dDM2Y09oRzE2ZDdnWUN6QkxoLXkzUnhMdmJXb0hHalVwaVl6YmdNcnB5X25oVmlVYjBWSFMyU0FIRHJIcDZ5cFlLa1Z0ZGpqSXd0amExazBrVXNHUzJtSklBRDc5MHlZZUFNVGJGOGY4cFRHWmc?oc=5",
-     "source": "Quantisnow",
-     "lang": "en",
-     "date": "2026-12-07T11:14:39Z"
     }
    ]
   },
@@ -1484,7 +1484,7 @@
     ],
     [
      "2026-12-03",
-     2
+     3
     ],
     [
      "2026-12-04",
@@ -1511,10 +1511,10 @@
      0
     ]
    ],
-   "total": 166,
+   "total": 167,
    "by_lang": {
     "en": 71,
-    "zh": 95
+    "zh": 96
    },
    "publishers": [
     [
@@ -1531,7 +1531,7 @@
     ],
     [
      "澳門會展經濟報",
-     9
+     10
     ],
     [
      "GGRAsia",
