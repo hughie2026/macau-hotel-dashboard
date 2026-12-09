@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:21:50+00:00",
+ "updated": "2026-12-09T08:32:49+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-09",
@@ -141,7 +141,7 @@
     ],
     [
      "2026-12-06",
-     12
+     13
     ],
     [
      "2026-12-07",
@@ -156,10 +156,10 @@
      0
     ]
    ],
-   "total": 290,
+   "total": 291,
    "by_lang": {
     "zh": 160,
-    "en": 130
+    "en": 131
    },
    "publishers": [
     [
@@ -695,12 +695,12 @@
     ],
     [
      "2026-12-09",
-     2
+     3
     ]
    ],
-   "total": 298,
+   "total": 299,
    "by_lang": {
-    "zh": 163,
+    "zh": 164,
     "en": 135
    },
    "publishers": [
@@ -746,6 +746,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "討論牆| 澳門過節說走就走！新濠天地濠夢聖誕、新濠影滙冰FUN嘉年華冰雪世界與夢幻馴鹿花園一次玩遍",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FUDl6OXc5dFM1RF92TURJckR5ZlJTWnljSUlVSjItZGZKdk51SjlCVTF3TklVTW9JWkptZmpnUzR4dm82V2hmS2FvR1A4VzltamhqZXU3Mm4wT3g1TEQwNXNDem8?oc=5",
+     "source": "LINE TODAY",
+     "lang": "zh",
+     "date": "2026-12-09T06:57:42Z"
+    },
     {
      "title": "靠這招替每部戲畫下句點 《陽光女子合唱團》何曼希現身PANDORA挑聖誕禮物",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xYm1zdFEyNjQ2dHRobjRBM2xGdXIxTVdBQ0pVNHlXOWFpUmw2RXd6UUhZN3NiM3haV0E3WXhHSHZEeUZ5YUFQYjBRRm5Ta0NUaUxpbVhWTEgtNkQwWm41UHZ4RWMxZw?oc=5",
@@ -808,13 +815,6 @@
      "source": "Quantisnow",
      "lang": "en",
      "date": "2026-12-07T11:14:39Z"
-    },
-    {
-     "title": "幻夢之外 心隨意動 「REM 幻宇」BEYOND LUXURY: INSIDE REM MACAU",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2J1Mzd3QlhjaExBcmNoSndCS3lKa0U5UFIzbHB3WkdHVTRWTTdYdjctS3RIblN0UU1EbkJiNTVXbE0wOElBemhxWHR0NTQ5bnlnZTJ2THA3T2RVRGk4UXJsTnRaZjJoN2RMQWhEVk82Q2FTdGMtS19iZVlVWWwwSlEwONIBgwFBVV95cUxNR2J1Mzd3QlhjaExBcmNoSndCS3lKa0U5UFIzbHB3WkdHVTRWTTdYdjctS3RIblN0UU1EbkJiNTVXbE0wOElBemhxWHR0NTQ5bnlnZTJ2THA3T2RVRGk4UXJsTnRaZjJoN2RMQWhEVk82Q2FTdGMtS19iZVlVWWwwSlEwOA?oc=5",
-     "source": "Prestige Online Singapore",
-     "lang": "zh",
-     "date": "2026-12-07T08:40:12Z"
     }
    ]
   },
