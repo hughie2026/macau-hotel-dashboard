@@ -30,7 +30,7 @@ const WIKI_LANG_ZH = {
   ja: "日文", ko: "韓文", pt: "葡文",
 };
 
-// ESG 為內嵌數據，不在狀態徽章中列出
+// ESG 為內嵌數據，不列入狀態徽章
 const SOURCE_KEYS = [
   ["osm", "src.osm"],
   ["pageviews", "src.pageviews"],
@@ -105,7 +105,7 @@ const I18N = {
 
     "esg.title": "ESG 披露",
     "esg.intro": "六大博企公開披露的環境、社會及管治量化數據，來自企業 ESG 報告、可持續發展報告及年度報告。本區塊按年更新，與頁面其他每 6 小時刷新的數據不同。",
-    "esg.caveat": "跨公司比較前請留意：各集團披露邊界並不一致。銀河為博彩及娛樂業務口徑，不含建築材料分部；新濠為新濠國際發展的全球合併口徑，含澳門以外項目；澳博以澳門業務為主，部分歷史數據採重列值。範圍二排放亦有地點法與市場法之分，圖表採用各公司報告列示值。",
+    "esg.caveat": "跨公司比較前請留意：各集團披露邊界並不一致。銀河為博彩及娛樂業務口徑，不含建築材料分部；新濠為全球合併口徑，含澳門以外項目；澳博以澳門業務為主，部分歷史數據採重列值。範圍二排放亦有地點法與市場法之分，圖表採用各公司報告列示值。",
     "esg.stats": "{companies} 家上市博企 · {from} 至 {to} 報告年度 · 資料整理於 {time}",
 
     "esg.e.head": "環境（E）· 碳排放",
@@ -126,11 +126,11 @@ const I18N = {
 
     "esg.g.head": "管治（G）· 董事會結構",
     "esg.g.fig": "圖 G1　董事獨立性與性別多元化比較",
-    "esg.g.fig.sub": "最新可得披露｜以董事會佔比計",
+    "esg.g.fig.sub": "2025 年度披露｜以董事會佔比計",
     "esg.g.fig.note": "此圖反映治理結構的兩項核心橫向比較指標，不等於公司治理質量的完整評價。",
-    "esg.g.tab": "表 G1　董事會結構比較（最新可得披露）",
+    "esg.g.tab": "表 G1　董事會結構比較（2025 年度披露）",
     "esg.g.tab.sub": "單位：人；比例為 %",
-    "esg.g.tab.note": "本表採最新可取得的董事會結構快照。由於各公司改選時間不同，並非嚴格同一日期的快照。",
+    "esg.g.tab.note": "本表為上市公司層級的董事會結構，不等同澳門博彩承批公司的董事會，與環境、社會兩節的澳門營運口徑並不一致。比例由人數換算。金沙董事會總人數由已披露的獨立董事人數及其比例推算；新濠為 20-F 披露時點，非年末快照。各公司改選時間不同，並非同一日期。",
     "esg.g.indep": "獨立董事比例",
     "esg.g.fdir": "女性董事比例",
 
@@ -200,7 +200,6 @@ const I18N = {
 
     "axis.views": "日瀏覽量",
     "axis.news": "篇 / 日",
-    "axis.pct": "佔比（%）",
     "tooltip.sov": "{b}<br>{c} 篇（{d}%）",
     "tone.title": "平均新聞語調",
     "tone.note": "來源：GDELT，過去 3 個月每日語調的平均值。0 為中性，正數偏正面，負數偏負面。由機器自動評分，適合看趨勢。",
@@ -290,7 +289,7 @@ const I18N = {
 
     "esg.title": "ESG disclosure",
     "esg.intro": "Environmental, social and governance figures disclosed by the six operators, taken from their ESG reports, sustainability reports and annual reports. This section is updated annually, unlike the rest of the page.",
-    "esg.caveat": "Before comparing across companies: reporting boundaries differ. Galaxy's figures cover gaming and entertainment only, excluding its construction materials division. Melco reports on a global consolidated basis for Melco International, including projects outside Macau. SJM is Macau-focused and some historical figures are restated. Scope 2 is reported on a location or market basis depending on the company; charts use the figures as published.",
+    "esg.caveat": "Before comparing across companies: reporting boundaries differ. Galaxy's figures cover gaming and entertainment only, excluding its construction materials division. Melco reports on a global consolidated basis, including projects outside Macau. SJM is Macau-focused and some historical figures are restated. Scope 2 is reported on a location or market basis depending on the company; charts use the figures as published.",
     "esg.stats": "{companies} listed operators · reporting years {from}–{to} · compiled {time}",
 
     "esg.e.head": "Environmental · carbon emissions",
@@ -311,11 +310,11 @@ const I18N = {
 
     "esg.g.head": "Governance · board structure",
     "esg.g.fig": "Figure G1　Board independence and gender diversity",
-    "esg.g.fig.sub": "Latest available disclosure · share of board seats",
+    "esg.g.fig.sub": "2025 disclosure · share of board seats",
     "esg.g.fig.note": "These are two headline structural measures, not a full assessment of governance quality.",
-    "esg.g.tab": "Table G1　Board structure, latest available disclosure",
+    "esg.g.tab": "Table G1　Board structure, 2025 disclosure",
     "esg.g.tab.sub": "Unit: people; shares in %",
-    "esg.g.tab.note": "A snapshot of the latest available board composition. Because election dates differ, the figures are not all as of the same date.",
+    "esg.g.tab.note": "Board composition at the listed-company level, which is not the board of the Macau concessionaire; the boundary differs from the Macau operating basis used in the environmental and social sections. Shares are derived from headcounts. Sands China's board size is inferred from its disclosed independent director count and share; Melco's figures are as at the date of its 20-F rather than year end. Election dates differ between companies.",
     "esg.g.indep": "Independent directors",
     "esg.g.fdir": "Female directors",
 
@@ -385,7 +384,6 @@ const I18N = {
 
     "axis.views": "Daily pageviews",
     "axis.news": "Articles / day",
-    "axis.pct": "Share (%)",
     "tooltip.sov": "{b}<br>{c} articles ({d}%)",
     "tone.title": "Average news tone",
     "tone.note": "Source: GDELT, averaged over daily tone for the past three months. 0 is neutral, positive is more favourable, negative less. Machine-scored, best read as a trend.",
@@ -869,9 +867,12 @@ function renderChange(tickers) {
       trigger: "item",
       formatter: (p) => t("change.tip", { name: p.name, v: p.value.toFixed(1) }),
     },
-    grid: { left: 150, right: 60, top: 10, bottom: 30 },
+    grid: { left: 170, right: 60, top: 10, bottom: 30 },
     xAxis: { type: "value", axisLabel: { formatter: "{value}%" } },
-    yAxis: { type: "category", inverse: true, data: rows.map(([tk, s]) => `${gInfo(s.group).name} ${tk}`) },
+    yAxis: {
+      type: "category", inverse: true,
+      data: rows.map(([tk, s]) => `${gInfo(s.group).name} ${tk}`),
+    },
     series: [{
       type: "bar",
       barMaxWidth: 22,
@@ -1167,13 +1168,19 @@ function renderStocks(tickers) {
   });
 }
 
+// financials.json 的 revenue / net_income 可能是 [[date, v]]，也可能是 { annual: [[date, v]] }
+const finSeries = (c, field) => {
+  const v = c?.[field];
+  return Array.isArray(v) ? v : v?.annual || null;
+};
+
 function renderFin(fin, field, id) {
   const cos = Object.entries(fin?.companies || {})
-    .filter(([, c]) => c[field]?.annual?.length);
+    .filter(([, c]) => finSeries(c, field)?.length);
   if (!cos.length) return hideCard(id);
 
   const years = [...new Set(
-    cos.flatMap(([, c]) => c[field].annual.map(([d]) => String(d).slice(0, 4))))].sort();
+    cos.flatMap(([, c]) => finSeries(c, field).map(([d]) => String(d).slice(0, 4))))].sort();
 
   chart(id, {
     tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: finValue },
@@ -1183,7 +1190,7 @@ function renderFin(fin, field, id) {
     yAxis: { type: "value" },
     series: cos.map(([tk, c]) => {
       const byYear = new Map(
-        c[field].annual.map(([d, v]) => [String(d).slice(0, 4), toFin(v)]));
+        finSeries(c, field).map(([d, v]) => [String(d).slice(0, 4), toFin(v)]));
       return {
         name: `${gInfo(c.group).name} ${tk}`,
         type: "bar",
@@ -1282,22 +1289,22 @@ function renderTable(hotels) {
 /* ===========================================================
    ESG 披露
    數據按年更新，直接內嵌，不經 data/esg.json
-   來源：macau_esg_panel_2021_2025.xlsx，工作表「ESG面板數據」
+   E / S 來源：macau_esg_panel_2021_2025.xlsx
+   G 來源：gov.latest.csv（各公司 2025 年報、ESG 報告、20-F）
    =========================================================== */
 
 const ESG_DATA = {
   compiled: "2026-12-09T00:00:00Z",
   years: [2021, 2022, 2023, 2024, 2025],
 
-  // 顯示名以 ESG 報告的披露主體為準，可能與股價、財務區塊的主體不同。
-  // 例如 melco 在此為新濠國際發展（0200），其他區塊為新濠博亞（MLCO）。
+  // 顯示名以 ESG 報告的披露主體為準，可能與股價、財務區塊的主體不同
   companies: {
     sands:  { zh: "金沙中國",   en: "Sands China" },
     galaxy: { zh: "銀河娛樂",   en: "Galaxy Entertainment" },
     wynn:   { zh: "永利澳門",   en: "Wynn Macau" },
     mgm:    { zh: "美高梅中國", en: "MGM China" },
     sjm:    { zh: "澳博控股",   en: "SJM Holdings" },
-    melco:  { zh: "新濠國際",   en: "Melco International" },
+    melco:  { zh: "新濠博亞",   en: "Melco Resorts" },
   },
 
   env: {
@@ -1311,44 +1318,53 @@ const ESG_DATA = {
       sjm:    [391468.45, 180674.87, 190416.37, 188022.46, 184602.03],
       melco:  [226953, 227505, 272557, 293317, 301393],
     },
-    // 2025 年。chg 為 2025 對 2021 的變化率（%），由面板的 2021=100 指數換算。
-    // s2 為所在地／報告值；s2m 為市場基準（僅部分公司披露，表格未設此欄）。
+    // 2025 年。chg 為 2025 對 2021 的變化率（%），由面板的 2021=100 指數換算
     latest: {
-      sands:  { s1: 132689,   s2: 268641,    s12: 401330,    s3: 1000178,  s2m: 162007, chg: -25.92 },
-      // 銀河 2025 的 116761.14 落在範圍二市場基準或範圍三，面板中無法確定，暫不列入範圍三
-      galaxy: { s1: 18531.18, s2: 247228.28, s12: 265759.46, s3: null,     s2m: 116761.14, chg: -0.67 },
-      wynn:   { s1: 12284,    s2: 150950,    s12: 163234,    s3: null,     s2m: null,   chg: -20.16 },
-      mgm:    { s1: 12327,    s2: 124293,    s12: 136620,    s3: null,     s2m: null,   chg: -13.52 },
-      sjm:    { s1: 9902.67,  s2: 174699.36, s12: 184602.03, s3: 93517.46, s2m: null,   chg: -52.84 },
-      melco:  { s1: 31038,    s2: 270355,    s12: 301393,    s3: 519755,   s2m: 7.3,    chg: 32.80 },
+      sands:  { s1: 132689,   s2: 268641,    s12: 401330,    s3: 1000178,  chg: -25.92 },
+      galaxy: { s1: 18531.18, s2: 247228.28, s12: 265759.46, s3: null,     chg: -0.67 },
+      wynn:   { s1: 12284,    s2: 150950,    s12: 163234,    s3: null,     chg: -20.16 },
+      mgm:    { s1: 12327,    s2: 124293,    s12: 136620,    s3: null,     chg: -13.52 },
+      sjm:    { s1: 9902.67,  s2: 174699.36, s12: 184602.03, s3: 93517.46, chg: -52.84 },
+      melco:  { s1: 31038,    s2: 270355,    s12: 301393,    s3: 519755,   chg: 32.80 },
     },
   },
 
   social: {
     latest: {
-      sands:  { total: 28098, female: 14303, pct: 50.90,
+      sands:  { total: 28098, female: 14303,
                 remark: { zh: "披露女性員工數", en: "Female headcount disclosed" } },
-      galaxy: { total: 20422, female: null, pct: null,
+      galaxy: { total: 20422, female: null,
                 remark: { zh: "博彩及娛樂業務員工；未取得可核實女性員工數",
                           en: "Gaming and entertainment segment; no verifiable female figure" } },
-      wynn:   { total: 11620, female: 5791, pct: 49.84,
+      wynn:   { total: 11620, female: 5791,
                 remark: { zh: "年初與年末員工人數平均值",
                           en: "Average of year-start and year-end headcount" } },
-      mgm:    { total: 13793, female: null, pct: null,
+      mgm:    { total: 13793, female: null,
                 remark: { zh: "永久全職及兼職員工；未取得可核實女性員工數",
                           en: "Permanent full and part time; no verifiable female figure" } },
-      sjm:    { total: 19312, female: null, pct: null,
+      sjm:    { total: 19312, female: null,
                 remark: { zh: "未取得可核實女性員工數",
                           en: "No verifiable female figure found" } },
-      melco:  { total: 22972, female: null, pct: null,
+      melco:  { total: 22972, female: null,
                 remark: { zh: "全球永久員工；未取得可核實女性員工數",
                           en: "Global permanent employees; no verifiable female figure" } },
     },
   },
 
-  // 填入後 G 的圖與表會自動出現，格式如下（比例為百分比數值，不帶 % 號）：
-  //   sands: { board: 9, indep: 5, indepPct: 55.56, female: 3, femalePct: 33.33 },
-  gov: { latest: {} },
+  // 上市公司層級董事會，不等同澳門博彩承批公司董事會。比例由人數換算。
+  // 金沙：ESG 報告 2025 第 92 頁披露 5 名獨立董事、佔 50%，董事會總人數據此推算為 10。
+  // 銀河：年報 2025 第 39 / 47 頁，4 名執行 + 1 名非執行 + 4 名 INED = 9 人。
+  // 新濠：Form 20-F 2025 第 154–159 頁，為報告披露時點，非年末快照。
+  gov: {
+    latest: {
+      sands:  { board: 10, indep: 5, female: null },
+      galaxy: { board: 9,  indep: 4, female: 2 },
+      wynn:   { board: 10, indep: 5, female: 4 },
+      mgm:    { board: 12, indep: 4, female: 4 },
+      sjm:    { board: 9,  indep: 3, female: 4 },
+      melco:  { board: 7,  indep: 4, female: 1 },
+    },
+  },
 };
 
 const ESG_ORDER = ["sands", "galaxy", "wynn", "mgm", "sjm", "melco"];
@@ -1360,6 +1376,10 @@ const esgPct = (v) => (v == null ? "—" : `${v.toFixed(2)}%`);
 
 const esgSigned = (v) =>
   v == null ? "—" : `${v < 0 ? "−" : v > 0 ? "+" : ""}${Math.abs(v).toFixed(2)}%`;
+
+// 只填人數，比例一律由程式算，避免與人數不一致
+const esgShare = (part, whole) =>
+  part == null || !whole ? null : (part / whole) * 100;
 
 const esgLabel = (o, fallback) =>
   (LANG === "en" ? o?.en || o?.zh : o?.zh || o?.en) || fallback || "";
@@ -1484,8 +1504,10 @@ function renderEsgSocial(esg) {
       series: [{
         type: "bar",
         barMaxWidth: 26,
-        label: { show: true, position: "right", color: "#222", fontWeight: 600,
-                 formatter: (p) => esgNum(p.value) },
+        label: {
+          show: true, position: "right", color: "#222", fontWeight: 600,
+          formatter: (p) => esgNum(p.value),
+        },
         data: ranked.map((k) => ({
           value: latest[k].total,
           itemStyle: { color: gInfo(k).color },
@@ -1499,7 +1521,7 @@ function renderEsgSocial(esg) {
   esgTable("esg-s-table", keys, [
     { get: (k) => esgNum(latest[k].total) },
     { get: (k) => esgNum(latest[k].female) },
-    { get: (k) => esgPct(latest[k].pct) },
+    { get: (k) => esgPct(esgShare(latest[k].female, latest[k].total)) },
     { text: true, get: (k) => esgLabel(latest[k].remark) },
   ]);
 }
@@ -1511,42 +1533,56 @@ function renderEsgGov(esg) {
     return esgHideGroup("esg-head-g", ["chart-esg-g", "esg-g-table"]);
   }
 
-  const label = {
-    show: true, position: "top", color: "#404040",
-    formatter: (p) => (p.value == null ? "" : `${p.value.toFixed(1)}%`),
-  };
-  const maxPct = Math.max(
-    ...keys.flatMap((k) => [latest[k].indepPct ?? 0, latest[k].femalePct ?? 0]));
+  const indepPct = (k) => esgShare(latest[k].indep, latest[k].board);
+  const femalePct = (k) => esgShare(latest[k].female, latest[k].board);
 
-  chart("chart-esg-g", {
-    tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: esgPct },
-    legend: { top: 0 },
-    grid: { left: 60, right: 24, top: 56, bottom: 32 },
-    xAxis: { type: "category", data: keys.map(esgName) },
-    yAxis: {
-      type: "value",
-      max: Math.ceil((maxPct + 10) / 10) * 10,
-      axisLabel: { formatter: "{value}%" },
-    },
-    series: [
-      {
-        name: t("esg.g.indep"), type: "bar", barMaxWidth: 28,
-        color: VIOLET, label,
-        data: keys.map((k) => latest[k].indepPct ?? null),
+  // 只有一兩家有數據時，橫向比較圖意義不大，只出表格
+  if (keys.length < 3) {
+    hideCard("chart-esg-g");
+  } else {
+    const label = {
+      show: true, position: "top", color: "#404040",
+      formatter: (p) => (p.value == null ? "" : `${p.value.toFixed(1)}%`),
+    };
+    const maxPct = Math.max(
+      ...keys.flatMap((k) => [indepPct(k) ?? 0, femalePct(k) ?? 0]));
+
+    chart("chart-esg-g", {
+      tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: esgPct },
+      legend: { top: 0 },
+      grid: { left: 60, right: 24, top: 56, bottom: 32 },
+      xAxis: { type: "category", data: keys.map(esgName) },
+      yAxis: {
+        type: "value",
+        max: Math.min(100, Math.ceil((maxPct + 10) / 10) * 10),
+        axisLabel: { formatter: "{value}%" },
       },
-      {
-        name: t("esg.g.fdir"), type: "bar", barMaxWidth: 28,
-        color: VIOLET_LIGHT, label,
-        data: keys.map((k) => latest[k].femalePct ?? null),
-      },
-    ],
-  });
+      series: [
+        {
+          name: t("esg.g.indep"), type: "bar", barMaxWidth: 28,
+          color: VIOLET, label,
+          data: keys.map((k) => {
+            const v = indepPct(k);
+            return v == null ? null : +v.toFixed(2);
+          }),
+        },
+        {
+          name: t("esg.g.fdir"), type: "bar", barMaxWidth: 28,
+          color: VIOLET_LIGHT, label,
+          data: keys.map((k) => {
+            const v = femalePct(k);
+            return v == null ? null : +v.toFixed(2);
+          }),
+        },
+      ],
+    });
+  }
 
   esgTable("esg-g-table", keys, [
     { get: (k) => esgNum(latest[k].board) },
     { get: (k) => esgNum(latest[k].indep) },
-    { get: (k) => esgPct(latest[k].indepPct) },
+    { get: (k) => esgPct(indepPct(k)) },
     { get: (k) => esgNum(latest[k].female) },
-    { get: (k) => esgPct(latest[k].femalePct) },
+    { get: (k) => esgPct(femalePct(k)) },
   ]);
 }
