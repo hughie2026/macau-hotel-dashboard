@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:21:05+00:00",
+ "updated": "2026-12-09T05:31:45+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-09",
@@ -424,13 +424,13 @@
     ],
     [
      "2026-12-09",
-     0
+     1
     ]
    ],
-   "total": 295,
+   "total": 296,
    "by_lang": {
-    "en": 103,
-    "zh": 192
+    "zh": 193,
+    "en": 103
    },
    "publishers": [
     [
@@ -451,7 +451,7 @@
     ],
     [
      "澳門力報",
-     17
+     18
     ],
     [
      "macau daily times 澳門每日時報",
@@ -475,6 +475,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "金沙路氹商場銷售走強 黃金珠寶奢侈品領跑",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QZ2VOWmtXQ1Nia193dktIYmdNYl9XOG5NaFdhRFVnTkdHMGhzdVIwTGM1NTk0TDJMZVF3cHBqOXhxSDZWVlNxUVIwUW1NbmdzZlFJ?oc=5",
+     "source": "澳門力報",
+     "lang": "zh",
+     "date": "2026-12-09T05:20:29Z"
+    },
     {
      "title": "Las Vegas Sands stock: Sands China issues USD 1 billion in notes",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUXpQN2tWVG1UVW5uUktudXNDVlgtbklTYkN6emdzY1NZaGR3OUhkV0FUcTdKT0hVbWNqRlpndUtUZDNxazJvcUhhdW1oTkJWYWdZMDFJLWxnT3ZCTDBDdmxtT21tcFg3Y2J2eHMxRFhZbnk3M0ZKQVVPM0lEV29icDFua01jLWZ4bWh3a0czYVZPcHNTXzlRdmVjT1oyTFY5b3dTdWFpRGU4OUlkeXRGd2pRaFhPZWZxZ3NZUkNra1kxc1RB?oc=5",
@@ -537,13 +544,6 @@
      "source": "AAstocks",
      "lang": "zh",
      "date": "2026-12-08T04:41:00Z"
-    },
-    {
-     "title": "Citi Expects GALAXY ENT (00027.HK) to Be Biggest Winner in Macau Gaming Market Share in Nov; SANDS CHINA LTD (01928.HK) Loses Most ShareFinancial News",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU0N6enhza25OVUxBYWk3WW1GOXRua0ZTU0JGVERVX3VFRzJxNV8tMnplU1hfZ2JDNnRNWWZCV2NaMEplMTRWcVRsTldwTWcxcmpuNTFLVUNWOHdFZ1ZXZXRKd1dfaDZlRm1kRDBqZ2JUQ1JybUdfNTdIZWktNWZ0VHQzcDVZUQ?oc=5",
-     "source": "AAstocks",
-     "lang": "en",
-     "date": "2026-12-08T04:13:00Z"
     }
    ]
   },
@@ -691,16 +691,16 @@
     ],
     [
      "2026-12-08",
-     3
+     4
     ],
     [
      "2026-12-09",
      2
     ]
    ],
-   "total": 294,
+   "total": 295,
    "by_lang": {
-    "zh": 159,
+    "zh": 160,
     "en": 135
    },
    "publishers": [
@@ -782,6 +782,13 @@
      "date": "2026-12-08T08:00:00Z"
     },
     {
+     "title": "《大行》花旗：澳門博彩業11月市佔率料銀娛(00027.HK)成最大贏家金沙中國(01928.HK)流失最多份額",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mRDVmUllNSU5SNnRiWm1JX2s1VXJsOWgtMXF6eTdSN2d1Z0ZqWG55Skt1RzB4R0RnRGNJQlE1ZHNHRThyMlhHS1JZSVozVTVCTHYzSnRiQ1pXcUNBMlNfSTFnRXd0N2VUczBEYThDcjA?oc=5",
+     "source": "AAstocks",
+     "lang": "zh",
+     "date": "2026-12-08T04:13:00Z"
+    },
+    {
      "title": "Melco Resorts and Entertainment Ltd (MAS.MU) Seasonal Returns Chart - Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42WjdxQ0NxOTZiUTFEZU5Kc2lDMVNWVG1LOVRTQ3lYcmxjdU16V2g4TE5BYV9hd2Z5Z1BGRE5uQ2hVRXdIY2JSWUcxMTVuNGRfTXoxWGQzQ0xlY2N0MVVZaDhiaG0?oc=5",
      "source": "Yahoo! Finance Canada",
@@ -808,13 +815,6 @@
      "source": "Prestige Online Singapore",
      "lang": "zh",
      "date": "2026-12-07T06:25:33Z"
-    },
-    {
-     "title": "City of Dreams Macau welcomes the festive season with Christmas celebrations",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWJpYk9xVE04TlNRYjZGcTdaN1g5NkJLMXo0SjlOYjlab2pOZHZ4SDVYcmlUTzgtZWhTOW5NZzEybE84b29KcjNnODYwcUo0bG5xUE4tbTZEd2dlbEVzNFFNOWNxOXRyZmZSLVZlRGFkNU9ZUkV5RmMxcGR2a0FkdlZ2MU9PZHI2d2xWS0JMdFBFdGhaaU1RUGlwYW9GYWZIOHI4QVMtNkdMOGRkU3ZOb3F3?oc=5",
-     "source": "macau daily times 澳門每日時報",
-     "lang": "en",
-     "date": "2026-12-07T01:08:23Z"
     }
    ]
   },
@@ -1632,7 +1632,5 @@
    ]
   }
  },
- "errors": {
-  "wynn:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Wynn+Macau%22+OR+%22Wynn+Palace%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
- }
+ "errors": {}
 }
