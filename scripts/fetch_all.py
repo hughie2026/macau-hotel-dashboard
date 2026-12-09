@@ -1,5 +1,7 @@
 """抓取所有數據源，輸出到 docs/data/*.json。
-單一來源失敗時保留上次成功的數據，並在 meta.json 記錄錯誤。"""
+單一來源失敗時保留上次成功的數據，並在 meta.json 記錄錯誤。
+
+ESG 讀本地 Excel（data/ 底下），其餘數據源走網絡。"""
 
 import datetime as dt
 import json
@@ -18,6 +20,7 @@ from config import (
     FIN_CURRENCY, FX_TO_USD, GDELT_QUERIES, GROUPS, NEWS_EDITIONS, NEWS_QUERIES,
     SEC_COMPANIES, TICKERS, WIKI_ARTICLES, WIKI_LANGS,
 )
+from esg import build_esg, find_esg_file
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "data"
@@ -59,6 +62,11 @@ def match_group(text: str):
         if any(k in t for k in g["keywords"]):
             return key
     return None
+
+
+# ---------- ESG 指標（讀本地 Excel，不用上網） ----------
+def fetch_esg():
+    return build_esg(OUT)
 
 
 # ---------- OpenStreetMap ----------
@@ -641,7 +649,7 @@ def main():
     meta = load_previous("meta")
     meta.pop("wikidata", None)
 
-    # 這裡同時寫入中英文名稱，前端的語言切換直接讀 meta.json
+    # 同時寫入中英文名稱，前端的語言切換直接讀 meta.json
     meta["groups"] = {
         k: {
             "name": g["name"],
@@ -651,8 +659,9 @@ def main():
         for k, g in GROUPS.items()
     }
 
-    # 穩定的數據源在前，可選的 SEC 和 GDELT 在最後
+    # ESG 讀本地檔案，最快；穩定的網絡數據源在中間，可選的 SEC 和 GDELT 在最後
     jobs = [
+        ("esg", fetch_esg),
         ("osm", fetch_osm),
         ("pageviews", fetch_pageviews),
         ("stocks", fetch_stocks),
@@ -662,6 +671,13 @@ def main():
         ("gdelt", fetch_gdelt),
     ]
     for name, fn in jobs:
+        if name == "esg" and find_esg_file() is None:
+            meta["esg"] = {"ok": False, "disabled": True,
+                           "last_error": "未找到 ESG Excel，已跳過（可選）"}
+            print("[esg] 未找到 ESG Excel，跳過", flush=True)
+            save("meta", meta)
+            continue
+
         if name == "sec" and "@" not in os.environ.get("SEC_CONTACT", ""):
             meta["sec"] = {"ok": False, "disabled": True,
                            "last_error": "未設定 SEC_CONTACT，已跳過（可選）"}
