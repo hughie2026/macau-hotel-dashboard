@@ -6,7 +6,7 @@
 
 ## 中文
 
-由 GitHub Actions 每 6 小時自動抓取公開數據，部署在 GitHub Pages。介面支援中英文切換，配色和版面參考 NYU 官網風格，本項目與紐約大學無關。
+由 GitHub Actions 每 6 小時自動抓取公開數據，部署在 GitHub Pages。介面支援中英文切換。
 
 ### 數據來源
 
