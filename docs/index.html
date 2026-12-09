@@ -6,7 +6,7 @@
   <title data-i18n="page.title">澳門酒店業品牌分析 | Macau Hotel Brand Analytics</title>
   <meta name="theme-color" content="#57068c">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <a class="skip-link" href="#overview" data-i18n="skip">跳到主要內容</a>
@@ -41,6 +41,7 @@
         <a href="#media" data-i18n="nav.media">媒體聲量</a>
         <a href="#stocks" data-i18n="nav.stocks">股價</a>
         <a href="#finance" data-i18n="nav.finance">財務</a>
+        <a href="#esg" data-i18n="nav.esg">ESG</a>
         <a href="#hotels" data-i18n="nav.hotels">酒店清單</a>
         <a href="#about" data-i18n="nav.about">數據說明</a>
       </nav>
@@ -52,7 +53,7 @@
       <p class="eyebrow eyebrow-light">Data Dashboard</p>
       <h1 data-i18n="hero.title">澳門酒店業品牌分析</h1>
       <p class="lead" data-i18n="hero.lead">
-        整合 OpenStreetMap、多語言維基百科瀏覽量、中英文新聞報導、股價與上市公司財報，
+        整合 OpenStreetMap、多語言維基百科瀏覽量、中英文新聞報導、股價、上市公司財報與 ESG 披露，
         追蹤六大綜合度假村集團在澳門的酒店佈局、品牌關注度與市場表現。
       </p>
       <div id="status" class="status" aria-live="polite"></div>
@@ -200,7 +201,84 @@
       </div>
     </section>
 
-    <section class="band band-alt" id="hotels">
+    <section class="band band-alt" id="esg">
+      <div class="container">
+        <p class="eyebrow">ESG Disclosure</p>
+        <h2 data-i18n="esg.title">ESG 披露</h2>
+        <p class="section-intro" data-i18n="esg.intro">
+          六大博企公開披露的環境、社會及管治量化數據，來自企業 ESG 報告、可持續發展報告及年度報告。
+          本區塊按年更新，與頁面其他每 6 小時刷新的數據不同。
+        </p>
+        <p class="note" id="esg-stats"></p>
+        <div class="callout" data-i18n="esg.caveat">
+          跨公司比較前請留意：各集團披露邊界並不一致，銀河的集團口徑包含建築材料分部，
+          新濠為全球合併口徑，澳博以澳門業務為主；部分年度的數值沿用上一年度報告；
+          範圍二排放亦有地點法與市場法之分。每張圖下方會標示所選指標的實際口徑。
+        </div>
+
+        <article class="card spaced">
+          <h3 data-i18n="esg.coverage">披露覆蓋度</h3>
+          <div class="controls" id="esg-cov-controls"></div>
+          <div id="chart-esg-coverage" class="chart"></div>
+          <p class="note" data-i18n="esg.coverage.note">
+            格內數字為該公司該年度已提取的實際數據筆數（含分項）。數值偏低或為空白代表本資料集未提取到，
+            不等於企業沒有披露。
+          </p>
+        </article>
+
+        <article class="card spaced">
+          <h3 data-i18n="esg.browser">指標比較</h3>
+          <div class="controls" id="esg-controls"></div>
+          <div id="chart-esg-metric" class="chart tall"></div>
+          <p class="note" id="esg-metric-note"></p>
+          <div class="table-wrap esg-detail">
+            <table id="esg-detail">
+              <thead>
+                <tr>
+                  <th data-i18n="esg.th.company">公司</th>
+                  <th data-i18n="esg.th.year">年度</th>
+                  <th data-i18n="esg.th.value">數值</th>
+                  <th data-i18n="esg.th.entity">披露實體</th>
+                  <th data-i18n="esg.th.basis">數據基礎</th>
+                  <th data-i18n="esg.th.source">來源</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </article>
+
+        <div class="grid">
+          <article class="card">
+            <h3 data-i18n="esg.breakdown">分項結構</h3>
+            <div class="controls" id="esg-bd-controls"></div>
+            <div id="chart-esg-breakdown" class="chart"></div>
+            <p class="note" id="esg-bd-note"></p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="esg.targets">目標與基準</h3>
+            <div class="table-wrap">
+              <table id="esg-targets">
+                <thead>
+                  <tr>
+                    <th data-i18n="esg.th.company">公司</th>
+                    <th data-i18n="esg.th.metric">指標</th>
+                    <th data-i18n="esg.th.baseline">基準</th>
+                    <th data-i18n="esg.th.target">目標</th>
+                    <th data-i18n="esg.th.latest">最新實際</th>
+                    <th data-i18n="esg.th.progress">進度</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <p class="note" id="esg-targets-note"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="hotels">
       <div class="container">
         <p class="eyebrow">Directory</p>
         <h2 data-i18n="hotels.title">酒店清單</h2>
@@ -247,6 +325,13 @@
             <p data-i18n="about.yahoo">六大承批公司上市主體的日收市價和年度損益表。非官方介面，僅供研究參考。</p>
           </div>
           <div>
+            <h3 data-i18n="about.esg.title">ESG 披露數據</h3>
+            <p data-i18n="about.esg">
+              六大博企 ESG 報告、可持續發展報告及年報的量化披露，人工提取後整理成長表。按年更新。
+              各公司披露邊界與統計口徑不同，比較時以圖表標示的口徑為準。
+            </p>
+          </div>
+          <div>
             <h3 data-i18n="about.gdelt.title">GDELT（可選）</h3>
             <p data-i18n="about.gdelt">新聞語調分數，由機器自動評分，適合看趨勢。抓取失敗時改為顯示主要報導媒體。</p>
           </div>
@@ -263,7 +348,7 @@
     <div class="container footer-inner">
       <div>
         <strong>Macau Hotel Brand Analytics</strong>
-        <p data-i18n="footer.credits">地圖與酒店數據 © OpenStreetMap contributors (ODbL)；Wikimedia Pageviews；Google News；Yahoo Finance；The GDELT Project；SEC EDGAR。新聞標題連結至原出處。</p>
+        <p data-i18n="footer.credits">地圖與酒店數據 © OpenStreetMap contributors (ODbL)；Wikimedia Pageviews；Google News；Yahoo Finance；The GDELT Project；SEC EDGAR；企業 ESG 報告。新聞標題連結至原出處。</p>
       </div>
       <p class="disclaimer" data-i18n="footer.disclaimer">本站為獨立研究項目，與任何酒店集團均無關聯。數據僅供研究參考，不構成投資建議。</p>
     </div>
@@ -271,6 +356,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="app.js?v=7"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>
