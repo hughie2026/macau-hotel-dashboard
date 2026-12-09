@@ -3,18 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>澳門酒店業品牌分析 | Macau Hotel Brand Analytics</title>
+  <title data-i18n="page.title">澳門酒店業品牌分析 | Macau Hotel Brand Analytics</title>
   <meta name="theme-color" content="#57068c">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
-  <a class="skip-link" href="#overview">跳到主要內容</a>
+  <a class="skip-link" href="#overview" data-i18n="skip">跳到主要內容</a>
 
   <div class="utility-bar">
     <div class="container utility-inner">
-      <span>開放數據研究項目</span>
-      <span>數據每 6 小時自動更新</span>
+      <span data-i18n="utility.project">開放數據研究項目</span>
+      <div class="utility-right">
+        <span class="utility-update" data-i18n="utility.update">數據每 6 小時自動更新</span>
+        <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="lang.switch" aria-label="語言">
+          <button type="button" data-lang="zh" lang="zh-Hant" aria-pressed="true">中文</button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -27,16 +33,16 @@
           <span>Brand Analytics</span>
         </span>
       </a>
-      <nav class="site-nav" aria-label="主導覽">
-        <a href="#overview">概覽</a>
-        <a href="#map-section">地圖</a>
-        <a href="#groups">集團比較</a>
-        <a href="#attention">國際關注度</a>
-        <a href="#media">媒體聲量</a>
-        <a href="#stocks">股價</a>
-        <a href="#finance">財務</a>
-        <a href="#hotels">酒店清單</a>
-        <a href="#about">數據說明</a>
+      <nav class="site-nav" data-i18n-aria="nav.label" aria-label="主導覽">
+        <a href="#overview" data-i18n="nav.overview">概覽</a>
+        <a href="#map-section" data-i18n="nav.map">地圖</a>
+        <a href="#groups" data-i18n="nav.groups">集團比較</a>
+        <a href="#attention" data-i18n="nav.attention">國際關注度</a>
+        <a href="#media" data-i18n="nav.media">媒體聲量</a>
+        <a href="#stocks" data-i18n="nav.stocks">股價</a>
+        <a href="#finance" data-i18n="nav.finance">財務</a>
+        <a href="#hotels" data-i18n="nav.hotels">酒店清單</a>
+        <a href="#about" data-i18n="nav.about">數據說明</a>
       </nav>
     </div>
   </header>
@@ -44,8 +50,8 @@
   <section class="hero" id="top">
     <div class="container">
       <p class="eyebrow eyebrow-light">Data Dashboard</p>
-      <h1>澳門酒店業品牌分析</h1>
-      <p class="lead">
+      <h1 data-i18n="hero.title">澳門酒店業品牌分析</h1>
+      <p class="lead" data-i18n="hero.lead">
         整合 OpenStreetMap、多語言維基百科瀏覽量、中英文新聞報導、股價與上市公司財報，
         追蹤六大綜合度假村集團在澳門的酒店佈局、品牌關注度與市場表現。
       </p>
@@ -57,7 +63,7 @@
     <section class="band" id="overview">
       <div class="container">
         <p class="eyebrow">Overview</p>
-        <h2>關鍵指標</h2>
+        <h2 data-i18n="overview.title">關鍵指標</h2>
         <div class="kpis" id="kpis"></div>
       </div>
     </section>
@@ -65,8 +71,8 @@
     <section class="band band-alt" id="map-section">
       <div class="container">
         <p class="eyebrow">Locations</p>
-        <h2>酒店分佈</h2>
-        <p class="section-intro">大圓點為六大集團旗下酒店，小灰點為其他或獨立酒店。點擊圓點查看詳情。</p>
+        <h2 data-i18n="map.title">酒店分佈</h2>
+        <p class="section-intro" data-i18n="map.intro">大圓點為六大集團旗下酒店，小灰點為其他或獨立酒店。點擊圓點查看詳情。</p>
         <div id="map-legend" class="legend"></div>
         <div id="map"></div>
       </div>
@@ -75,22 +81,22 @@
     <section class="band" id="groups">
       <div class="container">
         <p class="eyebrow">Group Comparison</p>
-        <h2>集團比較</h2>
+        <h2 data-i18n="groups.title">集團比較</h2>
         <div class="grid">
           <article class="card">
-            <h3>各集團酒店數量</h3>
+            <h3 data-i18n="groups.count">各集團酒店數量</h3>
             <div id="chart-count" class="chart"></div>
-            <p class="note">來源：OpenStreetMap。歸屬按名稱關鍵字判斷，見 scripts/config.py。</p>
+            <p class="note" data-i18n="groups.count.note">來源：OpenStreetMap。歸屬按名稱關鍵字判斷，見 scripts/config.py。</p>
           </article>
           <article class="card">
-            <h3>國際酒店品牌</h3>
+            <h3 data-i18n="groups.brands">國際酒店品牌</h3>
             <div id="chart-brands" class="chart"></div>
-            <p class="note">來源：OpenStreetMap 的 brand 標籤，只統計有填寫此標籤的酒店。</p>
+            <p class="note" data-i18n="groups.brands.note">來源：OpenStreetMap 的 brand 標籤，只統計有填寫此標籤的酒店。</p>
           </article>
           <article class="card">
-            <h3>上市集團一年漲跌</h3>
+            <h3 data-i18n="groups.change">上市集團一年漲跌</h3>
             <div id="chart-change" class="chart"></div>
-            <p class="note">來源：Yahoo Finance。</p>
+            <p class="note" data-i18n="source.yahoo">來源：Yahoo Finance。</p>
           </article>
         </div>
       </div>
@@ -99,26 +105,26 @@
     <section class="band band-alt" id="attention">
       <div class="container">
         <p class="eyebrow">Global Attention</p>
-        <h2>國際關注度</h2>
-        <p class="section-intro">
+        <h2 data-i18n="attention.title">國際關注度</h2>
+        <p class="section-intro" data-i18n="attention.intro">
           各集團旗下度假村在維基百科的瀏覽量。不同語言版本的讀者大致對應不同客源市場。
           中國內地無法訪問維基百科，中文瀏覽量主要來自港澳台和海外華人。
         </p>
         <article class="card">
-          <h3>英文維基百科日瀏覽量（7 日平均）</h3>
+          <h3 data-i18n="attention.views">英文維基百科日瀏覽量（7 日平均）</h3>
           <div id="chart-views" class="chart tall"></div>
-          <p class="note" id="views-note">來源：Wikimedia Pageviews API。</p>
+          <p class="note" id="views-note"></p>
         </article>
         <div class="grid">
           <article class="card">
-            <h3>過去 30 日各語言瀏覽量</h3>
+            <h3 data-i18n="attention.langs">過去 30 日各語言瀏覽量</h3>
             <div id="chart-langs" class="chart"></div>
             <p class="note" id="langs-note"></p>
           </article>
           <article class="card">
-            <h3>各集團的讀者語言結構</h3>
+            <h3 data-i18n="attention.langmix">各集團的讀者語言結構</h3>
             <div id="chart-langmix" class="chart"></div>
-            <p class="note">各語言佔該集團過去 30 日總瀏覽量的百分比。</p>
+            <p class="note" data-i18n="attention.langmix.note">各語言佔該集團過去 30 日總瀏覽量的百分比。</p>
           </article>
         </div>
       </div>
@@ -127,29 +133,29 @@
     <section class="band" id="media">
       <div class="container">
         <p class="eyebrow">Media Coverage</p>
-        <h2>媒體聲量</h2>
-        <p class="section-intro">
+        <h2 data-i18n="media.title">媒體聲量</h2>
+        <p class="section-intro" data-i18n="media.intro">
           每 6 小時從 Google News 收集提及各集團旗下品牌的中英文報導，逐次累積，最長保留 90 日。
         </p>
         <article class="card">
-          <h3>每日報導量（7 日平均）</h3>
+          <h3 data-i18n="media.volume">每日報導量（7 日平均）</h3>
           <div id="chart-news" class="chart tall"></div>
-          <p class="note" id="news-note">來源：Google News RSS。查詢詞見 scripts/config.py 的 NEWS_QUERIES。</p>
+          <p class="note" id="news-note"></p>
         </article>
         <div class="grid">
           <article class="card">
-            <h3>媒體聲量佔比</h3>
+            <h3 data-i18n="media.sov">媒體聲量佔比</h3>
             <div id="chart-sov" class="chart"></div>
-            <p class="note">各集團在統計期間內的報導數比例。同一篇報導提及多個集團時會分別計算。</p>
+            <p class="note" data-i18n="media.sov.note">各集團在統計期間內的報導數比例。同一篇報導提及多個集團時會分別計算。</p>
           </article>
           <article class="card">
-            <h3 id="tone-title">平均新聞語調</h3>
+            <h3 id="tone-title" data-i18n="tone.title">平均新聞語調</h3>
             <div id="chart-tone" class="chart"></div>
             <p class="note" id="tone-note"></p>
           </article>
         </div>
         <article class="card spaced">
-          <h3>最新報導</h3>
+          <h3 data-i18n="media.latest">最新報導</h3>
           <ul id="news-list" class="news-list"></ul>
         </article>
       </div>
@@ -158,11 +164,11 @@
     <section class="band band-alt" id="stocks">
       <div class="container">
         <p class="eyebrow">Market Performance</p>
-        <h2>上市集團股價</h2>
-        <p class="section-intro">以一年前收市價為 100 的指數走勢，方便比較不同貨幣和價位的股票。</p>
+        <h2 data-i18n="stocks.title">上市集團股價</h2>
+        <p class="section-intro" data-i18n="stocks.intro">以一年前收市價為 100 的指數走勢，方便比較不同貨幣和價位的股票。</p>
         <article class="card">
           <div id="chart-stocks" class="chart tall"></div>
-          <p class="note">來源：Yahoo Finance，經除權息調整。</p>
+          <p class="note" data-i18n="stocks.note">來源：Yahoo Finance，經除權息調整。</p>
         </article>
       </div>
     </section>
@@ -170,25 +176,25 @@
     <section class="band" id="finance">
       <div class="container">
         <p class="eyebrow">Financials</p>
-        <h2>上市公司財務數據</h2>
-        <p class="section-intro">
+        <h2 data-i18n="finance.title">上市公司財務數據</h2>
+        <p class="section-intro" data-i18n="finance.intro">
           六大承批公司上市主體的年度損益表。各公司按申報貨幣換算為美元，港元按 1 美元 = 7.8 港元換算。
         </p>
         <div class="grid">
           <article class="card">
-            <h3>年度收入</h3>
+            <h3 data-i18n="finance.rev">年度收入</h3>
             <div id="chart-fin-rev" class="chart"></div>
-            <p class="note" id="fin-note">單位：億美元。來源：Yahoo Finance。</p>
+            <p class="note" id="fin-note"></p>
           </article>
           <article class="card">
-            <h3>年度淨利潤</h3>
+            <h3 data-i18n="finance.ni">年度淨利潤</h3>
             <div id="chart-fin-ni" class="chart"></div>
-            <p class="note">單位：億美元。來源：Yahoo Finance。</p>
+            <p class="note" id="fin-ni-note"></p>
           </article>
           <article class="card">
-            <h3>美國母公司季度收入</h3>
+            <h3 data-i18n="finance.sec">美國母公司季度收入</h3>
             <div id="chart-sec-rev" class="chart"></div>
-            <p class="note" id="sec-note">單位：億美元。來源：SEC EDGAR。母公司全球合併數字，包括澳門以外的業務。</p>
+            <p class="note" id="sec-note"></p>
           </article>
         </div>
       </div>
@@ -197,14 +203,21 @@
     <section class="band band-alt" id="hotels">
       <div class="container">
         <p class="eyebrow">Directory</p>
-        <h2>酒店清單</h2>
-        <label class="search-label" for="search">搜尋</label>
-        <input id="search" type="search" placeholder="輸入酒店名稱、集團或品牌">
+        <h2 data-i18n="hotels.title">酒店清單</h2>
+        <label class="search-label" for="search" data-i18n="hotels.search">搜尋</label>
+        <input id="search" type="search" data-i18n-ph="hotels.search.ph" placeholder="輸入酒店名稱、集團或品牌">
         <p class="note" id="table-count"></p>
         <div class="table-wrap">
           <table id="table">
             <thead>
-              <tr><th>名稱</th><th>英文名</th><th>集團</th><th>星級</th><th>品牌</th><th>OSM</th></tr>
+              <tr>
+                <th data-i18n="th.name">名稱</th>
+                <th data-i18n="th.name_en">英文名</th>
+                <th data-i18n="th.group">集團</th>
+                <th data-i18n="th.stars">星級</th>
+                <th data-i18n="th.brand">品牌</th>
+                <th data-i18n="th.osm">OSM</th>
+              </tr>
             </thead>
             <tbody></tbody>
           </table>
@@ -215,31 +228,31 @@
     <section class="band band-violet" id="about">
       <div class="container">
         <p class="eyebrow eyebrow-light">About the Data</p>
-        <h2>數據說明</h2>
+        <h2 data-i18n="about.title">數據說明</h2>
         <div class="sources">
           <div>
             <h3>OpenStreetMap</h3>
-            <p>澳門所有標記為酒店的地點，包括名稱、座標、星級和品牌。授權：ODbL。</p>
+            <p data-i18n="about.osm">澳門所有標記為酒店的地點，包括名稱、座標、星級和品牌。授權：ODbL。</p>
           </div>
           <div>
             <h3>Wikimedia Pageviews</h3>
-            <p>各綜合度假村在英、中、粵、日、韓、葡文維基百科的每日瀏覽量。不含中國內地讀者。</p>
+            <p data-i18n="about.pageviews">各綜合度假村在英、中、粵、日、韓、葡文維基百科的每日瀏覽量。不含中國內地讀者。</p>
           </div>
           <div>
             <h3>Google News RSS</h3>
-            <p>中英文新聞報導，每次抓取最近 7 日並累積保存。每個查詢每次最多返回 100 篇，熱門集團的報導量可能被低估。</p>
+            <p data-i18n="about.news">中英文新聞報導，每次抓取最近 7 日並累積保存。每個查詢每次最多返回 100 篇，熱門集團的報導量可能被低估。</p>
           </div>
           <div>
             <h3>Yahoo Finance</h3>
-            <p>六大承批公司上市主體的日收市價和年度損益表。非官方介面，僅供研究參考。</p>
+            <p data-i18n="about.yahoo">六大承批公司上市主體的日收市價和年度損益表。非官方介面，僅供研究參考。</p>
           </div>
           <div>
-            <h3>GDELT（可選）</h3>
-            <p>新聞語調分數，由機器自動評分，適合看趨勢。抓取失敗時改為顯示主要報導媒體。</p>
+            <h3 data-i18n="about.gdelt.title">GDELT（可選）</h3>
+            <p data-i18n="about.gdelt">新聞語調分數，由機器自動評分，適合看趨勢。抓取失敗時改為顯示主要報導媒體。</p>
           </div>
           <div>
-            <h3>SEC EDGAR（可選）</h3>
-            <p>美國上市母公司的季度收入。需要在倉庫 Secrets 設定 SEC_CONTACT 才會抓取。</p>
+            <h3 data-i18n="about.sec.title">SEC EDGAR（可選）</h3>
+            <p data-i18n="about.sec">美國上市母公司的季度收入。需要在倉庫 Secrets 設定 SEC_CONTACT 才會抓取。</p>
           </div>
         </div>
       </div>
@@ -250,14 +263,14 @@
     <div class="container footer-inner">
       <div>
         <strong>Macau Hotel Brand Analytics</strong>
-        <p>地圖與酒店數據 © OpenStreetMap contributors (ODbL)；Wikimedia Pageviews；Google News；Yahoo Finance；The GDELT Project；SEC EDGAR。新聞標題連結至原出處。</p>
+        <p data-i18n="footer.credits">地圖與酒店數據 © OpenStreetMap contributors (ODbL)；Wikimedia Pageviews；Google News；Yahoo Finance；The GDELT Project；SEC EDGAR。新聞標題連結至原出處。</p>
       </div>
-      <p class="disclaimer">本站為獨立研究項目，與任何酒店集團均無關聯。數據僅供研究參考，不構成投資建議。</p>
+      <p class="disclaimer" data-i18n="footer.disclaimer">本站為獨立研究項目，與任何酒店集團均無關聯。數據僅供研究參考，不構成投資建議。</p>
     </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="app.js?v=6"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>
