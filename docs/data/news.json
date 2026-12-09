@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:35:51+00:00",
+ "updated": "2026-12-09T05:14:25+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-09",
@@ -420,17 +420,17 @@
     ],
     [
      "2026-12-08",
-     16
+     18
     ],
     [
      "2026-12-09",
      0
     ]
    ],
-   "total": 293,
+   "total": 295,
    "by_lang": {
-    "en": 102,
-    "zh": 191
+    "en": 103,
+    "zh": 192
    },
    "publishers": [
     [
@@ -447,7 +447,7 @@
     ],
     [
      "AAstocks",
-     18
+     20
     ],
     [
      "澳門力報",
@@ -671,11 +671,11 @@
     ],
     [
      "2026-12-03",
-     5
+     6
     ],
     [
      "2026-12-04",
-     11
+     12
     ],
     [
      "2026-12-05",
@@ -695,12 +695,12 @@
     ],
     [
      "2026-12-09",
-     1
+     2
     ]
    ],
-   "total": 291,
+   "total": 294,
    "by_lang": {
-    "zh": 156,
+    "zh": 159,
     "en": 135
    },
    "publishers": [
@@ -721,12 +721,12 @@
      9
     ],
     [
-     "澳門會展經濟報",
+     "鏡週刊Mirror Media",
      8
     ],
     [
-     "鏡週刊Mirror Media",
-     7
+     "澳門會展經濟報",
+     8
     ],
     [
      "GGRAsia",
@@ -746,6 +746,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "靠這招替每部戲畫下句點 《陽光女子合唱團》何曼希現身PANDORA挑聖誕禮物",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xYm1zdFEyNjQ2dHRobjRBM2xGdXIxTVdBQ0pVNHlXOWFpUmw2RXd6UUhZN3NiM3haV0E3WXhHSHZEeUZ5YUFQYjBRRm5Ta0NUaUxpbVhWTEgtNkQwWm41UHZ4RWMxZw?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "lang": "zh",
+     "date": "2026-12-09T05:04:00Z"
+    },
     {
      "title": "澳門過節說走就走！新濠天地濠夢聖誕、新濠影滙冰FUN嘉年華冰雪世界與夢幻馴鹿花園一次玩遍",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Fb2hCRjlOU09iWmhkTEw2Q0xSdWp4bmg2R09CNzJYS1ZfUGItenpodkVGRHhHbDV3M0Q2LW51LVVtSjFJSVVMaG54SXRta2pZWlhmQnNvVFZxN2pP?oc=5",
@@ -808,13 +815,6 @@
      "source": "macau daily times 澳門每日時報",
      "lang": "en",
      "date": "2026-12-07T01:08:23Z"
-    },
-    {
-     "title": "澳門 週末快閃都可以玩雪 超有氣氛冰雪嘉年華",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPc1hkdnFZbENRaGVycjBybWZVeFlpYmJwVHhIUWlaWjlCSWdqc3ViNVg3dmY4ZHVWcGd4MXhwRkQ5NXZLSGNUYzF4b3VrOC1rTVdJLUxvVVVxT0FsWktNQVhGTTRpTW5YVm9rWlRjVVUzRkJrVERrak94NExSY2txakNJeXNOTVhVY2FUQ3B4UklVVTFWM3FXbEdBS1RXV01CUUx2LTkxc3F6dm85dVd3dmJldmJhZHBEUWJBUEwtRnBPM1gzN0s0bkdON0x5bUNUc2sySEJ1NjdjN2pGb0tGQmlVZzNDTGttdkRmUEp5ZG5zMlo2RUZWa0tTa1FVM21SRnV4X0ZlMVduXzl1dkg5TUxoeWJRd2hlc3c?oc=5",
-     "source": "GOtrip.hk",
-     "lang": "zh",
-     "date": "2026-12-06T12:00:20Z"
     }
    ]
   },
@@ -962,16 +962,16 @@
     ],
     [
      "2026-12-08",
-     11
+     12
     ],
     [
      "2026-12-09",
      0
     ]
    ],
-   "total": 254,
+   "total": 255,
    "by_lang": {
-    "zh": 126,
+    "zh": 127,
     "en": 128
    },
    "publishers": [
@@ -981,7 +981,7 @@
     ],
     [
      "AAstocks",
-     19
+     20
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1233,16 +1233,16 @@
     ],
     [
      "2026-12-08",
-     1
+     2
     ],
     [
      "2026-12-09",
      0
     ]
    ],
-   "total": 249,
+   "total": 250,
    "by_lang": {
-    "en": 118,
+    "en": 119,
     "zh": 131
    },
    "publishers": [
@@ -1294,6 +1294,13 @@
      "source": "Gambling News",
      "lang": "en",
      "date": "2026-12-08T15:36:00Z"
+    },
+    {
+     "title": "Citi Expects GALAXY ENT (00027.HK) to Be Biggest Winner in Macau Gaming Market Share in Nov; SANDS CHINA LTD (01928.HK) Loses Most Share",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MM0dxelpIbjRLZVhkaHFZekpZbkRxeTZjTi00bjFTU25wSkVGZWRmcG9xclRhbkZfM3JaM0VuT1FrbkRwQ3dYeldyRmtxZExfNG5ldXlSaW5mMVAxbWRmZF9Ca1VFM1RzSFcxTllHeGY?oc=5",
+     "source": "AAstocks",
+     "lang": "en",
+     "date": "2026-12-08T04:13:00Z"
     },
     {
      "title": "Hunter Street Hospitality opens Shokunin in Southbank",
@@ -1350,13 +1357,6 @@
      "source": "Yahoo Finance Singapore",
      "lang": "en",
      "date": "2026-12-05T10:58:18Z"
-    },
-    {
-     "title": "Wynn Resorts, Limited (WYNN) stock price, news, quote and history",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLaVNITFlQc2F3RmdmNVdLU2Y3SWVjeS00R2dkYlJLR0p0T1RYWThRQm9wWUVrcnpJLVpvd3hmZDUtOF9VUDdQTV9XYWhldV9Wc2c?oc=5",
-     "source": "Yahoo Finance Australia",
-     "lang": "en",
-     "date": "2026-12-05T09:51:06Z"
     }
    ]
   },
