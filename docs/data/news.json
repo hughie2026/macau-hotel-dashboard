@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:14:25+00:00",
+ "updated": "2026-12-09T05:21:05+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-09",
@@ -962,17 +962,17 @@
     ],
     [
      "2026-12-08",
-     12
+     13
     ],
     [
      "2026-12-09",
      0
     ]
    ],
-   "total": 255,
+   "total": 256,
    "by_lang": {
     "zh": 127,
-    "en": 128
+    "en": 129
    },
    "publishers": [
     [
@@ -981,7 +981,7 @@
     ],
     [
      "AAstocks",
-     20
+     21
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1632,5 +1632,7 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "wynn:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Wynn+Macau%22+OR+%22Wynn+Palace%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+ }
 }

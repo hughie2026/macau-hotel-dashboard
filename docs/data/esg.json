@@ -1,0 +1,2664 @@
+{
+ "updated": "2026-12-09T05:20:20+00:00",
+ "source": "各集團年度可持續發展報告，人工整理",
+ "source_file": "Macao_ESG_Dashboard_2021_2025.xlsx",
+ "years": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "groups": [
+  "galaxy",
+  "sands",
+  "melco",
+  "mgm",
+  "wynn",
+  "sjm"
+ ],
+ "pillars": {
+  "E": {
+   "name": "環境",
+   "name_en": "Environment"
+  },
+  "S": {
+   "name": "社會",
+   "name_en": "Social"
+  },
+  "G": {
+   "name": "治理",
+   "name_en": "Governance"
+  }
+ },
+ "metrics": [
+  {
+   "key": "scope_1",
+   "pillar": "E",
+   "name": "Scope 1",
+   "name_en": "Scope 1",
+   "unit": "tCO2e"
+  },
+  {
+   "key": "scope_2_location_based",
+   "pillar": "E",
+   "name": "Scope 2 location-based",
+   "name_en": "Scope 2 location-based",
+   "unit": "tCO2e"
+  },
+  {
+   "key": "scope_2_market_based",
+   "pillar": "E",
+   "name": "Scope 2 market-based",
+   "name_en": "Scope 2 market-based",
+   "unit": "tCO2e"
+  },
+  {
+   "key": "scope_2_basis_unspecified",
+   "pillar": "E",
+   "name": "Scope 2 basis unspecified",
+   "name_en": "Scope 2 basis unspecified",
+   "unit": "tCO2e"
+  },
+  {
+   "key": "scope_3",
+   "pillar": "E",
+   "name": "Scope 3",
+   "name_en": "Scope 3",
+   "unit": "tCO2e"
+  },
+  {
+   "key": "scope_1_2_reported",
+   "pillar": "E",
+   "name": "Scope 1+2 reported",
+   "name_en": "Scope 1+2 reported",
+   "unit": "tCO2e"
+  },
+  {
+   "key": "absolute_emissions_reduction",
+   "pillar": "E",
+   "name": "Absolute emissions reduction",
+   "name_en": "Absolute emissions reduction",
+   "unit": "%"
+  },
+  {
+   "key": "energy_consumption",
+   "pillar": "E",
+   "name": "能源消耗",
+   "name_en": "Energy consumption",
+   "unit": "GJ"
+  },
+  {
+   "key": "electricity_consumption",
+   "pillar": "E",
+   "name": "電力消耗",
+   "name_en": "Electricity consumption",
+   "unit": "GJ"
+  },
+  {
+   "key": "renewable_energy_consumption",
+   "pillar": "E",
+   "name": "Renewable energy consumption",
+   "name_en": "Renewable energy consumption",
+   "unit": "GJ"
+  },
+  {
+   "key": "solar_generation",
+   "pillar": "E",
+   "name": "太陽能發電量",
+   "name_en": "Solar generation",
+   "unit": "MWh"
+  },
+  {
+   "key": "water_withdrawal",
+   "pillar": "E",
+   "name": "取水量",
+   "name_en": "Water withdrawal",
+   "unit": "ML"
+  },
+  {
+   "key": "water_consumption",
+   "pillar": "E",
+   "name": "耗水量",
+   "name_en": "Water consumption",
+   "unit": "ML"
+  },
+  {
+   "key": "water_discharge",
+   "pillar": "E",
+   "name": "排水量",
+   "name_en": "Water discharge",
+   "unit": "ML"
+  },
+  {
+   "key": "hazardous_waste",
+   "pillar": "E",
+   "name": "有害廢棄物",
+   "name_en": "Hazardous waste",
+   "unit": "t"
+  },
+  {
+   "key": "nonhazardous_waste",
+   "pillar": "E",
+   "name": "無害廢棄物",
+   "name_en": "Nonhazardous waste",
+   "unit": "t"
+  },
+  {
+   "key": "waste_diversion",
+   "pillar": "E",
+   "name": "廢棄物回收率",
+   "name_en": "Waste diversion",
+   "unit": "%"
+  },
+  {
+   "key": "food_waste_diversion",
+   "pillar": "E",
+   "name": "廚餘回收率",
+   "name_en": "Food waste diversion",
+   "unit": "%"
+  },
+  {
+   "key": "cage_free_eggs",
+   "pillar": "E",
+   "name": "非籠養雞蛋比例",
+   "name_en": "Cage-free eggs",
+   "unit": "%"
+  },
+  {
+   "key": "sustainable_seafood",
+   "pillar": "E",
+   "name": "可持續海鮮比例",
+   "name_en": "Sustainable seafood",
+   "unit": "%"
+  },
+  {
+   "key": "annualized_energy_savings",
+   "pillar": "E",
+   "name": "年化節能量",
+   "name_en": "Annualized energy savings",
+   "unit": "MWh"
+  },
+  {
+   "key": "annualized_water_savings",
+   "pillar": "E",
+   "name": "年化節水量",
+   "name_en": "Annualized water savings",
+   "unit": "m³"
+  },
+  {
+   "key": "employees",
+   "pillar": "S",
+   "name": "員工人數",
+   "name_en": "Employees",
+   "unit": "people"
+  },
+  {
+   "key": "local_employees",
+   "pillar": "S",
+   "name": "本地員工比例",
+   "name_en": "Local employees",
+   "unit": "%"
+  },
+  {
+   "key": "female_employees",
+   "pillar": "S",
+   "name": "女性員工比例",
+   "name_en": "Female employees",
+   "unit": "%"
+  },
+  {
+   "key": "women_in_management",
+   "pillar": "S",
+   "name": "管理層女性比例",
+   "name_en": "Women in management",
+   "unit": "%"
+  },
+  {
+   "key": "women_in_junior_management",
+   "pillar": "S",
+   "name": "初級管理層女性比例",
+   "name_en": "Women in junior management",
+   "unit": "%"
+  },
+  {
+   "key": "employee_turnover",
+   "pillar": "S",
+   "name": "員工流失率",
+   "name_en": "Employee turnover",
+   "unit": "%"
+  },
+  {
+   "key": "training_hours",
+   "pillar": "S",
+   "name": "培訓總時數",
+   "name_en": "Training hours",
+   "unit": "hours"
+  },
+  {
+   "key": "training_per_employee",
+   "pillar": "S",
+   "name": "人均培訓時數",
+   "name_en": "Training per employee",
+   "unit": "hours"
+  },
+  {
+   "key": "work_injuries",
+   "pillar": "S",
+   "name": "工傷個案",
+   "name_en": "Work injuries",
+   "unit": "cases"
+  },
+  {
+   "key": "work_fatalities",
+   "pillar": "S",
+   "name": "工亡人數",
+   "name_en": "Work fatalities",
+   "unit": "people"
+  },
+  {
+   "key": "volunteer_hours",
+   "pillar": "S",
+   "name": "義工服務時數",
+   "name_en": "Volunteer hours",
+   "unit": "hours"
+  },
+  {
+   "key": "volunteer_activities",
+   "pillar": "S",
+   "name": "義工活動次數",
+   "name_en": "Volunteer activities",
+   "unit": "events"
+  },
+  {
+   "key": "community_support",
+   "pillar": "S",
+   "name": "社區投入金額",
+   "name_en": "Community support",
+   "unit": "USD"
+  },
+  {
+   "key": "local_procurement",
+   "pillar": "S",
+   "name": "本地採購比例",
+   "name_en": "Local procurement",
+   "unit": "%"
+  },
+  {
+   "key": "sme_procurement",
+   "pillar": "S",
+   "name": "中小企採購比例",
+   "name_en": "SME procurement",
+   "unit": "%"
+  },
+  {
+   "key": "new_sme_partnerships",
+   "pillar": "S",
+   "name": "新增中小企合作",
+   "name_en": "New SME partnerships",
+   "unit": "count"
+  },
+  {
+   "key": "partial_extraction",
+   "pillar": "S",
+   "name": "Partial extraction",
+   "name_en": "Partial extraction",
+   "unit": ""
+  },
+  {
+   "key": "2023",
+   "pillar": "G",
+   "name": "2023",
+   "name_en": "2023",
+   "unit": "2024"
+  },
+  {
+   "key": "female_directors",
+   "pillar": "G",
+   "name": "女性董事比例",
+   "name_en": "Female directors",
+   "unit": "%"
+  },
+  {
+   "key": "independent_directors",
+   "pillar": "G",
+   "name": "獨立董事比例",
+   "name_en": "Independent directors",
+   "unit": "%"
+  },
+  {
+   "key": "board_esg_committee",
+   "pillar": "G",
+   "name": "董事會轄下ESG委員會",
+   "name_en": "Board ESG committee",
+   "unit": "yes/no"
+  },
+  {
+   "key": "anti_corruption_training",
+   "pillar": "G",
+   "name": "反貪培訓",
+   "name_en": "Anti-corruption training",
+   "unit": "%"
+  },
+  {
+   "key": "corruption_cases",
+   "pillar": "G",
+   "name": "貪腐個案",
+   "name_en": "Corruption cases",
+   "unit": "cases"
+  },
+  {
+   "key": "privacy_incidents",
+   "pillar": "G",
+   "name": "Privacy incidents",
+   "name_en": "Privacy incidents",
+   "unit": "cases"
+  },
+  {
+   "key": "supplier_esg_audits",
+   "pillar": "G",
+   "name": "Supplier ESG audits",
+   "name_en": "Supplier ESG audits",
+   "unit": "%"
+  },
+  {
+   "key": "external_environmental_assurance",
+   "pillar": "G",
+   "name": "External environmental assurance",
+   "name_en": "External environmental assurance",
+   "unit": "yes/no"
+  },
+  {
+   "key": "responsible_gaming_training",
+   "pillar": "G",
+   "name": "負責任博彩培訓",
+   "name_en": "Responsible gaming training",
+   "unit": "people"
+  },
+  {
+   "key": "responsible_gaming_coverage",
+   "pillar": "G",
+   "name": "Responsible gaming coverage",
+   "name_en": "Responsible gaming coverage",
+   "unit": "%"
+  },
+  {
+   "key": "aml_training_coverage",
+   "pillar": "G",
+   "name": "AML training coverage",
+   "name_en": "AML training coverage",
+   "unit": "%"
+  },
+  {
+   "key": "non_gaming_investment",
+   "pillar": "G",
+   "name": "Non-gaming investment",
+   "name_en": "Non-gaming investment",
+   "unit": "MOP"
+  }
+ ],
+ "values": {
+  "2023": {
+   "sands": {
+    "2021": 2025
+   }
+  },
+  "scope_1": {
+   "sands": {
+    "2021": 25703,
+    "2022": 31253,
+    "2023": 94216,
+    "2024": 127885,
+    "2025": 132689
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": 15485.72,
+    "2025": 18531.18
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 12284
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": 8671,
+    "2024": 11109,
+    "2025": 12327
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "scope_2_location_based": {
+   "sands": {
+    "2021": 516082,
+    "2022": 348941,
+    "2023": 371489,
+    "2024": 253947,
+    "2025": 268641
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "scope_2_market_based": {
+   "sands": {
+    "2021": 483282,
+    "2022": 301064,
+    "2023": 220782,
+    "2024": 170632,
+    "2025": 162007
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "scope_2_basis_unspecified": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": 241474.27,
+    "2025": 247228.28
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 150950
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": 116902,
+    "2024": 120278,
+    "2025": 124293
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "scope_3": {
+   "sands": {
+    "2021": null,
+    "2022": 328681,
+    "2023": 504743,
+    "2024": 1408168,
+    "2025": 1000178
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 116761.14
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "scope_1_2_reported": {
+   "sands": {
+    "2021": 508985,
+    "2022": 332317,
+    "2023": 314998,
+    "2024": 298518,
+    "2025": 294696
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": 256959.99,
+    "2025": 265759.46
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": 160327,
+    "2025": 163234
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": 125574,
+    "2024": 131387,
+    "2025": 136620
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "absolute_emissions_reduction": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 61
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 35.6
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "energy_consumption": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": 781432,
+    "2024": 810354,
+    "2025": 836896
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "electricity_consumption": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": 691047,
+    "2024": 712174,
+    "2025": 734737
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "renewable_energy_consumption": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": 60,
+    "2025": 57
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "solar_generation": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "water_withdrawal": {
+   "sands": {
+    "2021": 5082,
+    "2022": 4801,
+    "2023": 6552,
+    "2024": 6718,
+    "2025": 6908
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "water_consumption": {
+   "sands": {
+    "2021": 1456,
+    "2022": 1146,
+    "2023": 1301,
+    "2024": 1303,
+    "2025": 1439
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "water_discharge": {
+   "sands": {
+    "2021": 3626,
+    "2022": 3655,
+    "2023": 5250,
+    "2024": 5415,
+    "2025": 5469
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "hazardous_waste": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": 27.28,
+    "2025": 16.69
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "nonhazardous_waste": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": 24052.83,
+    "2025": 25304.07
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "waste_diversion": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 21
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 18
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "food_waste_diversion": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 16
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "cage_free_eggs": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 97
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "sustainable_seafood": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 16
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "annualized_energy_savings": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 71700
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "annualized_water_savings": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 290000
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "employees": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "local_employees": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "female_employees": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "women_in_management": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 45
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "women_in_junior_management": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 47
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "employee_turnover": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "training_hours": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 763000
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "training_per_employee": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "work_injuries": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "work_fatalities": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "volunteer_hours": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "volunteer_activities": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 486
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "community_support": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 19170000
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "local_procurement": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 82
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "sme_procurement": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 24
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "new_sme_partnerships": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "female_directors": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 20
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "independent_directors": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 50
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "board_esg_committee": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 1
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "anti_corruption_training": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "corruption_cases": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "privacy_incidents": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "supplier_esg_audits": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "external_environmental_assurance": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 1
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "responsible_gaming_training": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "responsible_gaming_coverage": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "aml_training_coverage": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "non_gaming_investment": {
+   "sands": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "galaxy": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "wynn": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "mgm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "melco": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   },
+   "sjm": {
+    "2021": null,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": null
+   }
+  },
+  "partial_extraction": {
+   "sands": {
+    "2026": null
+   },
+   "galaxy": {
+    "2026": null
+   },
+   "wynn": {
+    "2026": null
+   },
+   "mgm": {
+    "2026": null
+   },
+   "melco": {
+    "2025": null
+   }
+  }
+ },
+ "coverage": {
+  "total": 1506,
+  "filled": 92,
+  "by_group": {
+   "galaxy": 11,
+   "sands": 49,
+   "melco": 10,
+   "mgm": 17,
+   "wynn": 5,
+   "sjm": 0
+  },
+  "by_pillar": {
+   "E": 80,
+   "S": 7,
+   "G": 5
+  }
+ },
+ "unmatched_companies": [
+  "Company",
+  "Coverage by operator"
+ ],
+ "unlabeled_metrics": [
+  "2023",
+  "AML training coverage",
+  "Absolute emissions reduction",
+  "External environmental assurance",
+  "Non-gaming investment",
+  "Partial extraction",
+  "Privacy incidents",
+  "Renewable energy consumption",
+  "Responsible gaming coverage",
+  "Scope 1",
+  "Scope 1+2 reported",
+  "Scope 2 basis unspecified",
+  "Scope 2 location-based",
+  "Scope 2 market-based",
+  "Scope 3",
+  "Supplier ESG audits"
+ ]
+}
