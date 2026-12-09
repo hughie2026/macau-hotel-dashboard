@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:28:04+00:00",
+ "updated": "2026-12-09T04:31:43+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-09",
@@ -141,7 +141,7 @@
     ],
     [
      "2026-12-06",
-     11
+     12
     ],
     [
      "2026-12-07",
@@ -149,16 +149,16 @@
     ],
     [
      "2026-12-08",
-     3
+     4
     ],
     [
      "2026-12-09",
      0
     ]
    ],
-   "total": 288,
+   "total": 290,
    "by_lang": {
-    "zh": 158,
+    "zh": 160,
     "en": 130
    },
    "publishers": [
@@ -175,6 +175,10 @@
      11
     ],
     [
+     "澳門會展經濟報",
+     11
+    ],
+    [
      "香港經濟日報HKET",
      11
     ],
@@ -184,10 +188,6 @@
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
-     10
-    ],
-    [
-     "澳門會展經濟報",
      10
     ],
     [
@@ -210,6 +210,13 @@
      "source": "Investing.com 香港 - 股市報價& 財經新聞",
      "lang": "zh",
      "date": "2026-12-08T13:12:16Z"
+    },
+    {
+     "title": "2026澳門國際馬拉松圓滿舉行",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHlWVEdYUUQ2VWhjN1h5d0hZRXhtcm9oX0diRGh6d2YtQ2drTHVaT0NSZjRmV3NUQlVRVGNIb0RfUkl3amtjTWV6Zk8xQkJYWDZtaEJNbzh3WnUzd1lkQUN0YmZmT0NPMTcwN3BITEpaOGFFemM2aElqazZFMWdORFpwV1pSYV9EVEZBdGlMMlAwRElnN3BFOWV3dmw0Zw?oc=5",
+     "source": "中央政府驻澳门联络办公室",
+     "lang": "zh",
+     "date": "2026-12-08T12:25:03Z"
     },
     {
      "title": "大行評級｜傑富瑞：澳門賭收進入12月開局疲弱，重申對短期前景保持審慎",
@@ -266,13 +273,6 @@
      "source": "GGRAsia",
      "lang": "en",
      "date": "2026-12-07T04:15:50Z"
-    },
-    {
-     "title": "IAG releases post-event highlights videos and 891 Official Photos from 2026 Asian Gaming Power 50 Gala Dinner at Macau’s Galaxy Resort",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUmo0MVJfdHA3WU9NbWpvcHkyNXo0a2FWSmpYcHJibzJqcGFVRG4yRlQxbDd6U0F4R0MzQ1kzeEpUbzJ4X0xqSEJXQzYyRXREV2o3cUpHVVJRbFd5ZTNxTFFTcUQ4cjFKNVVORXNCWmdJM19QelZpcVlORnp2bEhIZS16aUhFVUE5MngtVDdzM0FlclFhRjFGcEt6RlpkRDI5UkNNSm9yN2lwUWxIRTRDU1Z2S0pXYm9RYy1FWkxEcEtYRUktRk1NTUlGRzhJNTVZWTNyM3l4Uk8ta1NOZjlCV003cDF1Ul81dzVnOFZtMUpHbUw1UHc?oc=5",
-     "source": "IAG – Inside Asian Gaming",
-     "lang": "en",
-     "date": "2026-12-07T02:12:19Z"
     }
    ]
   },
@@ -1632,5 +1632,7 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "melco:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%96%B0%E6%BF%A0%E5%8D%9A%E4%BA%9E%22+OR+%22%E6%96%B0%E6%BF%A0%E5%A4%A9%E5%9C%B0%22+OR+%22%E6%96%B0%E6"
+ }
 }
