@@ -1,19 +1,380 @@
+/* ===========================================================
+   澳門酒店業品牌分析面板 — 中英雙語
+   =========================================================== */
+
 const VIOLET = "#57068c";
 const VIOLET_DARK = "#330662";
 const RED = "#b5121b";
-const OTHER = { name: "其他 / 獨立", color: "#9a9a9a" };
-const SOURCES = {
-  osm: "OpenStreetMap",
-  pageviews: "維基瀏覽量",
-  news: "新聞",
-  stocks: "股價",
-  financials: "財報",
-  gdelt: "GDELT 語調",
-  sec: "SEC 財報",
-};
-const LANG_NAMES = { en: "英文", zh: "中文" };
+const OTHER_COLOR = "#9a9a9a";
 
-// ECharts 主題：紫灰配色，與頁面一致
+const SUPPORTED = ["zh", "en"];
+
+// 數據未重新抓取時的英文備援（meta.json / pageviews.json 有 name_en 就優先用）
+const GROUP_EN = {
+  galaxy: "Galaxy Entertainment",
+  sands: "Sands China",
+  melco: "Melco Resorts",
+  mgm: "MGM China",
+  wynn: "Wynn Macau",
+  sjm: "SJM Holdings",
+};
+const WIKI_LANG_EN = {
+  en: "English", zh: "Chinese", "zh-yue": "Cantonese",
+  ja: "Japanese", ko: "Korean", pt: "Portuguese",
+};
+
+const SOURCE_KEYS = [
+  ["osm", "src.osm"],
+  ["pageviews", "src.pageviews"],
+  ["news", "src.news"],
+  ["stocks", "src.stocks"],
+  ["financials", "src.financials"],
+  ["gdelt", "src.gdelt"],
+  ["sec", "src.sec"],
+];
+
+/* ---------------------- 字典 ---------------------- */
+
+const I18N = {
+  zh: {
+    "page.title": "澳門酒店業品牌分析 | Macau Hotel Brand Analytics",
+    "skip": "跳到主要內容",
+    "utility.project": "開放數據研究項目",
+    "utility.update": "數據每 6 小時自動更新",
+    "lang.switch": "語言",
+    "nav.label": "主導覽",
+    "nav.overview": "概覽",
+    "nav.map": "地圖",
+    "nav.groups": "集團比較",
+    "nav.attention": "國際關注度",
+    "nav.media": "媒體聲量",
+    "nav.stocks": "股價",
+    "nav.finance": "財務",
+    "nav.hotels": "酒店清單",
+    "nav.about": "數據說明",
+
+    "hero.title": "澳門酒店業品牌分析",
+    "hero.lead": "整合 OpenStreetMap、多語言維基百科瀏覽量、中英文新聞報導、股價與上市公司財報，追蹤六大綜合度假村集團在澳門的酒店佈局、品牌關注度與市場表現。",
+
+    "overview.title": "關鍵指標",
+    "map.title": "酒店分佈",
+    "map.intro": "大圓點為六大集團旗下酒店，小灰點為其他或獨立酒店。點擊圓點查看詳情。",
+
+    "groups.title": "集團比較",
+    "groups.count": "各集團酒店數量",
+    "groups.count.note": "來源：OpenStreetMap。歸屬按名稱關鍵字判斷，見 scripts/config.py。",
+    "groups.brands": "國際酒店品牌",
+    "groups.brands.note": "來源：OpenStreetMap 的 brand 標籤，只統計有填寫此標籤的酒店。",
+    "groups.change": "上市集團一年漲跌",
+    "source.yahoo": "來源：Yahoo Finance。",
+
+    "attention.title": "國際關注度",
+    "attention.intro": "各集團旗下度假村在維基百科的瀏覽量。不同語言版本的讀者大致對應不同客源市場。中國內地無法訪問維基百科，中文瀏覽量主要來自港澳台和海外華人。",
+    "attention.views": "英文維基百科日瀏覽量（7 日平均）",
+    "attention.langs": "過去 30 日各語言瀏覽量",
+    "attention.langmix": "各集團的讀者語言結構",
+    "attention.langmix.note": "各語言佔該集團過去 30 日總瀏覽量的百分比。",
+
+    "media.title": "媒體聲量",
+    "media.intro": "每 6 小時從 Google News 收集提及各集團旗下品牌的中英文報導，逐次累積，最長保留 90 日。",
+    "media.volume": "每日報導量（7 日平均）",
+    "media.sov": "媒體聲量佔比",
+    "media.sov.note": "各集團在統計期間內的報導數比例。同一篇報導提及多個集團時會分別計算。",
+    "media.latest": "最新報導",
+
+    "stocks.title": "上市集團股價",
+    "stocks.intro": "以一年前收市價為 100 的指數走勢，方便比較不同貨幣和價位的股票。",
+    "stocks.note": "來源：Yahoo Finance，經除權息調整。",
+
+    "finance.title": "上市公司財務數據",
+    "finance.intro": "六大承批公司上市主體的年度損益表。各公司按申報貨幣換算為美元，港元按 1 美元 = 7.8 港元換算。",
+    "finance.rev": "年度收入",
+    "finance.ni": "年度淨利潤",
+    "finance.sec": "美國母公司季度收入",
+    "finance.ni.note": "單位：{unit}。來源：Yahoo Finance。",
+    "finance.sec.note": "單位：{unit}。來源：SEC EDGAR。母公司全球合併數字，包括澳門以外的業務。",
+
+    "hotels.title": "酒店清單",
+    "hotels.search": "搜尋",
+    "hotels.search.ph": "輸入酒店名稱、集團或品牌",
+    "th.name": "名稱",
+    "th.name_en": "英文名",
+    "th.group": "集團",
+    "th.stars": "星級",
+    "th.brand": "品牌",
+    "th.osm": "OSM",
+    "table.view": "查看 →",
+    "table.count": "顯示 {n} / {total} 間酒店",
+
+    "about.title": "數據說明",
+    "about.osm": "澳門所有標記為酒店的地點，包括名稱、座標、星級和品牌。授權：ODbL。",
+    "about.pageviews": "各綜合度假村在英、中、粵、日、韓、葡文維基百科的每日瀏覽量。不含中國內地讀者。",
+    "about.news": "中英文新聞報導，每次抓取最近 7 日並累積保存。每個查詢每次最多返回 100 篇，熱門集團的報導量可能被低估。",
+    "about.yahoo": "六大承批公司上市主體的日收市價和年度損益表。非官方介面，僅供研究參考。",
+    "about.gdelt.title": "GDELT（可選）",
+    "about.gdelt": "新聞語調分數，由機器自動評分，適合看趨勢。抓取失敗時改為顯示主要報導媒體。",
+    "about.sec.title": "SEC EDGAR（可選）",
+    "about.sec": "美國上市母公司的季度收入。需要在倉庫 Secrets 設定 SEC_CONTACT 才會抓取。",
+
+    "footer.credits": "地圖與酒店數據 © OpenStreetMap contributors (ODbL)；Wikimedia Pageviews；Google News；Yahoo Finance；The GDELT Project；SEC EDGAR。新聞標題連結至原出處。",
+    "footer.disclaimer": "本站為獨立研究項目，與任何酒店集團均無關聯。數據僅供研究參考，不構成投資建議。",
+
+    "src.osm": "OpenStreetMap",
+    "src.pageviews": "維基瀏覽量",
+    "src.news": "新聞",
+    "src.stocks": "股價",
+    "src.financials": "財報",
+    "src.gdelt": "GDELT 語調",
+    "src.sec": "SEC 財報",
+    "status.pending": "數據準備中，首次更新完成後會自動顯示。",
+    "status.ok": "{label} · 更新於 {time}",
+    "status.fail": "{label} · 最近一次抓取失敗",
+    "status.failStale": "{label} · 最近一次抓取失敗，顯示 {time} 的數據",
+
+    "kpi.hotels": "OSM 收錄酒店",
+    "kpi.hotels.unit": "間",
+    "kpi.groups": "六大集團旗下",
+    "kpi.groups.unit": "間，佔 {pct}%",
+    "kpi.news": "近 {days} 日收集報導",
+    "kpi.news.unit": "篇，中英文",
+    "kpi.up": "一年上漲的上市集團",
+    "kpi.up.unit": "家",
+
+    "axis.views": "日瀏覽量",
+    "axis.news": "篇 / 日",
+    "tooltip.sov": "{b}<br>{c} 篇（{d}%）",
+    "tone.title": "平均新聞語調",
+    "tone.note": "來源：GDELT，過去 3 個月每日語調的平均值。0 為中性，正數偏正面，負數偏負面。由機器自動評分，適合看趨勢。",
+    "tone.tip": "{name}<br>平均語調 {v}",
+    "pub.title": "主要報導媒體",
+    "pub.note": "統計期間內報導六大集團最多的媒體，按報導篇數排列。來源：Google News RSS。",
+
+    "views.note": "來源：Wikimedia Pageviews API。",
+    "views.missing": " 以下條目不存在，已跳過：{list}",
+    "langs.note": "統計期間：{from} 至 {to}。有對應語言條目的度假村數量：{coverage}。",
+    "news.note": "統計期間：{from} 至 {to}，共 {days} 日，自開始收集起累積。",
+    "news.short": "收集時間尚短，走勢會隨每次更新逐步完整。",
+    "news.failed": " 本次部分查詢失敗：{list}。",
+    "fin.note": "單位：{unit}。申報貨幣：{cur}。來源：Yahoo Finance。",
+    "fin.stale": " {list} 本次更新失敗，顯示上次的數據。",
+
+    "unit.fin": "億美元",
+    "unit.finValue": "{v} 億美元",
+    "other.group": "其他 / 獨立",
+    "unnamed": "(未命名)",
+    "lang.en": "英文",
+    "lang.zh": "中文",
+    "popup.brand": "品牌",
+    "popup.stars": "星級",
+    "list.sep": "、",
+  },
+
+  en: {
+    "page.title": "Macau Hotel Brand Analytics",
+    "skip": "Skip to main content",
+    "utility.project": "Open data research project",
+    "utility.update": "Data refreshed every 6 hours",
+    "lang.switch": "Language",
+    "nav.label": "Main navigation",
+    "nav.overview": "Overview",
+    "nav.map": "Map",
+    "nav.groups": "Groups",
+    "nav.attention": "Attention",
+    "nav.media": "Media",
+    "nav.stocks": "Shares",
+    "nav.finance": "Financials",
+    "nav.hotels": "Directory",
+    "nav.about": "Data",
+
+    "hero.title": "Macau Hotel Brand Analytics",
+    "hero.lead": "Combining OpenStreetMap, multilingual Wikipedia pageviews, Chinese and English news coverage, share prices and listed-company financials to track how Macau's six integrated resort groups compare on footprint, brand attention and market performance.",
+
+    "overview.title": "Key metrics",
+    "map.title": "Where the hotels are",
+    "map.intro": "Large dots are hotels belonging to the six groups; small grey dots are other or independent hotels. Click a dot for details.",
+
+    "groups.title": "Group comparison",
+    "groups.count": "Hotels per group",
+    "groups.count.note": "Source: OpenStreetMap. Group attribution is keyword-based; see scripts/config.py.",
+    "groups.brands": "International hotel brands",
+    "groups.brands.note": "Source: the OpenStreetMap brand tag; only hotels carrying that tag are counted.",
+    "groups.change": "One-year share price change",
+    "source.yahoo": "Source: Yahoo Finance.",
+
+    "attention.title": "Global attention",
+    "attention.intro": "Wikipedia pageviews for each group's resorts. Language editions roughly correspond to different source markets. Wikipedia is not accessible from mainland China, so Chinese pageviews come mainly from Hong Kong, Macau, Taiwan and overseas Chinese readers.",
+    "attention.views": "Daily pageviews, English Wikipedia (7-day average)",
+    "attention.langs": "Pageviews by language, past 30 days",
+    "attention.langmix": "Reader language mix by group",
+    "attention.langmix.note": "Each language as a share of the group's total pageviews over the past 30 days.",
+
+    "media.title": "Media coverage",
+    "media.intro": "Chinese and English articles mentioning each group's brands, collected from Google News every 6 hours, accumulated and kept for up to 90 days.",
+    "media.volume": "Articles per day (7-day average)",
+    "media.sov": "Share of voice",
+    "media.sov.note": "Each group's share of articles over the period. An article mentioning several groups is counted for each.",
+    "media.latest": "Latest coverage",
+
+    "stocks.title": "Share prices",
+    "stocks.intro": "Indexed to 100 at the closing price one year ago, so stocks in different currencies and price ranges can be compared.",
+    "stocks.note": "Source: Yahoo Finance, adjusted for dividends and splits.",
+
+    "finance.title": "Listed company financials",
+    "finance.intro": "Annual income statements for the listed entities of the six concessionaires, converted to US dollars from the reporting currency (HKD at US$1 = HK$7.8).",
+    "finance.rev": "Annual revenue",
+    "finance.ni": "Annual net income",
+    "finance.sec": "US parent quarterly revenue",
+    "finance.ni.note": "Unit: {unit}. Source: Yahoo Finance.",
+    "finance.sec.note": "Unit: {unit}. Source: SEC EDGAR. Consolidated group figures, including operations outside Macau.",
+
+    "hotels.title": "Hotel directory",
+    "hotels.search": "Search",
+    "hotels.search.ph": "Hotel name, group or brand",
+    "th.name": "Local name",
+    "th.name_en": "English name",
+    "th.group": "Group",
+    "th.stars": "Stars",
+    "th.brand": "Brand",
+    "th.osm": "OSM",
+    "table.view": "View →",
+    "table.count": "Showing {n} of {total} hotels",
+
+    "about.title": "About the data",
+    "about.osm": "Every place in Macau tagged as a hotel, with name, coordinates, star rating and brand. Licence: ODbL.",
+    "about.pageviews": "Daily pageviews for each integrated resort on the English, Chinese, Cantonese, Japanese, Korean and Portuguese Wikipedias. Excludes readers in mainland China.",
+    "about.news": "Chinese and English news coverage. Each run fetches the past 7 days and adds to the archive. A query returns at most 100 items per run, so the busiest groups may be understated.",
+    "about.yahoo": "Daily closing prices and annual income statements for the listed entities of the six concessionaires. Unofficial interface, for research only.",
+    "about.gdelt.title": "GDELT (optional)",
+    "about.gdelt": "Machine-scored news tone, best read as a trend. Falls back to top publishers when the fetch fails.",
+    "about.sec.title": "SEC EDGAR (optional)",
+    "about.sec": "Quarterly revenue of the US-listed parent companies. Only fetched when SEC_CONTACT is set in the repository secrets.",
+
+    "footer.credits": "Map and hotel data © OpenStreetMap contributors (ODbL); Wikimedia Pageviews; Google News; Yahoo Finance; The GDELT Project; SEC EDGAR. Headlines link to the original source.",
+    "footer.disclaimer": "An independent research project, not affiliated with any hotel group. Data is for research only and is not investment advice.",
+
+    "src.osm": "OpenStreetMap",
+    "src.pageviews": "Wikipedia pageviews",
+    "src.news": "News",
+    "src.stocks": "Share prices",
+    "src.financials": "Financials",
+    "src.gdelt": "GDELT tone",
+    "src.sec": "SEC filings",
+    "status.pending": "Data is being prepared and will appear after the first update.",
+    "status.ok": "{label} · updated {time}",
+    "status.fail": "{label} · last fetch failed",
+    "status.failStale": "{label} · last fetch failed, showing data from {time}",
+
+    "kpi.hotels": "Hotels in OpenStreetMap",
+    "kpi.hotels.unit": "hotels",
+    "kpi.groups": "Run by the six groups",
+    "kpi.groups.unit": "hotels, {pct}% of the total",
+    "kpi.news": "Articles collected in {days} days",
+    "kpi.news.unit": "articles, English and Chinese",
+    "kpi.up": "Groups up over one year",
+    "kpi.up.unit": "listed groups",
+
+    "axis.views": "Pageviews / day",
+    "axis.news": "Articles / day",
+    "tooltip.sov": "{b}<br>{c} articles ({d}%)",
+    "tone.title": "Average news tone",
+    "tone.note": "Source: GDELT, average of daily tone over the past 3 months. 0 is neutral, positive is more favourable, negative less. Machine-scored, best read as a trend.",
+    "tone.tip": "{name}<br>Average tone {v}",
+    "pub.title": "Top publishers",
+    "pub.note": "Outlets publishing the most articles about the six groups over the period, ranked by article count. Source: Google News RSS.",
+
+    "views.note": "Source: Wikimedia Pageviews API.",
+    "views.missing": " These articles do not exist and were skipped: {list}",
+    "langs.note": "Period: {from} to {to}. Resorts with an article in each language: {coverage}.",
+    "news.note": "Period: {from} to {to}, {days} days, accumulated since collection began.",
+    "news.short": "Collection has just started, so the trend will fill in with each update.",
+    "news.failed": " Some queries failed this run: {list}.",
+    "fin.note": "Unit: {unit}. Reporting currency: {cur}. Source: Yahoo Finance.",
+    "fin.stale": " {list} failed to update this run; the previous figures are shown.",
+
+    "unit.fin": "US$ billion",
+    "unit.finValue": "US${v}bn",
+    "other.group": "Other / independent",
+    "unnamed": "(unnamed)",
+    "lang.en": "English",
+    "lang.zh": "Chinese",
+    "popup.brand": "Brand",
+    "popup.stars": "Stars",
+    "list.sep": ", ",
+  },
+};
+
+/* ---------------------- 語言工具 ---------------------- */
+
+function store(key, value) {
+  try {
+    if (value === undefined) return localStorage.getItem(key);
+    localStorage.setItem(key, value);
+  } catch (e) {
+    /* 隱私模式下忽略 */
+  }
+  return null;
+}
+
+function detectLang() {
+  const q = new URLSearchParams(location.search).get("lang");
+  if (SUPPORTED.includes(q)) return q;
+  const saved = store("lang");
+  if (SUPPORTED.includes(saved)) return saved;
+  return (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en";
+}
+
+let LANG = detectLang();
+
+function t(key, vars) {
+  let s = I18N[LANG][key] ?? I18N.zh[key] ?? key;
+  if (vars) for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(v);
+  return s;
+}
+
+const joinList = (arr) => arr.join(t("list.sep"));
+
+/* ---------------------- 通用工具 ---------------------- */
+
+const esc = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+const fmtTime = (iso) =>
+  iso
+    ? new Date(iso).toLocaleString(LANG === "zh" ? "zh-HK" : "en-GB", {
+        timeZone: "Asia/Macau",
+        hour12: false,
+      })
+    : "";
+
+// 中文用億美元，英文用十億美元，避免讀者換算
+const finScale = () => (LANG === "zh" ? 1e8 : 1e9);
+const toFin = (v) => +(v / finScale()).toFixed(2);
+const finValue = (v) => (v == null ? "—" : t("unit.finValue", { v }));
+
+const lineLegend = { type: "scroll", icon: "rect", itemWidth: 14, itemHeight: 4 };
+
+const movingAvg = (points, n, digits = 0) =>
+  points.map((p, i) => {
+    const win = points.slice(Math.max(0, i - n + 1), i + 1);
+    return [p[0], +(win.reduce((s, x) => s + x[1], 0) / win.length).toFixed(digits)];
+  });
+
+const sortedPoints = (m) => [...m.entries()].sort((a, b) => (a[0] < b[0] ? -1 : 1));
+
+async function load(name) {
+  try {
+    const r = await fetch(`data/${name}.json?t=${Date.now()}`);
+    if (!r.ok) throw new Error(r.status);
+    return await r.json();
+  } catch (e) {
+    console.warn(`載入 ${name} 失敗`, e);
+    return null;
+  }
+}
+
+/* ---------------------- ECharts 主題 ---------------------- */
+
 const FONT = getComputedStyle(document.body).fontFamily;
 const axisBase = {
   axisLine: { lineStyle: { color: "#b3b3b3" } },
@@ -37,41 +398,36 @@ echarts.registerTheme("nyu", {
   tooltip: { backgroundColor: VIOLET_DARK, borderWidth: 0, textStyle: { color: "#fff" } },
 });
 
-async function load(name) {
-  try {
-    const r = await fetch(`data/${name}.json?t=${Date.now()}`);
-    if (!r.ok) throw new Error(r.status);
-    return await r.json();
-  } catch (e) {
-    console.warn(`載入 ${name} 失敗`, e);
-    return null;
+/* ---------------------- 狀態 ---------------------- */
+
+let DATA = null;
+const CHARTS = [];
+const HIDDEN = new Set();
+let MAP = null;
+let drawTable = () => {};
+
+function chart(id, option) {
+  const el = document.getElementById(id);
+  if (!el) return null;
+  const c = echarts.init(el, "nyu");
+  c.setOption(option);
+  CHARTS.push(c);
+  return c;
+}
+window.addEventListener("resize", () => CHARTS.forEach((c) => c.resize()));
+
+function hide(el) {
+  if (el) {
+    el.hidden = true;
+    HIDDEN.add(el);
   }
 }
 
-const esc = (s) =>
-  String(s ?? "").replace(/[&<>"']/g, (c) =>
-    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-
-const fmtTime = (iso) =>
-  iso ? new Date(iso).toLocaleString("zh-HK", { timeZone: "Asia/Macau", hour12: false }) : "";
-
-const toYi = (v) => +(v / 1e8).toFixed(2); // 美元 -> 億美元
-const yi = (v) => (v == null ? "—" : `${v} 億美元`);
-const lineLegend = { type: "scroll", icon: "rect", itemWidth: 14, itemHeight: 4 };
-
-function chart(id, option) {
-  const c = echarts.init(document.getElementById(id), "nyu");
-  c.setOption(option);
-  window.addEventListener("resize", () => c.resize());
-  return c;
-}
-
-// 沒有數據的卡片整張隱藏；整個區段都沒有內容時，連同導覽連結一起隱藏
 function hideSection(id) {
   const s = document.getElementById(id);
   if (!s) return;
-  s.hidden = true;
-  document.querySelectorAll(`.site-nav a[href="#${id}"]`).forEach((a) => (a.hidden = true));
+  hide(s);
+  document.querySelectorAll(`.site-nav a[href="#${id}"]`).forEach(hide);
 }
 
 function hideCard(id) {
@@ -79,14 +435,13 @@ function hideCard(id) {
   if (!el) return;
   const card = el.closest(".card");
   if (!card) return;
-  card.hidden = true;
+  hide(card);
   const section = card.closest("section.band");
   if (section && [...section.querySelectorAll(".card")].every((c) => c.hidden)) {
     hideSection(section.id);
   }
 }
 
-// 某個區段出錯時只影響它自己
 function run(fn, onError) {
   try {
     fn();
@@ -96,31 +451,102 @@ function run(fn, onError) {
   }
 }
 
-function movingAvg(points, n, digits = 0) {
-  return points.map((p, i) => {
-    const win = points.slice(Math.max(0, i - n + 1), i + 1);
-    return [p[0], +(win.reduce((s, x) => s + x[1], 0) / win.length).toFixed(digits)];
+/* ---------------------- 集團與語言名稱 ---------------------- */
+
+function gInfo(key) {
+  const g = (DATA?.meta?.groups ?? {})[key];
+  if (!g) return { name: t("other.group"), color: OTHER_COLOR };
+  const name = LANG === "en" ? g.name_en || GROUP_EN[key] || g.name : g.name;
+  return { name, color: g.color || OTHER_COLOR };
+}
+
+const langName = (code, l) =>
+  LANG === "en" ? l?.name_en || WIKI_LANG_EN[code] || l?.name || code : l?.name || code;
+
+const localName = (n) => (n === "(未命名)" ? t("unnamed") : n || "");
+const hotelName = (h) => (LANG === "en" ? h.name_en || localName(h.name) : h.name);
+function hotelAlt(h) {
+  const other = LANG === "en" ? localName(h.name) : h.name_en;
+  return other && other !== hotelName(h) ? other : "";
+}
+
+/* ---------------------- 啟動 ---------------------- */
+
+(async function init() {
+  const names = ["meta", "osm_hotels", "pageviews", "stocks", "financials", "news", "gdelt", "sec"];
+  const [meta, osm, views, stocks, fin, news, gdelt, sec] = await Promise.all(names.map(load));
+  DATA = { meta, osm, views, stocks, fin, news, gdelt, sec };
+
+  const searchEl = document.getElementById("search");
+  searchEl.addEventListener("input", (e) => drawTable(e.target.value));
+
+  document.getElementById("lang-switch").addEventListener("click", (e) => {
+    const btn = e.target.closest("button[data-lang]");
+    if (!btn || btn.dataset.lang === LANG) return;
+    LANG = btn.dataset.lang;
+    store("lang", LANG);
+    render();
+  });
+
+  render();
+})();
+
+function applyStaticText() {
+  document.documentElement.lang = LANG === "zh" ? "zh-Hant" : "en";
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    el.textContent = t(el.dataset.i18n);
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach((el) => {
+    el.placeholder = t(el.dataset.i18nPh);
+  });
+  document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+    el.setAttribute("aria-label", t(el.dataset.i18nAria));
+  });
+  document.querySelectorAll("#lang-switch button[data-lang]").forEach((b) => {
+    b.setAttribute("aria-pressed", String(b.dataset.lang === LANG));
   });
 }
 
-const sortedPoints = (m) => [...m.entries()].sort((a, b) => (a[0] < b[0] ? -1 : 1));
+function teardown() {
+  CHARTS.splice(0).forEach((c) => c.dispose());
+  if (MAP) {
+    MAP.remove();
+    MAP = null;
+  }
+  HIDDEN.forEach((el) => (el.hidden = false));
+  HIDDEN.clear();
+  ["status", "kpis", "map-legend", "news-list"].forEach((id) => {
+    document.getElementById(id)?.replaceChildren();
+  });
+  document.querySelector("#table tbody")?.replaceChildren();
+  ["views-note", "langs-note", "news-note", "tone-note", "fin-note", "table-count"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = "";
+  });
+}
 
-(async function main() {
-  const names = ["meta", "osm_hotels", "pageviews", "stocks", "financials", "news", "gdelt", "sec"];
-  const [meta, osm, views, stocks, fin, news, gdelt, sec] = await Promise.all(names.map(load));
+function render() {
+  applyStaticText();
+  teardown();
 
-  const groups = meta?.groups ?? {};
-  const gInfo = (k) => groups[k] ?? OTHER;
-  const groupKeys = [...Object.keys(groups), null];
+  const { meta, osm, views, stocks, fin, news, gdelt, sec } = DATA;
+
+  // 固定單位說明
+  document.getElementById("fin-ni-note").textContent =
+    t("finance.ni.note", { unit: t("unit.fin") });
+  document.getElementById("sec-note").textContent =
+    t("finance.sec.note", { unit: t("unit.fin") });
+
+  const groupKeys = [...Object.keys(meta?.groups ?? {}), null];
 
   run(() => renderStatus(meta));
   run(() => renderKpis(osm, stocks, news), () => hideSection("overview"));
 
   if (osm?.hotels?.length) {
-    run(() => renderMap(osm.hotels, groupKeys, gInfo), () => hideSection("map-section"));
-    run(() => renderCount(osm.hotels, groupKeys, gInfo), () => hideCard("chart-count"));
+    run(() => renderMap(osm.hotels, groupKeys), () => hideSection("map-section"));
+    run(() => renderCount(osm.hotels, groupKeys), () => hideCard("chart-count"));
     run(() => renderBrands(osm.hotels), () => hideCard("chart-brands"));
-    run(() => renderTable(osm.hotels, gInfo), () => hideSection("hotels"));
+    run(() => renderTable(osm.hotels), () => hideSection("hotels"));
   } else {
     hideSection("map-section");
     hideSection("hotels");
@@ -129,50 +555,55 @@ const sortedPoints = (m) => [...m.entries()].sort((a, b) => (a[0] < b[0] ? -1 : 
   }
 
   if (views?.articles) {
-    run(() => renderViews(views, gInfo), () => hideCard("chart-views"));
-    run(() => renderLangs(views, gInfo), () => ["chart-langs", "chart-langmix"].forEach(hideCard));
+    run(() => renderViews(views), () => hideCard("chart-views"));
+    run(() => renderLangs(views), () => ["chart-langs", "chart-langmix"].forEach(hideCard));
   } else {
     ["chart-views", "chart-langs", "chart-langmix"].forEach(hideCard);
   }
 
   const hasNews = news?.groups && Object.values(news.groups).some((g) => g.total > 0);
   if (hasNews) {
-    run(() => renderNewsVolume(news, gInfo), () => hideCard("chart-news"));
-    run(() => renderSov(news, gInfo), () => hideCard("chart-sov"));
-    run(() => renderNewsList(news, gInfo), () => hideCard("news-list"));
+    run(() => renderNewsVolume(news), () => hideCard("chart-news"));
+    run(() => renderSov(news), () => hideCard("chart-sov"));
+    run(() => renderNewsList(news), () => hideCard("news-list"));
   } else {
     ["chart-news", "chart-sov", "news-list"].forEach(hideCard);
   }
-  run(() => renderToneOrPublishers(gdelt, hasNews ? news : null, gInfo), () => hideCard("chart-tone"));
+  run(() => renderToneOrPublishers(gdelt, hasNews ? news : null), () => hideCard("chart-tone"));
 
   if (stocks?.tickers) {
-    run(() => renderStocks(stocks.tickers, gInfo), () => hideCard("chart-stocks"));
-    run(() => renderChange(stocks.tickers, gInfo), () => hideCard("chart-change"));
+    run(() => renderStocks(stocks.tickers), () => hideCard("chart-stocks"));
+    run(() => renderChange(stocks.tickers), () => hideCard("chart-change"));
   } else {
     hideCard("chart-stocks");
     hideCard("chart-change");
   }
 
-  run(() => renderFin(fin, "revenue", "chart-fin-rev", gInfo), () => hideCard("chart-fin-rev"));
-  run(() => renderFin(fin, "net_income", "chart-fin-ni", gInfo), () => hideCard("chart-fin-ni"));
-  run(() => renderFinNote(fin, gInfo));
-  run(() => renderSec(sec, gInfo), () => hideCard("chart-sec-rev"));
-})();
+  run(() => renderFin(fin, "revenue", "chart-fin-rev"), () => hideCard("chart-fin-rev"));
+  run(() => renderFin(fin, "net_income", "chart-fin-ni"), () => hideCard("chart-fin-ni"));
+  run(() => renderFinNote(fin));
+  run(() => renderSec(sec), () => hideCard("chart-sec-rev"));
+}
+
+/* ---------------------- 各區塊 ---------------------- */
 
 function renderStatus(meta) {
   const el = document.getElementById("status");
   if (!meta) {
-    el.textContent = "數據準備中，首次更新完成後會自動顯示。";
+    el.textContent = t("status.pending");
     return;
   }
-  for (const [key, label] of Object.entries(SOURCES)) {
+  for (const [key, labelKey] of SOURCE_KEYS) {
     const m = meta[key];
     if (!m || m.disabled) continue;
+    const label = t(labelKey);
     const span = document.createElement("span");
     span.className = "badge " + (m.ok ? "ok" : "bad");
     span.textContent = m.ok
-      ? `${label} · 更新於 ${fmtTime(m.updated)}`
-      : `${label} · 最近一次抓取失敗${m.updated ? `，顯示 ${fmtTime(m.updated)} 的數據` : ""}`;
+      ? t("status.ok", { label, time: fmtTime(m.updated) })
+      : m.updated
+      ? t("status.failStale", { label, time: fmtTime(m.updated) })
+      : t("status.fail", { label });
     if (!m.ok && m.last_error) span.title = m.last_error;
     el.appendChild(span);
   }
@@ -183,17 +614,27 @@ function renderKpis(osm, stocks, news) {
   if (osm?.hotels?.length) {
     const n = osm.hotels.length;
     const inGroups = osm.hotels.filter((h) => h.group).length;
-    items.push(["OSM 收錄酒店", n.toLocaleString(), "間"]);
-    items.push(["六大集團旗下", inGroups.toLocaleString(), `間，佔 ${Math.round((inGroups / n) * 100)}%`]);
+    items.push([t("kpi.hotels"), n.toLocaleString(), t("kpi.hotels.unit")]);
+    items.push([
+      t("kpi.groups"),
+      inGroups.toLocaleString(),
+      t("kpi.groups.unit", { pct: Math.round((inGroups / n) * 100) }),
+    ]);
   }
   if (news?.groups) {
     const total = Object.values(news.groups).reduce((s, g) => s + (g.total || 0), 0);
-    if (total) items.push([`近 ${news.days} 日收集報導`, total.toLocaleString(), "篇，中英文"]);
+    if (total) {
+      items.push([
+        t("kpi.news", { days: news.days }),
+        total.toLocaleString(),
+        t("kpi.news.unit"),
+      ]);
+    }
   }
   if (stocks?.tickers) {
     const list = Object.values(stocks.tickers);
     const up = list.filter((s) => s.change_1y_pct >= 0).length;
-    items.push(["一年上漲的上市集團", `${up} / ${list.length}`, "家"]);
+    items.push([t("kpi.up"), `${up} / ${list.length}`, t("kpi.up.unit")]);
   }
   if (!items.length) return hideSection("overview");
 
@@ -201,31 +642,27 @@ function renderKpis(osm, stocks, news) {
   for (const [label, value, unit] of items) {
     const div = document.createElement("div");
     div.className = "kpi";
-    const l = document.createElement("div");
-    l.className = "kpi-label";
-    l.textContent = label;
-    const v = document.createElement("div");
-    v.className = "kpi-value";
-    v.textContent = value;
-    const u = document.createElement("div");
-    u.className = "kpi-unit";
-    u.textContent = unit;
-    div.append(l, v, u);
+    for (const [cls, text] of [["kpi-label", label], ["kpi-value", value], ["kpi-unit", unit]]) {
+      const d = document.createElement("div");
+      d.className = cls;
+      d.textContent = text;
+      div.appendChild(d);
+    }
     box.appendChild(div);
   }
 }
 
-function renderMap(hotels, keys, gInfo) {
-  const map = L.map("map", { scrollWheelZoom: false }).setView([22.165, 113.56], 13);
+function renderMap(hotels, keys) {
+  MAP = L.map("map", { scrollWheelZoom: false }).setView([22.165, 113.56], 13);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
     attribution: "© OpenStreetMap contributors",
-  }).addTo(map);
+  }).addTo(MAP);
 
-  // 先畫獨立酒店，集團酒店疊在上層
   const sorted = hotels.slice().sort((a, b) => (a.group ? 1 : 0) - (b.group ? 1 : 0));
   for (const h of sorted) {
     const g = gInfo(h.group);
+    const alt = hotelAlt(h);
     L.circleMarker([h.lat, h.lon], {
       radius: h.group ? 8 : 4,
       color: "#fff",
@@ -235,11 +672,11 @@ function renderMap(hotels, keys, gInfo) {
     })
       .bindPopup(
         `<div class="popup-group" style="border-color:${g.color}">${esc(g.name)}</div>` +
-        `<strong>${esc(h.name)}</strong>` +
-        (h.name_en ? `<br>${esc(h.name_en)}` : "") +
-        (h.brand ? `<br>品牌：${esc(h.brand)}` : "") +
-        (h.stars ? `<br>星級：${esc(h.stars)}` : ""))
-      .addTo(map);
+        `<strong>${esc(hotelName(h))}</strong>` +
+        (alt ? `<br>${esc(alt)}` : "") +
+        (h.brand ? `<br>${t("popup.brand")}：${esc(h.brand)}` : "") +
+        (h.stars ? `<br>${t("popup.stars")}：${esc(h.stars)}` : ""))
+      .addTo(MAP);
   }
 
   const legend = document.getElementById("map-legend");
@@ -258,7 +695,7 @@ function renderMap(hotels, keys, gInfo) {
 function barChart(id, labels, values, colors, valueFmt) {
   chart(id, {
     tooltip: valueFmt ? { valueFormatter: valueFmt } : {},
-    grid: { left: 130, right: 50, top: 10, bottom: 30 },
+    grid: { left: 150, right: 50, top: 10, bottom: 30 },
     xAxis: { type: "value" },
     yAxis: { type: "category", data: labels, inverse: true },
     series: [{
@@ -270,7 +707,7 @@ function barChart(id, labels, values, colors, valueFmt) {
   });
 }
 
-function renderCount(hotels, keys, gInfo) {
+function renderCount(hotels, keys) {
   const counts = keys.map((k) => hotels.filter((h) => (h.group ?? null) === k).length);
   barChart("chart-count", keys.map((k) => gInfo(k).name), counts, keys.map((k) => gInfo(k).color));
 }
@@ -283,7 +720,7 @@ function renderBrands(hotels) {
   barChart("chart-brands", top.map((x) => x[0]), top.map((x) => x[1]), top.map(() => VIOLET));
 }
 
-function renderViews(pv, gInfo) {
+function renderViews(pv) {
   const byGroup = {};
   for (const a of Object.values(pv.articles)) {
     const pts = a.views?.en;
@@ -300,18 +737,18 @@ function renderViews(pv, gInfo) {
   chart("chart-views", {
     tooltip: { trigger: "axis" },
     legend: lineLegend,
-    grid: { left: 60, right: 30, top: 50, bottom: 40 },
+    grid: { left: 70, right: 30, top: 50, bottom: 40 },
     xAxis: { type: "time" },
-    yAxis: { type: "value", name: "日瀏覽量", nameTextStyle: { color: "#6d6d6d" } },
+    yAxis: { type: "value", name: t("axis.views"), nameTextStyle: { color: "#6d6d6d" } },
     series,
   });
-  if (pv.missing?.length) {
-    document.getElementById("views-note").textContent +=
-      ` 以下條目不存在，已跳過：${pv.missing.join("、")}`;
-  }
+
+  let note = t("views.note");
+  if (pv.missing?.length) note += t("views.missing", { list: joinList(pv.missing) });
+  document.getElementById("views-note").textContent = note;
 }
 
-function renderLangs(pv, gInfo) {
+function renderLangs(pv) {
   const langs = Object.entries(pv.langs || {});
   const articles = Object.values(pv.articles);
 
@@ -328,17 +765,17 @@ function renderLangs(pv, gInfo) {
   cutDate.setUTCDate(cutDate.getUTCDate() - 29);
   const cut = cutDate.toISOString().slice(0, 10);
 
-  const totals = {}; // 集團 -> 語言 -> 30 日瀏覽量
+  const totals = {};
   for (const a of articles) {
-    const t = (totals[a.group] ??= {});
+    const tot = (totals[a.group] ??= {});
     for (const [lang, pts] of Object.entries(a.views || {}))
-      for (const [d, v] of pts) if (d >= cut) t[lang] = (t[lang] || 0) + v;
+      for (const [d, v] of pts) if (d >= cut) tot[lang] = (tot[lang] || 0) + v;
   }
   const gKeys = Object.keys(totals);
   const base = {
     tooltip: { trigger: "axis", axisPointer: { type: "shadow" } },
     legend: { top: 0, type: "scroll" },
-    grid: { left: 110, right: 30, top: 40, bottom: 30 },
+    grid: { left: 130, right: 30, top: 40, bottom: 30 },
     yAxis: { type: "category", data: gKeys.map((k) => gInfo(k).name), inverse: true },
   };
 
@@ -346,7 +783,7 @@ function renderLangs(pv, gInfo) {
     ...base,
     xAxis: { type: "value" },
     series: langs.map(([code, l]) => ({
-      name: l.name, type: "bar", stack: "v", color: l.color, barMaxWidth: 26,
+      name: langName(code, l), type: "bar", stack: "v", color: l.color, barMaxWidth: 26,
       data: gKeys.map((g) => totals[g][code] || 0),
     })),
   });
@@ -356,7 +793,7 @@ function renderLangs(pv, gInfo) {
     tooltip: { ...base.tooltip, valueFormatter: (v) => `${v}%` },
     xAxis: { type: "value", max: 100, axisLabel: { formatter: "{value}%" } },
     series: langs.map(([code, l]) => ({
-      name: l.name, type: "bar", stack: "p", color: l.color, barMaxWidth: 26,
+      name: langName(code, l), type: "bar", stack: "p", color: l.color, barMaxWidth: 26,
       data: gKeys.map((g) => {
         const sum = Object.values(totals[g]).reduce((s, x) => s + x, 0);
         return sum ? +(((totals[g][code] || 0) / sum) * 100).toFixed(1) : 0;
@@ -364,22 +801,22 @@ function renderLangs(pv, gInfo) {
     })),
   });
 
-  const coverage = langs
-    .map(([code, l]) => `${l.name} ${articles.filter((a) => a.titles?.[code]).length}/${articles.length}`)
-    .join("、");
+  const coverage = joinList(
+    langs.map(([code, l]) =>
+      `${langName(code, l)} ${articles.filter((a) => a.titles?.[code]).length}/${articles.length}`));
   document.getElementById("langs-note").textContent =
-    `統計期間：${cut} 至 ${latest}。有對應語言條目的度假村數量：${coverage}。`;
+    t("langs.note", { from: cut, to: latest, coverage });
 }
 
-function renderNewsVolume(news, gInfo) {
+function renderNewsVolume(news) {
   const entries = Object.entries(news.groups).filter(([, d]) => d.volume?.length);
   if (!entries.length) return hideCard("chart-news");
   chart("chart-news", {
     tooltip: { trigger: "axis" },
     legend: lineLegend,
-    grid: { left: 50, right: 30, top: 50, bottom: 40 },
+    grid: { left: 60, right: 30, top: 50, bottom: 40 },
     xAxis: { type: "time" },
-    yAxis: { type: "value", name: "篇 / 日", nameTextStyle: { color: "#6d6d6d" } },
+    yAxis: { type: "value", name: t("axis.news"), nameTextStyle: { color: "#6d6d6d" } },
     series: entries.map(([g, d]) => ({
       name: gInfo(g).name, type: "line", showSymbol: false, smooth: true,
       lineStyle: { width: 2.5 }, color: gInfo(g).color,
@@ -387,18 +824,18 @@ function renderNewsVolume(news, gInfo) {
     })),
   });
 
-  let note = `統計期間：${news.since} 至 ${news.until}，共 ${news.days} 日，自開始收集起累積。`;
-  if (news.days < 14) note += "收集時間尚短，走勢會隨每次更新逐步完整。";
+  let note = t("news.note", { from: news.since, to: news.until, days: news.days });
+  if (news.days < 14) note += t("news.short");
   const failed = Object.keys(news.errors || {});
-  if (failed.length) note += ` 本次部分查詢失敗：${failed.join("、")}。`;
+  if (failed.length) note += t("news.failed", { list: joinList(failed) });
   document.getElementById("news-note").textContent = note;
 }
 
-function renderSov(news, gInfo) {
+function renderSov(news) {
   const entries = Object.entries(news.groups).filter(([, d]) => d.total > 0);
   if (!entries.length) return hideCard("chart-sov");
   chart("chart-sov", {
-    tooltip: { trigger: "item", formatter: "{b}<br>{c} 篇（{d}%）" },
+    tooltip: { trigger: "item", formatter: t("tooltip.sov") },
     legend: { bottom: 0, type: "scroll" },
     series: [{
       type: "pie",
@@ -414,20 +851,20 @@ function renderSov(news, gInfo) {
 }
 
 // 有 GDELT 語調就顯示語調；沒有就改為顯示主要報導媒體
-function renderToneOrPublishers(gdelt, news, gInfo) {
+function renderToneOrPublishers(gdelt, news) {
   const title = document.getElementById("tone-title");
   const note = document.getElementById("tone-note");
 
   const toneRows = Object.entries(gdelt?.groups || {})
     .filter(([, d]) => d.avg_tone != null)
     .sort((a, b) => b[1].avg_tone - a[1].avg_tone);
+
   if (toneRows.length) {
-    title.textContent = "平均新聞語調";
-    note.textContent =
-      "來源：GDELT，過去 3 個月每日語調的平均值。0 為中性，正數偏正面，負數偏負面。由機器自動評分，適合看趨勢。";
+    title.textContent = t("tone.title");
+    note.textContent = t("tone.note");
     chart("chart-tone", {
-      tooltip: { formatter: (p) => `${p.name}<br>平均語調 ${p.value}` },
-      grid: { left: 110, right: 60, top: 10, bottom: 30 },
+      tooltip: { formatter: (p) => t("tone.tip", { name: p.name, v: p.value }) },
+      grid: { left: 150, right: 60, top: 10, bottom: 30 },
       xAxis: { type: "value" },
       yAxis: { type: "category", inverse: true, data: toneRows.map(([g]) => gInfo(g).name) },
       series: [{
@@ -449,12 +886,12 @@ function renderToneOrPublishers(gdelt, news, gInfo) {
   const top = [...pubs.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
   if (!top.length) return hideCard("chart-tone");
 
-  title.textContent = "主要報導媒體";
-  note.textContent = "統計期間內報導六大集團最多的媒體，按報導篇數排列。來源：Google News RSS。";
+  title.textContent = t("pub.title");
+  note.textContent = t("pub.note");
   barChart("chart-tone", top.map((x) => x[0]), top.map((x) => x[1]), top.map(() => VIOLET));
 }
 
-function renderNewsList(news, gInfo) {
+function renderNewsList(news) {
   const ul = document.getElementById("news-list");
   const items = Object.entries(news.groups)
     .flatMap(([g, d]) => (d.articles || []).map((a) => ({ ...a, group: g })))
@@ -480,17 +917,18 @@ function renderNewsList(news, gInfo) {
     link.textContent = a.title || a.url;
     const info = document.createElement("span");
     info.className = "news-meta";
-    info.textContent = [a.source, LANG_NAMES[a.lang], fmtTime(a.date)].filter(Boolean).join(" · ");
+    const langLabel = a.lang === "zh" ? t("lang.zh") : a.lang === "en" ? t("lang.en") : "";
+    info.textContent = [a.source, langLabel, fmtTime(a.date)].filter(Boolean).join(" · ");
     li.append(tag, link, info);
     return li;
   }));
 }
 
-function renderStocks(tickers, gInfo) {
-  const series = Object.entries(tickers).map(([t, s]) => {
+function renderStocks(tickers) {
+  const series = Object.entries(tickers).map(([tk, s]) => {
     const base = s.data[0][1];
     return {
-      name: `${gInfo(s.group).name} ${t}`, type: "line", showSymbol: false,
+      name: `${gInfo(s.group).name} ${tk}`, type: "line", showSymbol: false,
       lineStyle: { width: 2.5 }, color: gInfo(s.group).color,
       data: s.data.map(([d, p]) => [d, +((p / base) * 100).toFixed(2)]),
     };
@@ -499,23 +937,23 @@ function renderStocks(tickers, gInfo) {
   chart("chart-stocks", {
     tooltip: { trigger: "axis" },
     legend: lineLegend,
-    grid: { left: 50, right: 30, top: 50, bottom: 40 },
+    grid: { left: 60, right: 30, top: 50, bottom: 40 },
     xAxis: { type: "time" },
     yAxis: { type: "value", scale: true },
     series,
   });
 }
 
-function renderChange(tickers, gInfo) {
+function renderChange(tickers) {
   const rows = Object.entries(tickers).sort((a, b) => b[1].change_1y_pct - a[1].change_1y_pct);
   if (!rows.length) return hideCard("chart-change");
   chart("chart-change", {
     tooltip: { formatter: (p) => `${p.name}<br>${p.value}%` },
-    grid: { left: 140, right: 60, top: 10, bottom: 30 },
+    grid: { left: 170, right: 60, top: 10, bottom: 30 },
     xAxis: { type: "value", axisLabel: { formatter: "{value}%" } },
     yAxis: {
       type: "category", inverse: true,
-      data: rows.map(([t, s]) => `${gInfo(s.group).name} ${t}`),
+      data: rows.map(([tk, s]) => `${gInfo(s.group).name} ${tk}`),
     },
     series: [{
       type: "bar",
@@ -529,20 +967,20 @@ function renderChange(tickers, gInfo) {
   });
 }
 
-function renderFin(fin, field, id, gInfo) {
+function renderFin(fin, field, id) {
   const cos = Object.entries(fin?.companies || {}).filter(([, c]) => c[field]?.length);
   if (!cos.length) return hideCard(id);
   const years = [...new Set(cos.flatMap(([, c]) => c[field].map(([d]) => d.slice(0, 4))))].sort();
   chart(id, {
-    tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: yi },
+    tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: finValue },
     legend: { type: "scroll", top: 0 },
-    grid: { left: 50, right: 20, top: 50, bottom: 30 },
+    grid: { left: 60, right: 20, top: 50, bottom: 30 },
     xAxis: { type: "category", data: years },
     yAxis: { type: "value" },
-    series: cos.map(([t, c]) => {
-      const m = new Map(c[field].map(([d, v]) => [d.slice(0, 4), toYi(v)]));
+    series: cos.map(([tk, c]) => {
+      const m = new Map(c[field].map(([d, v]) => [d.slice(0, 4), toFin(v)]));
       return {
-        name: `${gInfo(c.group).name} ${t}`, type: "bar", barMaxWidth: 14,
+        name: `${gInfo(c.group).name} ${tk}`, type: "bar", barMaxWidth: 14,
         color: gInfo(c.group).color,
         data: years.map((y) => m.get(y) ?? null),
       };
@@ -550,49 +988,55 @@ function renderFin(fin, field, id, gInfo) {
   });
 }
 
-function renderFinNote(fin, gInfo) {
+function renderFinNote(fin) {
   const cos = Object.entries(fin?.companies || {});
   if (!cos.length) return;
-  const cur = cos.map(([t, c]) => `${gInfo(c.group).name} ${c.currency}`).join("、");
-  const stale = cos.filter(([, c]) => c.stale).map(([t]) => t);
-  let text = `單位：億美元。申報貨幣：${cur}。來源：Yahoo Finance。`;
-  if (stale.length) text += ` ${stale.join("、")} 本次更新失敗，顯示上次的數據。`;
+  const cur = joinList(cos.map(([, c]) => `${gInfo(c.group).name} ${c.currency}`));
+  const stale = cos.filter(([, c]) => c.stale).map(([tk]) => tk);
+  let text = t("fin.note", { unit: t("unit.fin"), cur });
+  if (stale.length) text += t("fin.stale", { list: joinList(stale) });
   document.getElementById("fin-note").textContent = text;
 }
 
-function renderSec(sec, gInfo) {
+function renderSec(sec) {
   const withQ = Object.entries(sec?.companies || {}).filter(([, c]) => c.revenue?.quarterly?.length);
   if (!withQ.length) return hideCard("chart-sec-rev");
   chart("chart-sec-rev", {
-    tooltip: { trigger: "axis", valueFormatter: yi },
+    tooltip: { trigger: "axis", valueFormatter: finValue },
     legend: lineLegend,
-    grid: { left: 50, right: 30, top: 50, bottom: 40 },
+    grid: { left: 60, right: 30, top: 50, bottom: 40 },
     xAxis: { type: "time" },
     yAxis: { type: "value" },
-    series: withQ.map(([t, c]) => ({
-      name: `${c.name}（${t}）`, type: "line", symbolSize: 5,
+    series: withQ.map(([tk, c]) => ({
+      name: `${c.name}（${tk}）`, type: "line", symbolSize: 5,
       lineStyle: { width: 2.5 }, color: gInfo(c.group).color,
-      data: c.revenue.quarterly.map(([e, v]) => [e, toYi(v)]),
+      data: c.revenue.quarterly.map(([e, v]) => [e, toFin(v)]),
     })),
   });
 }
 
-function renderTable(hotels, gInfo) {
+function renderTable(hotels) {
   const tbody = document.querySelector("#table tbody");
   const countEl = document.getElementById("table-count");
+  const searchEl = document.getElementById("search");
+  const collator = LANG === "en" ? "en" : "zh-Hant";
+
   const rows = hotels.slice().sort(
-    (a, b) => (a.group ? 0 : 1) - (b.group ? 0 : 1) || a.name.localeCompare(b.name, "zh-Hant"));
+    (a, b) =>
+      (a.group ? 0 : 1) - (b.group ? 0 : 1) ||
+      String(hotelName(a)).localeCompare(String(hotelName(b)), collator));
 
   function draw(q) {
-    const query = q.trim().toLowerCase();
+    const query = (q || "").trim().toLowerCase();
     const list = rows.filter((h) =>
       !query ||
       [h.name, h.name_en, h.brand, gInfo(h.group).name].join(" ").toLowerCase().includes(query));
-    countEl.textContent = `顯示 ${list.length} / ${rows.length} 間酒店`;
+    countEl.textContent = t("table.count", { n: list.length, total: rows.length });
     tbody.replaceChildren(...list.map((h) => {
       const tr = document.createElement("tr");
       const g = gInfo(h.group);
-      for (const [i, v] of [h.name, h.name_en, g.name, h.stars, h.brand].entries()) {
+      const cells = [localName(h.name), h.name_en, g.name, h.stars, h.brand];
+      for (const [i, v] of cells.entries()) {
         const td = document.createElement("td");
         if (i === 2) {
           const tag = document.createElement("span");
@@ -610,13 +1054,13 @@ function renderTable(hotels, gInfo) {
       a.href = `https://www.openstreetmap.org/${h.osm}`;
       a.target = "_blank";
       a.rel = "noopener";
-      a.textContent = "查看 →";
+      a.textContent = t("table.view");
       td.appendChild(a);
       tr.appendChild(td);
       return tr;
     }));
   }
 
-  document.getElementById("search").addEventListener("input", (e) => draw(e.target.value));
-  draw("");
+  drawTable = draw;
+  draw(searchEl.value);
 }
