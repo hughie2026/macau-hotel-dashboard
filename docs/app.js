@@ -29,6 +29,7 @@ const SOURCE_KEYS = [
   ["news", "src.news"],
   ["stocks", "src.stocks"],
   ["financials", "src.financials"],
+  ["esg", "src.esg"],
   ["gdelt", "src.gdelt"],
   ["sec", "src.sec"],
 ];
@@ -50,11 +51,12 @@ const I18N = {
     "nav.media": "媒體聲量",
     "nav.stocks": "股價",
     "nav.finance": "財務",
+    "nav.esg": "ESG",
     "nav.hotels": "酒店清單",
     "nav.about": "數據說明",
 
     "hero.title": "澳門酒店業品牌分析",
-    "hero.lead": "整合 OpenStreetMap、多語言維基百科瀏覽量、中英文新聞報導、股價與上市公司財報，追蹤六大綜合度假村集團在澳門的酒店佈局、品牌關注度與市場表現。",
+    "hero.lead": "整合 OpenStreetMap、多語言維基百科瀏覽量、中英文新聞報導、股價、上市公司財報與 ESG 披露，追蹤六大綜合度假村集團在澳門的酒店佈局、品牌關注度與市場表現。",
 
     "overview.title": "關鍵指標",
     "map.title": "酒店分佈",
@@ -94,6 +96,22 @@ const I18N = {
     "finance.ni.note": "單位：{unit}。來源：Yahoo Finance。",
     "finance.sec.note": "單位：{unit}。來源：SEC EDGAR。母公司全球合併數字，包括澳門以外的業務。",
 
+    "esg.title": "ESG 披露追蹤",
+    "esg.intro": "六大集團可持續發展報告中的環境、社會、治理指標，由人工逐份報告錄入。尚未錄入的格子只代表還沒整理到，不代表企業沒有披露。",
+    "esg.progress": "已錄入 {filled} / {total} 個數據點。",
+    "esg.years": "涵蓋年度：{from}–{to}。",
+    "esg.source": "來源：各集團年度可持續發展報告，人工整理。",
+    "esg.matrix": "指標錄入矩陣",
+    "esg.matrix.note": "每格顯示該集團已錄入的年度數量。深色代表所有年度齊備。",
+    "esg.trend": "指標逐年比較",
+    "esg.pick": "選擇指標",
+    "esg.pending": "數據點仍在錄入，填入數字後這裡會自動出現圖表。",
+    "esg.th.metric": "指標",
+    "esg.th.unit": "單位",
+    "esg.caveat": "各集團的統計口徑和計算方法不完全相同，跨集團比較請留意報告附註。",
+    "esg.yes": "是",
+    "esg.no": "否",
+
     "hotels.title": "酒店清單",
     "hotels.search": "搜尋",
     "hotels.search.ph": "輸入酒店名稱、集團或品牌",
@@ -111,12 +129,14 @@ const I18N = {
     "about.pageviews": "各綜合度假村在英、中、粵、日、韓、葡文維基百科的每日瀏覽量。不含中國內地讀者。",
     "about.news": "中英文新聞報導，每次抓取最近 7 日並累積保存。每個查詢每次最多返回 100 篇，熱門集團的報導量可能被低估。",
     "about.yahoo": "六大承批公司上市主體的日收市價和年度損益表。非官方介面，僅供研究參考。",
+    "about.esg.title": "可持續發展報告",
+    "about.esg": "六大集團年度可持續發展報告的 ESG 指標，由人工錄入 Excel 後轉為圖表。口徑和計算方法各家不同，跨集團比較要留意。",
     "about.gdelt.title": "GDELT（可選）",
     "about.gdelt": "新聞語調分數，由機器自動評分，適合看趨勢。抓取失敗時改為顯示主要報導媒體。",
     "about.sec.title": "SEC EDGAR（可選）",
     "about.sec": "美國上市母公司的季度收入。需要在倉庫 Secrets 設定 SEC_CONTACT 才會抓取。",
 
-    "footer.credits": "地圖與酒店數據 © OpenStreetMap contributors (ODbL)；Wikimedia Pageviews；Google News；Yahoo Finance；The GDELT Project；SEC EDGAR。新聞標題連結至原出處。",
+    "footer.credits": "地圖與酒店數據 © OpenStreetMap contributors (ODbL)；Wikimedia Pageviews；Google News；Yahoo Finance；The GDELT Project；SEC EDGAR；各集團可持續發展報告。新聞標題連結至原出處。",
     "footer.disclaimer": "本站為獨立研究項目，與任何酒店集團均無關聯。數據僅供研究參考，不構成投資建議。",
 
     "src.osm": "OpenStreetMap",
@@ -124,6 +144,7 @@ const I18N = {
     "src.news": "新聞",
     "src.stocks": "股價",
     "src.financials": "財報",
+    "src.esg": "ESG 指標",
     "src.gdelt": "GDELT 語調",
     "src.sec": "SEC 財報",
     "status.pending": "數據準備中，首次更新完成後會自動顯示。",
@@ -139,6 +160,8 @@ const I18N = {
     "kpi.news.unit": "篇，中英文",
     "kpi.up": "一年上漲的上市集團",
     "kpi.up.unit": "家",
+    "kpi.esg": "ESG 數據錄入",
+    "kpi.esg.unit": "個數據點，共 {total} 個",
 
     "axis.views": "日瀏覽量",
     "axis.news": "篇 / 日",
@@ -183,11 +206,12 @@ const I18N = {
     "nav.media": "Media",
     "nav.stocks": "Shares",
     "nav.finance": "Financials",
+    "nav.esg": "ESG",
     "nav.hotels": "Directory",
     "nav.about": "Data",
 
     "hero.title": "Macau Hotel Brand Analytics",
-    "hero.lead": "Combining OpenStreetMap, multilingual Wikipedia pageviews, Chinese and English news coverage, share prices and listed-company financials to track how Macau's six integrated resort groups compare on footprint, brand attention and market performance.",
+    "hero.lead": "Combining OpenStreetMap, multilingual Wikipedia pageviews, Chinese and English news coverage, share prices, listed-company financials and ESG disclosures to track how Macau's six integrated resort groups compare on footprint, brand attention and market performance.",
 
     "overview.title": "Key metrics",
     "map.title": "Where the hotels are",
@@ -227,6 +251,22 @@ const I18N = {
     "finance.ni.note": "Unit: {unit}. Source: Yahoo Finance.",
     "finance.sec.note": "Unit: {unit}. Source: SEC EDGAR. Consolidated group figures, including operations outside Macau.",
 
+    "esg.title": "ESG disclosure tracker",
+    "esg.intro": "Environmental, social and governance metrics from the six groups' sustainability reports, entered by hand report by report. An empty cell means the figure has not been extracted yet, not that the company failed to disclose it.",
+    "esg.progress": "{filled} of {total} data points entered.",
+    "esg.years": "Years covered: {from}–{to}.",
+    "esg.source": "Source: annual sustainability reports, compiled manually.",
+    "esg.matrix": "Metric coverage matrix",
+    "esg.matrix.note": "Each cell shows how many years have been entered for that group. Solid cells are complete.",
+    "esg.trend": "Metric by year",
+    "esg.pick": "Choose a metric",
+    "esg.pending": "Data entry is still in progress. Charts appear here once figures are filled in.",
+    "esg.th.metric": "Metric",
+    "esg.th.unit": "Unit",
+    "esg.caveat": "Definitions and calculation methods differ between groups, so check the report footnotes before comparing across companies.",
+    "esg.yes": "Yes",
+    "esg.no": "No",
+
     "hotels.title": "Hotel directory",
     "hotels.search": "Search",
     "hotels.search.ph": "Hotel name, group or brand",
@@ -244,12 +284,14 @@ const I18N = {
     "about.pageviews": "Daily pageviews for each integrated resort on the English, Chinese, Cantonese, Japanese, Korean and Portuguese Wikipedias. Excludes readers in mainland China.",
     "about.news": "Chinese and English news coverage. Each run fetches the past 7 days and adds to the archive. A query returns at most 100 items per run, so the busiest groups may be understated.",
     "about.yahoo": "Daily closing prices and annual income statements for the listed entities of the six concessionaires. Unofficial interface, for research only.",
+    "about.esg.title": "Sustainability reports",
+    "about.esg": "ESG metrics from the six groups' annual sustainability reports, entered into a spreadsheet by hand and charted here. Definitions vary between companies, so read cross-group comparisons with care.",
     "about.gdelt.title": "GDELT (optional)",
     "about.gdelt": "Machine-scored news tone, best read as a trend. Falls back to top publishers when the fetch fails.",
     "about.sec.title": "SEC EDGAR (optional)",
     "about.sec": "Quarterly revenue of the US-listed parent companies. Only fetched when SEC_CONTACT is set in the repository secrets.",
 
-    "footer.credits": "Map and hotel data © OpenStreetMap contributors (ODbL); Wikimedia Pageviews; Google News; Yahoo Finance; The GDELT Project; SEC EDGAR. Headlines link to the original source.",
+    "footer.credits": "Map and hotel data © OpenStreetMap contributors (ODbL); Wikimedia Pageviews; Google News; Yahoo Finance; The GDELT Project; SEC EDGAR; company sustainability reports. Headlines link to the original source.",
     "footer.disclaimer": "An independent research project, not affiliated with any hotel group. Data is for research only and is not investment advice.",
 
     "src.osm": "OpenStreetMap",
@@ -257,6 +299,7 @@ const I18N = {
     "src.news": "News",
     "src.stocks": "Share prices",
     "src.financials": "Financials",
+    "src.esg": "ESG metrics",
     "src.gdelt": "GDELT tone",
     "src.sec": "SEC filings",
     "status.pending": "Data is being prepared and will appear after the first update.",
@@ -272,6 +315,8 @@ const I18N = {
     "kpi.news.unit": "articles, English and Chinese",
     "kpi.up": "Groups up over one year",
     "kpi.up.unit": "listed groups",
+    "kpi.esg": "ESG data entered",
+    "kpi.esg.unit": "data points of {total}",
 
     "axis.views": "Pageviews / day",
     "axis.news": "Articles / day",
@@ -332,6 +377,7 @@ function t(key, vars) {
 }
 
 const joinList = (arr) => arr.join(t("list.sep"));
+const pick = (obj) => (obj ? (LANG === "en" ? obj.name_en || obj.name : obj.name) : "");
 
 /* ---------------------- 通用工具 ---------------------- */
 
@@ -405,10 +451,17 @@ const CHARTS = [];
 const HIDDEN = new Set();
 let MAP = null;
 let drawTable = () => {};
+let drawEsgTrend = () => {};
 
 function chart(id, option) {
   const el = document.getElementById(id);
   if (!el) return null;
+  const old = echarts.getInstanceByDom(el);
+  if (old) {
+    const i = CHARTS.indexOf(old);
+    if (i >= 0) CHARTS.splice(i, 1);
+    old.dispose();
+  }
   const c = echarts.init(el, "nyu");
   c.setOption(option);
   CHARTS.push(c);
@@ -473,12 +526,17 @@ function hotelAlt(h) {
 /* ---------------------- 啟動 ---------------------- */
 
 (async function init() {
-  const names = ["meta", "osm_hotels", "pageviews", "stocks", "financials", "news", "gdelt", "sec"];
-  const [meta, osm, views, stocks, fin, news, gdelt, sec] = await Promise.all(names.map(load));
-  DATA = { meta, osm, views, stocks, fin, news, gdelt, sec };
+  const names = [
+    "meta", "osm_hotels", "pageviews", "stocks", "financials", "news", "gdelt", "sec", "esg",
+  ];
+  const [meta, osm, views, stocks, fin, news, gdelt, sec, esg] =
+    await Promise.all(names.map(load));
+  DATA = { meta, osm, views, stocks, fin, news, gdelt, sec, esg };
 
-  const searchEl = document.getElementById("search");
-  searchEl.addEventListener("input", (e) => drawTable(e.target.value));
+  document.getElementById("search")
+    .addEventListener("input", (e) => drawTable(e.target.value));
+  document.getElementById("esg-metric")
+    .addEventListener("change", () => drawEsgTrend());
 
   document.getElementById("lang-switch").addEventListener("click", (e) => {
     const btn = e.target.closest("button[data-lang]");
@@ -519,7 +577,12 @@ function teardown() {
     document.getElementById(id)?.replaceChildren();
   });
   document.querySelector("#table tbody")?.replaceChildren();
-  ["views-note", "langs-note", "news-note", "tone-note", "fin-note", "table-count"].forEach((id) => {
+  document.querySelector("#esg-matrix thead")?.replaceChildren();
+  document.querySelector("#esg-matrix tbody")?.replaceChildren();
+  [
+    "views-note", "langs-note", "news-note", "tone-note", "fin-note",
+    "table-count", "esg-note", "esg-trend-note",
+  ].forEach((id) => {
     const el = document.getElementById(id);
     if (el) el.textContent = "";
   });
@@ -529,7 +592,7 @@ function render() {
   applyStaticText();
   teardown();
 
-  const { meta, osm, views, stocks, fin, news, gdelt, sec } = DATA;
+  const { meta, osm, views, stocks, fin, news, gdelt, sec, esg } = DATA;
 
   // 固定單位說明
   document.getElementById("fin-ni-note").textContent =
@@ -540,7 +603,7 @@ function render() {
   const groupKeys = [...Object.keys(meta?.groups ?? {}), null];
 
   run(() => renderStatus(meta));
-  run(() => renderKpis(osm, stocks, news), () => hideSection("overview"));
+  run(() => renderKpis(osm, stocks, news, esg), () => hideSection("overview"));
 
   if (osm?.hotels?.length) {
     run(() => renderMap(osm.hotels, groupKeys), () => hideSection("map-section"));
@@ -583,6 +646,7 @@ function render() {
   run(() => renderFin(fin, "net_income", "chart-fin-ni"), () => hideCard("chart-fin-ni"));
   run(() => renderFinNote(fin));
   run(() => renderSec(sec), () => hideCard("chart-sec-rev"));
+  run(() => renderEsg(esg), () => hideSection("esg"));
 }
 
 /* ---------------------- 各區塊 ---------------------- */
@@ -609,7 +673,7 @@ function renderStatus(meta) {
   }
 }
 
-function renderKpis(osm, stocks, news) {
+function renderKpis(osm, stocks, news, esg) {
   const items = [];
   if (osm?.hotels?.length) {
     const n = osm.hotels.length;
@@ -635,6 +699,13 @@ function renderKpis(osm, stocks, news) {
     const list = Object.values(stocks.tickers);
     const up = list.filter((s) => s.change_1y_pct >= 0).length;
     items.push([t("kpi.up"), `${up} / ${list.length}`, t("kpi.up.unit")]);
+  }
+  if (esg?.coverage?.total) {
+    items.push([
+      t("kpi.esg"),
+      (esg.coverage.filled || 0).toLocaleString(),
+      t("kpi.esg.unit", { total: esg.coverage.total.toLocaleString() }),
+    ]);
   }
   if (!items.length) return hideSection("overview");
 
@@ -1014,6 +1085,150 @@ function renderSec(sec) {
     })),
   });
 }
+
+/* ---------------------- ESG ---------------------- */
+
+const esgYears = (esg, key, g) =>
+  Object.values(esg.values?.[key]?.[g] || {}).filter((v) => v != null).length;
+
+function esgValue(v, unit) {
+  if (v == null) return "—";
+  if (/^yes\s*\/\s*no$/i.test(unit || "")) return v ? t("esg.yes") : t("esg.no");
+  const n = typeof v === "number" ? v.toLocaleString() : v;
+  if (unit === "%") return `${n}%`;
+  return unit ? `${n} ${unit}` : `${n}`;
+}
+
+function renderEsg(esg) {
+  if (!esg?.metrics?.length || !esg.groups?.length) return hideSection("esg");
+
+  const years = (esg.years || []).map(String);
+  const cov = esg.coverage || {};
+  const parts = [t("esg.progress", { filled: cov.filled ?? 0, total: cov.total ?? 0 })];
+  if (years.length) parts.push(t("esg.years", { from: years[0], to: years[years.length - 1] }));
+  parts.push(t("esg.source"), t("esg.caveat"));
+  document.getElementById("esg-note").textContent = parts.join(" ");
+
+  renderEsgMatrix(esg, years);
+  renderEsgTrend(esg, years);
+}
+
+function renderEsgMatrix(esg, years) {
+  const table = document.getElementById("esg-matrix");
+  const head = table.querySelector("thead");
+  const body = table.querySelector("tbody");
+
+  const hr = document.createElement("tr");
+  const thMetric = document.createElement("th");
+  thMetric.className = "esg-metric-name";
+  thMetric.textContent = t("esg.th.metric");
+  const thUnit = document.createElement("th");
+  thUnit.textContent = t("esg.th.unit");
+  hr.append(thMetric, thUnit);
+  for (const g of esg.groups) {
+    const th = document.createElement("th");
+    th.textContent = gInfo(g).name;
+    hr.appendChild(th);
+  }
+  head.replaceChildren(hr);
+
+  const rows = [];
+  let pillar = null;
+  for (const m of esg.metrics) {
+    if (m.pillar !== pillar) {
+      pillar = m.pillar;
+      const tr = document.createElement("tr");
+      tr.className = "esg-pillar";
+      const th = document.createElement("th");
+      th.colSpan = esg.groups.length + 2;
+      th.textContent = pick(esg.pillars?.[pillar]) || pillar;
+      tr.appendChild(th);
+      rows.push(tr);
+    }
+    const tr = document.createElement("tr");
+    const name = document.createElement("td");
+    name.className = "esg-metric-name";
+    name.textContent = LANG === "en" ? m.name_en || m.name : m.name;
+    const unit = document.createElement("td");
+    unit.className = "esg-unit";
+    unit.textContent = m.unit || "";
+    tr.append(name, unit);
+    for (const g of esg.groups) {
+      const n = esgYears(esg, m.key, g);
+      const td = document.createElement("td");
+      td.className =
+        "esg-cell " + (n === 0 ? "is-none" : n >= years.length ? "is-full" : "is-part");
+      td.textContent = `${n}/${years.length}`;
+      tr.appendChild(td);
+    }
+    rows.push(tr);
+  }
+  body.replaceChildren(...rows);
+}
+
+function renderEsgTrend(esg, years) {
+  const sel = document.getElementById("esg-metric");
+  const note = document.getElementById("esg-trend-note");
+  const withData = esg.metrics.filter((m) =>
+    esg.groups.some((g) => esgYears(esg, m.key, g) > 0));
+
+  if (!withData.length || !years.length) {
+    sel.replaceChildren();
+    hide(document.getElementById("esg-controls"));
+    hide(document.getElementById("chart-esg"));
+    note.textContent = t("esg.pending");
+    drawEsgTrend = () => {};
+    return;
+  }
+
+  const prev = sel.value;
+  const byPillar = new Map();
+  for (const m of withData) {
+    if (!byPillar.has(m.pillar)) byPillar.set(m.pillar, []);
+    byPillar.get(m.pillar).push(m);
+  }
+  const groups = [];
+  for (const [p, list] of byPillar) {
+    const og = document.createElement("optgroup");
+    og.label = pick(esg.pillars?.[p]) || p;
+    for (const m of list) {
+      const o = document.createElement("option");
+      o.value = m.key;
+      const label = LANG === "en" ? m.name_en || m.name : m.name;
+      o.textContent = m.unit ? `${label}（${m.unit}）` : label;
+      og.appendChild(o);
+    }
+    groups.push(og);
+  }
+  sel.replaceChildren(...groups);
+  sel.value = withData.some((m) => m.key === prev) ? prev : withData[0].key;
+
+  drawEsgTrend = () => {
+    const m = esg.metrics.find((x) => x.key === sel.value) || withData[0];
+    const series = esg.groups
+      .filter((g) => esgYears(esg, m.key, g) > 0)
+      .map((g) => ({
+        name: gInfo(g).name, type: "bar", barMaxWidth: 18, color: gInfo(g).color,
+        data: years.map((y) => esg.values[m.key][g]?.[y] ?? null),
+      }));
+    chart("chart-esg", {
+      tooltip: {
+        trigger: "axis",
+        axisPointer: { type: "shadow" },
+        valueFormatter: (v) => esgValue(v, m.unit),
+      },
+      legend: { type: "scroll", top: 0 },
+      grid: { left: 70, right: 20, top: 50, bottom: 30 },
+      xAxis: { type: "category", data: years },
+      yAxis: { type: "value", name: m.unit || "", nameTextStyle: { color: "#6d6d6d" } },
+      series,
+    });
+    note.textContent = t("esg.source");
+  };
+  drawEsgTrend();
+}
+
+/* ---------------------- 酒店清單 ---------------------- */
 
 function renderTable(hotels) {
   const tbody = document.querySelector("#table tbody");
