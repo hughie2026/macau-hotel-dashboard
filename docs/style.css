@@ -163,38 +163,6 @@ a:hover { color: var(--violet-bright); }
 .news-list .group-tag { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--muted); }
 .news-meta { font-size: 13px; color: var(--muted); }
 
-/* ESG 錄入矩陣 */
-.esg-wrap { max-height: 540px; overflow: auto; border: 1px solid var(--border); background: var(--white); }
-.esg-matrix { width: 100%; border-collapse: collapse; font-size: 14px; }
-.esg-matrix th, .esg-matrix td {
-  padding: 8px 10px; border-bottom: 1px solid var(--border);
-  text-align: center; white-space: nowrap;
-}
-.esg-matrix thead th {
-  position: sticky; top: 0; z-index: 2;
-  background: var(--violet); color: var(--white);
-  font-size: 12px; font-weight: 700; letter-spacing: .04em;
-}
-.esg-matrix .esg-metric-name { text-align: left; position: sticky; left: 0; background: var(--white); z-index: 1; }
-.esg-matrix thead .esg-metric-name { background: var(--violet); z-index: 3; }
-.esg-matrix tr.esg-pillar th {
-  text-align: left; background: var(--violet-light); color: var(--violet-dark);
-  font-size: 13px; font-weight: 700; letter-spacing: .06em;
-}
-.esg-matrix tbody tr:hover .esg-metric-name { background: var(--violet-light); }
-.esg-unit { color: var(--muted); font-size: 12px; }
-.esg-cell { font-variant-numeric: tabular-nums; color: var(--muted); }
-.esg-cell.is-part { background: #efe4f6; color: var(--violet-dark); font-weight: 700; }
-.esg-cell.is-full { background: var(--violet); color: var(--white); font-weight: 700; }
-.esg-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
-.esg-controls label { margin: 0; font-size: 14px; font-weight: 700; }
-#esg-metric {
-  font: inherit; font-size: 15px; padding: 10px 12px;
-  border: 2px solid var(--black); border-radius: 0; background: var(--white);
-  max-width: 100%;
-}
-#esg-metric:focus { outline: 3px solid var(--violet-bright); outline-offset: 1px; border-color: var(--violet); }
-
 /* 表格 */
 .search-label { display: block; font-size: 14px; font-weight: 700; margin: 16px 0 6px; }
 #search {
@@ -241,5 +209,4 @@ td a { font-weight: 600; text-decoration: none; }
   .card { padding: 16px; }
   .kpi-value { font-size: 36px; }
   #map { height: 400px; }
-  .esg-matrix { font-size: 13px; }
 }
