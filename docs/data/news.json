@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T21:33:00+00:00",
+ "updated": "2026-12-14T14:02:27+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
- "until": "2026-12-13",
- "days": 41,
+ "until": "2026-12-14",
+ "days": 42,
  "groups": {
   "galaxy": {
    "volume": [
@@ -153,11 +153,11 @@
     ],
     [
      "2026-12-09",
-     5
+     6
     ],
     [
      "2026-12-10",
-     13
+     14
     ],
     [
      "2026-12-11",
@@ -165,17 +165,21 @@
     ],
     [
      "2026-12-12",
-     7
+     8
     ],
     [
      "2026-12-13",
-     0
+     1
+    ],
+    [
+     "2026-12-14",
+     1
     ]
    ],
-   "total": 335,
+   "total": 340,
    "by_lang": {
-    "zh": 197,
-    "en": 138
+    "en": 141,
+    "zh": 199
    },
    "publishers": [
     [
@@ -221,11 +225,32 @@
    ],
    "articles": [
     {
+     "title": "Macao brings Korean running creators to showcase the city through a runner's lens in fourth ‘Runfluencer’ trip",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVlpqU0M3OHZyY3JtclhNMU8zRDFGU0VucWlKbWVfdklkSTY0ZGdLZm4zVWxwd2ZWOVgxbGwtalNRR3FNaHpWMXVyTU9QdjdwRHFvSnk5d2VQQVE0Z094bmhubl9aYXhCUlFuVEVqdEdLNzk4eUVhbkMwOHpyMkRFQnBPWWw0ZklkMkstZEFudVZ1SFQ3SHdUWm92aUR1S0tFcGRvN0xVRVU0cGxGV0NpZlpBX3ZGXzBnTkxkS3M5TDZBQzU0bHJqd3d1c0pxOE42?oc=5",
+     "source": "marketech apac",
+     "lang": "en",
+     "date": "2026-12-14T03:16:51Z"
+    },
+    {
+     "title": "深圳市龙岗区消防员半程马拉松公益跑开跑",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZX2pPTzFNUVZkckdQUFBOUmxaVlV2cUVvME9XSFc0OHZpOXpVQURwdDl2ek9WenEyY3JxVEdfdlhjN1lZeVNnb2xQZXJlb3pQb2xPSGhJaTdNcHhuNjFkMjE5SVNxbl8wM2cxV1lEVQ?oc=5",
+     "source": "hkcna.hk",
+     "lang": "zh",
+     "date": "2026-12-13T05:26:00Z"
+    },
+    {
      "title": "“樂動濠江” 澳門國際音樂文化嘉年華今續上演",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01MU5Db3MwY1VIcW01dGVjTWRIWWhueWpVUlU3YncxRlozVXJjUHd6d2hJdjkxTVA3NGJsTEZsLTJyM0NLSXhJTEFXSmZsaEFqdDVlR0ZXeGN0VHUyNWc?oc=5",
      "source": "澳門會展經濟報",
      "lang": "zh",
      "date": "2026-12-12T19:46:07Z"
+    },
+    {
+     "title": "華僑報",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ncVhnMEFRM3lGMW9oSS11ME96M0FXaWVUbXlPLXFpVXBiNXVsSnQ0Z05FMVRxT2hybUphYzJVMW9SWkJXUnNfMGM4bTNyclh1U3ZJaVN2U1E?oc=5",
+     "source": "華僑報",
+     "lang": "zh",
+     "date": "2026-12-12T19:25:11Z"
     },
     {
      "title": "聚焦：Apple Intelligence",
@@ -268,27 +293,6 @@
      "source": "澳門會展經濟報",
      "lang": "zh",
      "date": "2026-12-12T08:43:48Z"
-    },
-    {
-     "title": "兩大歌劇傳奇聚首澳門「銀河度假」 難得一遇 重現聲樂黃金年代",
-     "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNVkhSdXRKRkI2Vi1CRWlEWUZPMGoyOEN3ZkZxOUtNQ2QwZm1iTXJVSFJ3b1JRUVNjbkJ5NUIyeWZJOXhFLURFaTlxdk40eFJnaURzZ3FaVl9sYXprci15M1pSS2gxYnB2a09wMXJoaC1PVVcwRkVETHd4LWxVbjlWMnlpRS1oQ1RReDdMWTJMWlZRejA0SkxWSHdGY3VTNzYyOXhQZ2pPVzVQaTI2TTFiNVB2dEVjRDNRUXBzUU4xY3owb29aNlhSVXRYS2JKSkM3d2w1TkN3d193czFsckNIOVZMaTRFZlhoenNOdmdoTElRU0l2ZmMyWlNUVlhPbGQxNjd5WGRXT3BhU0NmbDRuaVlKVXozc0lCZTRzVVRob0dsTzU0NnZCaHQzVlZrS1V5LVhuNGEtX0hYb0huX0FaWnNvVGNYTjRlaDREODJjaVBuQjBBOHlZMS1RdmJ3X3JYdHc3czhPd25vS2pTQm41dU9YQmlncm1taTVib285ZjBqeWZORzFSYUNkWGpoLXFuaFByeDRURWJEMW9LUTRfZkpOLU5DcW1QZ1hmTmVTeDhpVzJuQU9PVFEtUHJoTmlwYkE?oc=5",
-     "source": "香港經濟日報HKET",
-     "lang": "zh",
-     "date": "2026-12-11T07:00:00Z"
-    },
-    {
-     "title": "兩大歌劇傳奇聚首澳門「銀河度假」 難得一遇 重現聲樂黃金年代",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iX2VsYkNPa2tkU0lqMmV6OVhTT2FpTk94M19ZSE9MM0xkZVo0dUVreEhMNU5jT2JkbXV4SFdULVdaeUw2MUppYzRuMXlNdDlueTU0Wjg4bzc5YnpSaGc?oc=5",
-     "source": "香港經濟日報HKET",
-     "lang": "zh",
-     "date": "2026-12-11T07:00:00Z"
-    },
-    {
-     "title": "金牌運動員走進校園 與青少年暢談體育人生",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wdkNJaDNuWjE1TEZZY0F6SEdzeUhRbkJUNGFMWlQ5bDZHX3lfRkp3bnZpQVhzTEp0bFo4anVadzNfMkNEUVliZW9VXzZiX2t4emI2Q0daVGFMUnFxQTBQVg?oc=5",
-     "source": "濠江日報",
-     "lang": "zh",
-     "date": "2026-12-11T05:31:26Z"
     }
    ]
   },
@@ -456,13 +460,17 @@
     ],
     [
      "2026-12-13",
-     0
+     1
+    ],
+    [
+     "2026-12-14",
+     4
     ]
    ],
-   "total": 336,
+   "total": 341,
    "by_lang": {
-    "zh": 225,
-    "en": 111
+    "en": 116,
+    "zh": 225
    },
    "publishers": [
     [
@@ -475,7 +483,7 @@
     ],
     [
      "Plataforma Media",
-     24
+     25
     ],
     [
      "澳門會展經濟報",
@@ -487,11 +495,15 @@
     ],
     [
      "macau daily times 澳門每日時報",
-     15
+     16
     ],
     [
      "香港經濟日報HKET",
      14
+    ],
+    [
+     "The Macau Post Daily",
+     12
     ],
     [
      "TVB",
@@ -500,13 +512,44 @@
     [
      "澳門日報",
      11
-    ],
-    [
-     "The Macau Post Daily",
-     11
     ]
    ],
    "articles": [
+    {
+     "title": "Sands China Hosts ‘Hygiene Kit Build’ for 13th Consecutive Year",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3ZmbGhPcXYyTzROYThQalVoUzRabzRkZG9ES19IM3ZTcndWRlF5czZpT0tGS2gtQkQ0RWE5OTBCeDFwVkhEZ3J1d1gxX3Q0Wlp4V2ROTzRxSW1WTlp3NlF6OUFHWms4bzg1ZDVXbkNOY0hfZGVCMzVTS2F3MGQ1bjh4M0xpdzdEM1VvMkY3alR4THpubkc2V1NQeXZhdTktZmNHRnhrejc2WGYxMmRVOG1aWFNwSUwz?oc=5",
+     "source": "Plataforma Media",
+     "lang": "en",
+     "date": "2026-12-14T08:25:40Z"
+    },
+    {
+     "title": "Sands China assembles 30,000 hygiene kits in annual event",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzhVdzlMMmQyUHRXRTkyU0hUOG5QNmhQNjlCcFBCWl84QlJySGF3YWVxZ3BqaXRRbi1kakVNc0M2b0RrcC16NWhHWnpnN2NkY2dLbl9TMlJIbGFoRWhUczg5T3RZQmxQVlBsU2hZc3FmYnR2anU3VWpMb1ZOX25aWXU1SExvMEZneWltTk94b0ZmNTRl?oc=5",
+     "source": "Travel Daily Media",
+     "lang": "en",
+     "date": "2026-12-14T06:03:08Z"
+    },
+    {
+     "title": "Morgan Stanley Adjusts Sands China's Price Target to HK$10",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUh4SGdVTDJhanZWZDhsekNlQXJhdUQ5UjFxM1hCSVlzbFBpOER5cmh5dFBEMnpKV1M1N0llTy10c1ZDc0xDb21IQl9rS2lma2k0eVh0c051dzVYNU01Qmp2QW1KUkxObHFyaFc2TFFYR2NzYm9VLV9hd0l1T2IwZGxRX2tUOWkxQTBxaV8tdUhBZnlrdVdWVjM3LTh0aXl3TFF4d3ZLLXFTZkM0MER6NA?oc=5",
+     "source": "www.marketscreener.com",
+     "lang": "en",
+     "date": "2026-12-14T03:08:11Z"
+    },
+    {
+     "title": "Sands China volunteers assemble 30,000 hygiene kits for charity",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWdaa21lY2xUd1ZqdGpoYV9FUERyNDFRVDBYMnpMVTZrRjlFX1I3Q0JKMHNTajdKaU9uYkhkN3F0Q3dsR1ppaXhMWkZkT1BFMmNXRUNzQlYtek45TmxQcGJJOHMyV25hdE5IYVFVU2xwUFZFTURtcFhQdjRyM2s1bjN1UlBGRjI0OG9lSWpJZkoxVDdnVlZOX2l2Wm8tcnc?oc=5",
+     "source": "macau daily times 澳門每日時報",
+     "lang": "en",
+     "date": "2026-12-14T00:17:04Z"
+    },
+    {
+     "title": "Sands China hosts ‘Hygiene Kit Build’ for 13th year straight",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qQ0N4SFllb1I4UFNyN0VWek1OOEZUYXJPclJVV0lnazdzRUhReFZhSHpBLWFJcW0ycF9BbDlGTkVLeUVSdVBHU2dGazdYSlV2QzZV?oc=5",
+     "source": "The Macau Post Daily",
+     "lang": "en",
+     "date": "2026-12-13T18:48:21Z"
+    },
     {
      "title": "澳門巴黎人親子遊推介👶✨",
      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxONUdLcDNPTC12Um5vVzFjeDNERFAzSDRjNkVlZ3B1cE1GbS1rbUw1X3JDQVdYSjhkSWNqZVdKUGFjVTc3VTN6LUtrNk95Y3Y3NXFnNFFrLUxJeldsVXhTZThxSEdkbXZGQzVrU21HTi1JbWlXcm83dDZPelJJZkRjb1dCZ3hSRnNqdEZJNnYxWDE3aHpyRTN3TlVabjRxYXRwbzZqTXVNdzlqTWdWdGJUeV9uX09FZUVDNGFkeFJLWDh4UVpndGR1WGxLbXpMVGVjRlRyaFh4Uzd1b282THc0S1hET0NiNWsxRHl2R2d1NEphbmNQbFViVk5UR3lCaXVDODJlbzlUS2lwRVZJeGNvcHFfRnZBZzEyZFQ3TE5LMA?oc=5",
@@ -541,41 +584,6 @@
      "source": "大公文匯網",
      "lang": "zh",
      "date": "2026-12-11T05:06:44Z"
-    },
-    {
-     "title": "「平行世界」展覽載譽回歸以建築為媒探索澳門城市景觀- 港澳速遞",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95bHZUMEYxdVh2SFpuLVBLYnNyb25LUTctNGNQWkFnNjVkRVhPRGNCdkxQcE1VOGFmZVFTa2V6c0Z5U0xXT2c5TTM5WmVhZVNadjFSbTdRYjk3MFl3dlA5OVVqNUJZNWIxNmluUzFGTnI?oc=5",
-     "source": "大公文匯網",
-     "lang": "zh",
-     "date": "2026-12-11T05:06:17Z"
-    },
-    {
-     "title": "芯測科技軟體工具通過 DEKRA 德凱 ISO 26262認證 支援最高 ASIL D 車用晶片開發",
-     "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNeWZ0SFhHMEU3VVhfUnVaTUV3QnQ0eFdtTjVabnE3Ml9EM2E0d3RxV1RtRzFNS3pkcS1FXzVSTjY2TFhsTjFZOGNuTjJrOWdSTUdNZTg4clhpb2dFdkhWUUtLZkpxMF95YndZT1JOM0F5M180TVVfWDdKLUxZbl9Ub0Zkb3c1dVhLblNMc2FxWU1JY3RtNm5BVjFNdi1PdTdTNlhaakRCXzJ0TnN0SVJGRW0xbGdBbUNUSEowdGtyQ19oZVZSMGc0VDZZUnBzQ21FZ25heUdvLVYwZXlNdkwzSE9MT1JuZ2FoNC16ZkxBZFZtaHlFQmk1dG84V04tWlhVR3pqT3plR3NMZWhieE55V0tCd0RqX0xtVTdWZmZEaDVHenhVVVlTM0ZEcFpUbkZIQ3lKM0VzQ0pYTEV0UmoweDNjYjE4NE1JVmNmNHBKTlhqcDN2YklwZG5XVEZ1YVF5dl9VOXVrN2tfblF0?oc=5",
-     "source": "巴士的報",
-     "lang": "zh",
-     "date": "2026-12-11T04:51:00Z"
-    },
-    {
-     "title": "金沙中國連續第十三年舉辦「衛生用品福袋製作活動」",
-     "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQSmcyUnkwSDZMRGgwVG9MMVJCaUtNUnpNbHNNWkRyM3dnSkxQU0JLSlc2aUNLMFNHbkJjNHpNVTZ2TmZKQkF3Uzg5SFRfMXl0MXI5c2NOREt2VTJGbVUxWS0yc0ZEWFUtTm1OdFBRQTZEejVoTEpzbHhMNS1mQ3FkdnVTZjRmSlpBSkZsOVZrRGZYVW5TY01pM2tVbG5BXzRNaGRnS1FDOExmS3BhNS0yZ2xMdUh3S3RSbmtOTnZIbEhEbllUZEpKUVMtaV84UGo0UUpsZlFsNzhBeWl4WEM0c1NSU0RFby0tLWJSR3BaT3VkTEtIV09QSmpSYzRSWjJsSHk3QUgyal9nWHQxMU1HaU1HUWxwUzNDYzdfUzkyNVRHWVg2b3hjWXZXZ3B0RTZBNkxIZW1RZzFyM04tUjZaaDA2WnRVX1dlSEpLWWhSTS1FNGdINi1nNnlfUWVqYnpDdk1nLWZsbw?oc=5",
-     "source": "Yahoo 財經",
-     "lang": "zh",
-     "date": "2026-12-11T04:28:51Z"
-    },
-    {
-     "title": "Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREhSaWNhS281cjV1eDRqbHBsN0xNVUlzeWxaamNHNlVyc1FqUV90QkZLYlppcVpOWjdCS1djRERBdWUxU0NBUEFqV1JkQ3BGclVXdmsyb2haQWtJeWJxU3FwUEZzMlRlQWhNTWxtUExGX1J4MXZOU0U5QzloY3VxbDNoeW03OUpIQ0VPcEl4dUtjektVc2J4MjNvSE1FYm5xUjFoZFlpRFlhMk8tdEZaMkRHWmV3WGZ3cmV5TGpZYw?oc=5",
-     "source": "PR Newswire",
-     "lang": "en",
-     "date": "2026-12-11T04:13:29Z"
-    },
-    {
-     "title": "Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGNhNmY3OC1kWXBCV1pBRlZuTWNiUjdKdHVfZWoyU1VpYk4zTXNYb2h4dld4MElfUlpyY3VBdzQ4TzZZdlEwZmRqQ1FxV0tzdGgxRzlmdFdoYnJtQ0xDU2JjSURpOERwdDBHYk9QeHlXWjJucDJNNTVBNTVlZWpTQWVmVHY?oc=5",
-     "source": "Yahoo Finance Singapore",
-     "lang": "en",
-     "date": "2026-12-11T04:08:00Z"
     }
    ]
   },
@@ -727,15 +735,15 @@
     ],
     [
      "2026-12-09",
-     10
+     13
     ],
     [
      "2026-12-10",
-     18
+     20
     ],
     [
      "2026-12-11",
-     6
+     7
     ],
     [
      "2026-12-12",
@@ -744,17 +752,21 @@
     [
      "2026-12-13",
      0
+    ],
+    [
+     "2026-12-14",
+     0
     ]
    ],
-   "total": 337,
+   "total": 343,
    "by_lang": {
-    "zh": 196,
-    "en": 141
+    "zh": 201,
+    "en": 142
    },
    "publishers": [
     [
      "TDM",
-     44
+     49
     ],
     [
      "TradingView",
@@ -777,6 +789,10 @@
      8
     ],
     [
+     "macau daily times 澳門每日時報",
+     7
+    ],
+    [
      "GGRAsia",
      7
     ],
@@ -786,10 +802,6 @@
     ],
     [
      "香港01",
-     6
-    ],
-    [
-     "macau daily times 澳門每日時報",
      6
     ]
    ],
@@ -844,6 +856,13 @@
      "date": "2026-12-11T05:06:37Z"
     },
     {
+     "title": "Three short films explore Macau’s culture through emerging filmmakers",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUV6NmpRT1VpRVktSDlqYXE0ZFF1REZTQThXa3dqcmZFLVNvdzBxVzB1aUdhSW1jZEVPZm5jZTJNM3ltekNIYURncWN5SHN6NVVIVThvaXlKQUF2a1B0ODJ0M2tYLWdrc1pRcWdwbGxucUNZX1FYRlJsVWpzNm1vRHNTZEt1TlA3ZUJ1ZFNhYjUtMWx6MjlnX1B0djc4bWhOOHFfM0pONA?oc=5",
+     "source": "macau daily times 澳門每日時報",
+     "lang": "en",
+     "date": "2026-12-11T01:01:29Z"
+    },
+    {
      "title": "Studio City, NOWNESS premiere 3 short films showcasing Macau",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05MFc1V3drR0pzRVJYa1g4bE9wck13bzZhOWh5THZmTFczTzNpT1ZBamdRRlJrYUF1WU5pQTl1Zmg2eHdKeXd3NngtOXo4aWhSNzJF?oc=5",
      "source": "The Macau Post Daily",
@@ -856,13 +875,6 @@
      "source": "澳門力報",
      "lang": "zh",
      "date": "2026-12-10T20:12:33Z"
-    },
-    {
-     "title": "新濠旗下頤居榮登《福布斯旅遊指南》2026年度Hotel Icons 榜單",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yX25xNWtsX0k1TVB5MTJDbDh0VE0tendjVzhEeFdnNnBDNGR6MGRrMWhLVWFYdUNzMW5BRHI1dThNZVRyVmRUWGE1Z011bFlTakk3VGZMY3dDd2cxZ2c?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-10T16:56:20Z"
     }
    ]
   },
@@ -1006,11 +1018,11 @@
     ],
     [
      "2026-12-07",
-     11
+     12
     ],
     [
      "2026-12-08",
-     20
+     21
     ],
     [
      "2026-12-09",
@@ -1018,11 +1030,11 @@
     ],
     [
      "2026-12-10",
-     5
+     6
     ],
     [
      "2026-12-11",
-     11
+     13
     ],
     [
      "2026-12-12",
@@ -1031,21 +1043,25 @@
     [
      "2026-12-13",
      0
+    ],
+    [
+     "2026-12-14",
+     2
     ]
    ],
-   "total": 285,
+   "total": 292,
    "by_lang": {
-    "zh": 147,
+    "zh": 154,
     "en": 138
    },
    "publishers": [
     [
      "TradingView",
-     45
+     46
     ],
     [
      "AAstocks",
-     37
+     38
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1064,11 +1080,11 @@
      12
     ],
     [
-     "GGRAsia",
-     9
+     "澳門會展經濟報",
+     10
     ],
     [
-     "澳門會展經濟報",
+     "GGRAsia",
      9
     ],
     [
@@ -1081,6 +1097,20 @@
     ]
    ],
    "articles": [
+    {
+     "title": "中環中央廣場兩層聯合獨家代理市值共約4.3億元財經新聞Financial News",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEZDcmx0NG51UUJmV0EtSWFrcEZqMUlPcFg4ZnphS3pWOTZwU3VINlJCMHdKbGxCNlpnRFJHY0V5STJoNk1PMmM0R3hxd1FCcERqbWE2aHRPeDd1NGlna0NBMkptZzg1NjFiNTJIbERabEFGbXlBU2RqZmpOUmZFRTI2eDFXZw?oc=5",
+     "source": "AAstocks",
+     "lang": "zh",
+     "date": "2026-12-14T09:03:00Z"
+    },
+    {
+     "title": "無牆的美術館：澳門美獅美高梅的美學日常",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSUI5cGdTMXg4SC15bFVCLVExRUg3XzA5YTVrTjhCMjdJZy1UdDBjbFFhblE3RElEaTQzV0N6SVFncjM2cTBIaDNFUHFGaGF4SlNlRFNGMjFqbGxBU2RKY1ZKOUJCdnUzTVFGUEtkdEU2OHJXOEdyY2daWGd6cmJ6NDNsNzE3ZlNfV0FOeGtDUDNGQmRUSzdMZjl3OXFKNEZWa0ZVMFZxYXVQYmxkckgtSkxzbEJTZ1VPbjg0UVdYRTBfQmNFdWdabjNTSXA0UQ?oc=5",
+     "source": "Ming Pao Weekly",
+     "lang": "zh",
+     "date": "2026-12-14T08:40:42Z"
+    },
     {
      "title": "澳門聖誕好去處2026｜澳門美高梅聖誕攻略：免費朝聖草間彌生作品＋極光主題表演＋博物館夜遊解謎",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVnpST3BkdlVQRjlYWW14cm9NMGxQYjFhb1g0WDJxbTk1dXQ1Q0NDNy1GWG5ONVRFVHNpT005NC1aVFVoOXBtTDBLRE11cEFJWGJrY2h6dmhrdUdPbEtURjZYN2QycDBDdXZXNTY5eG1aeWotTVN1UHVKbnd2and6bVFHSDRSdjFzN292dVdsZjFxTU0wdXhLalViX1R1cllvRlZidnRjOG4yOUsxVGtzNEc4d3FUS0JM?oc=5",
@@ -1136,20 +1166,6 @@
      "source": "AAstocks",
      "lang": "zh",
      "date": "2026-12-11T10:19:00Z"
-    },
-    {
-     "title": "美高梅中國(02282.HK)周五回購28.93萬股涉279萬元財經新聞Financial News",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeWMyVE10VVVyRmxmMXRxZE5sQ0ZUc21pZDJ4MzZZekhMay13Y2ZLNW5GaUh3Y0N2bUZVZ1l3VWR0Q1pWT0Q2YUR3cTRmN3h4Ylg2Ym5GdXhMVmRGeTdyZlZJZHJxX1dFRTlWR1hLZm03WWFzUEZTU1owQzBSTHNvNHRSMUxnQQ?oc=5",
-     "source": "AAstocks",
-     "lang": "zh",
-     "date": "2026-12-11T10:19:00Z"
-    },
-    {
-     "title": "美高梅中國(02282.HK)12月11日耗資279萬港元回購28.9萬股",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGc0pQcU00NVYxcXJGUGhoTzJDM1gyb0ozUmtmWDdKWlNNNzhTV3lCZmM4NXYtdElXZXgtclo1Vk4zbk93R3c4M2E3QzlSZEN3TlJRT3FZWHNpZlJyeDBiNHd0R0w1UGE4UGc?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-11T10:16:05Z"
     }
    ]
   },
@@ -1297,7 +1313,7 @@
     ],
     [
      "2026-12-08",
-     4
+     5
     ],
     [
      "2026-12-09",
@@ -1309,7 +1325,7 @@
     ],
     [
      "2026-12-11",
-     2
+     3
     ],
     [
      "2026-12-12",
@@ -1317,13 +1333,17 @@
     ],
     [
      "2026-12-13",
-     0
+     1
+    ],
+    [
+     "2026-12-14",
+     1
     ]
    ],
-   "total": 262,
+   "total": 266,
    "by_lang": {
-    "zh": 141,
-    "en": 121
+    "en": 122,
+    "zh": 144
    },
    "publishers": [
     [
@@ -1337,6 +1357,10 @@
     [
      "澳門日報",
      14
+    ],
+    [
+     "IAG – Inside Asian Gaming",
+     10
     ],
     [
      "macau daily times 澳門每日時報",
@@ -1355,10 +1379,6 @@
      9
     ],
     [
-     "IAG – Inside Asian Gaming",
-     9
-    ],
-    [
      "澳門會展經濟報",
      8
     ],
@@ -1369,11 +1389,32 @@
    ],
    "articles": [
     {
+     "title": "Morgan Stanley warns Macau dividend yields at risk in 2027 on declining EBITDA, free cash flow",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeXo3Um5xOGc0a3BjWWU3a2xXZmtpYVJBeldNZ2ZBbm1GV0d4TkxLUXJZNDM0amE3ckhkSzMtQ3ZGUVN4RTRCRUhtajFTeVBSRDZzUnYzMGFhWENJWWUxUFBkYmROYk9mNHpiY0tWT0x2czg2OHJRQ0ZUcnVXVkJEcnI2Sm5yYUNBVVp0RDJZc3RjTUhEMlp1NVB3Y1Uwb1YxbkY1Y0NvTDZGSTVyVWR4NDVOdUp1Q21TSno0eVZURkY?oc=5",
+     "source": "IAG – Inside Asian Gaming",
+     "lang": "en",
+     "date": "2026-12-14T05:27:26Z"
+    },
+    {
+     "title": "香港瑰麗酒店蟬聯世界第一！大灣區7間上榜The 50世界最佳酒店",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xUmJRV2F4MlJ0aXJXdTVIWHRCLThWbWZZXzZQZTJTdFdhSUtYbXZmaDBBRXRLZzJNdXNqSnZEMUNRVVZLTFNjMQ?oc=5",
+     "source": "鉅亨號",
+     "lang": "zh",
+     "date": "2026-12-13T09:24:00Z"
+    },
+    {
      "title": "永利 冬日盛宴迎新歲",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TS0tpUXlReW5uWFplV2RVNy1Sd1B3c3NBUUxhYmEySHhIZ05pejFTcmEwNy15Ml9LX21rMkNOUDZ2cWxjbjRLc0NMMDdpdXo3LW93Ym5oLUFrNjNraXpUSUxvbDVXdzFq?oc=5",
      "source": "澳門日報",
      "lang": "zh",
      "date": "2026-12-12T22:40:59Z"
+    },
+    {
+     "title": "澳門永利啟動“2027青年暑期研修營”",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95cGdoTjB2TDhOMmlKX190TmNfeDVhYnN1UFhWX0JhTlFrWUw5ZEdhWHJiSXJ0WWljLW5fNGdiLUtrRWt2ZmRRWVR3Wi1wQW1lQkNFbjI5UHlqeXhBbGQ4U1JQNzNBc2M?oc=5",
+     "source": "中國評論新聞",
+     "lang": "zh",
+     "date": "2026-12-11T17:54:42Z"
     },
     {
      "title": "港股異動｜博彩股全線下跌，銀河娛樂跌超5%",
@@ -1416,27 +1457,6 @@
      "source": "澳門會展經濟報",
      "lang": "zh",
      "date": "2026-12-09T19:03:44Z"
-    },
-    {
-     "title": "Macau Breaks Visitor Record But Casino Revenue Remains Stagnant",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFBuaUxFTFdfNzZrSW5YS0Z5blEtYVRoaE5KQXhTZ2p2UWRuRnpuUUFZVWdkUGFLUm1pVW9yYmpvQm1JaGN4eVZIX1ZzWjJOeXNZblJWRTgzNzktOXBNMG4xM1hQck1haExHWk1WVXFHZHZpRm9QMkVNeVZGSXUtSVVueTFILW1ZZUFkTlczYmNhWXM2Rzc3TVRwdk9HQmc?oc=5",
-     "source": "Gambling News",
-     "lang": "en",
-     "date": "2026-12-08T15:36:00Z"
-    },
-    {
-     "title": "Citi Expects GALAXY ENT (00027.HK) to Be Biggest Winner in Macau Gaming Market Share in Nov; SANDS CHINA LTD (01928.HK) Loses Most Share",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MM0dxelpIbjRLZVhkaHFZekpZbkRxeTZjTi00bjFTU25wSkVGZWRmcG9xclRhbkZfM3JaM0VuT1FrbkRwQ3dYeldyRmtxZExfNG5ldXlSaW5mMVAxbWRmZF9Ca1VFM1RzSFcxTllHeGY?oc=5",
-     "source": "AAstocks",
-     "lang": "en",
-     "date": "2026-12-08T04:13:00Z"
-    },
-    {
-     "title": "Citi Expects GALAXY ENT (00027.HK) to Be Biggest Winner in Macau Gaming Market Share in Nov; SANDS CHINA LTD (01928.HK) Loses Most Share",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVdlVzZXpCbGJXaFVCOUpEQ1Ztb1B0dW81RVJ4b3JMLW9sS3VnMTZfN2xPM3BqUUpseGNOcWhEampKVTQtNXNZY2lPX2hXd0c3UUhBa3ZEMTM5Vm12aFZ6TVVZdEJ6V3NLRDU5UG1UREM?oc=5",
-     "source": "AAstocks",
-     "lang": "en",
-     "date": "2026-12-08T04:13:00Z"
     }
    ]
   },
@@ -1604,13 +1624,17 @@
     ],
     [
      "2026-12-13",
-     0
+     1
+    ],
+    [
+     "2026-12-14",
+     2
     ]
    ],
-   "total": 178,
+   "total": 181,
    "by_lang": {
-    "zh": 105,
-    "en": 73
+    "zh": 107,
+    "en": 74
    },
    "publishers": [
     [
@@ -1618,12 +1642,12 @@
      22
     ],
     [
-     "TDM",
+     "澳門會展經濟報",
      16
     ],
     [
-     "澳門會展經濟報",
-     15
+     "TDM",
+     16
     ],
     [
      "澳門日報",
@@ -1655,6 +1679,27 @@
     ]
    ],
    "articles": [
+    {
+     "title": "cdf澳門上葡京店慶五周年 時尚太陽眼鏡節揭幕",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZYl9uNG8xUzBHal9SalpUR3NUZjZydXFORFR5SlJma1RaWVpYWHJ3R2ZfQ3huTkpxZ3gwbGhkLUd3VGRXY2oxUVp6cEd0S1hwVDlNV0dn?oc=5",
+     "source": "澳門商報",
+     "lang": "zh",
+     "date": "2026-12-14T13:02:22Z"
+    },
+    {
+     "title": "“五載華章”cdf 澳門上葡京店店慶",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IZUdsUVBodGd3dkFsckFEa3lBUmppXzBlUmJBanFpcnd1S0hvcE5EbGJ6M3VRRnNhbUNaaFdBMDVNOFBaYUhkaEdxU0RuOFM5M195eEFJXzh4SU8t?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-12-14T07:56:13Z"
+    },
+    {
+     "title": "[Official] BESTie to Hold Macau Fan Meeting Amid Viral \"Love Options\" Revival",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tb0U2Z3h6ZGNCeFBJNkg3V0ZTN3B2V2VORS1lQ1hSVkExTVYyU2tscHd3MGpOYllydlduMENwSE1EanRyZk85NTZybjY0YlFEbXhpdkpQdHE4cGFVaTFGeDVHbUNEVk1uMTVyeGVhQmxteXhkcGhnUA?oc=5",
+     "source": "스타뉴스",
+     "lang": "en",
+     "date": "2026-12-13T23:20:38Z"
+    },
     {
      "title": "【澳門自由行】4天3夜旅遊攻略、住宿推薦、必備信用卡整理",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iOHZuTU5JclN4X28zR1VOcEhqcTNOYnNIVmtXbVJGTWV4MEdWTDA1WTNKR3FzSzVZSjlVR1RLeG9HeFZDLVZfTEQ4YWZqY29BSDRYSjdRdnFmVk9S?oc=5",
@@ -1703,30 +1748,11 @@
      "source": "澳門會展經濟報",
      "lang": "zh",
      "date": "2026-12-09T19:08:45Z"
-    },
-    {
-     "title": "Lensman Alfredo Cunha presents photos in 3-day showcase",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tbVZIR2ZNajVKMDg3dVd3Q092YUtCd3dvU0VhcXB0NndJanNOTThBdklaSkNDNkhRLUVBRFRkc3lScnpCVElpdVh5ajVJajQyZHhB?oc=5",
-     "source": "The Macau Post Daily",
-     "lang": "en",
-     "date": "2026-12-09T18:44:20Z"
-    },
-    {
-     "title": "澳娛綜合“Château Palmer傳奇之夜” 尊尚品鑑饗宴圓滿舉行",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2cU11bHFBV3RPZWlyMzRjRTU5bkNpdmgxUGFOZHlqTVd6V0RpSngyazE1UmNyS2pRaXBDUkg0cGk5NmJ2OV9fTC1nYTJpaWN5WC1kM3cxdXBucFl3WlE?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-09T16:58:34Z"
-    },
-    {
-     "title": "澳娛綜合“Château Palmer傳奇之夜” 尊尚品鑑饗宴圓滿舉行",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6Ml96SEJkOXR1Sk5wQzQ4eTUzR3c2ZG9semZ0YlpwYXZXdlY3YVRGcWUzZkJpZmJPbDZhZ2lNU0hpdHhFS2ktdUJDaFNwTG5lOXo0eVQzMGJuU2NX?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-09T15:37:51Z"
     }
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "sands:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E9%87%91%E6%B2%99%E4%B8%AD%E5%9C%8B%22+OR+%22%E6%BE%B3%E9%96%80%E5%A8%81%E5%B0%BC%E6%96%AF%E4%BA%BA%22+"
+ }
 }
