@@ -1,16 +1,14 @@
 {
  "osm": {
-  "ok": false,
-  "updated": "2026-12-13T21:32:20+00:00",
+  "ok": true,
+  "updated": "2026-12-16T08:33:44+00:00",
   "info": {
    "hotels": 115
-  },
-  "last_error": "RuntimeError: 所有 Overpass 鏡像失敗: Expecting value: line 1 column 1 (char 0)",
-  "last_attempt": "2026-12-15T13:55:21+00:00"
+  }
  },
  "pageviews": {
   "ok": true,
-  "updated": "2026-12-15T13:55:29+00:00",
+  "updated": "2026-12-16T08:33:52+00:00",
   "info": {
    "articles": 12,
    "missing": [
@@ -22,7 +20,7 @@
  },
  "stocks": {
   "ok": true,
-  "updated": "2026-12-15T13:55:31+00:00",
+  "updated": "2026-12-16T08:33:55+00:00",
   "info": {
    "tickers": 6
   }
@@ -65,28 +63,26 @@
   "last_error": "未設定 SEC_CONTACT，已跳過（可選）"
  },
  "gdelt": {
-  "ok": false,
-  "updated": "2026-12-14T14:04:38+00:00",
+  "ok": true,
+  "updated": "2026-12-16T08:36:36+00:00",
   "info": {
    "refreshed": [
-    "melco"
+    "galaxy"
    ],
    "skipped": [
-    "galaxy",
-    "sands"
+    "wynn",
+    "sjm",
+    "melco"
    ],
    "errors": [
-    "mgm",
-    "wynn",
-    "sjm"
+    "sands",
+    "mgm"
    ]
-  },
-  "last_error": "RuntimeError: GDELT 本次沒有更新任何集團。錯誤: {'galaxy': 'RuntimeError: 請求失敗：被限流', 'sands': 'RuntimeError: 請求失敗：被限流', 'mgm': 'RuntimeError: 請求失敗：被限流'}",
-  "last_attempt": "2026-12-15T13:58:18+00:00"
+  }
  },
  "financials": {
   "ok": true,
-  "updated": "2026-12-15T13:55:39+00:00",
+  "updated": "2026-12-16T08:34:03+00:00",
   "info": {
    "companies": 6,
    "errors": []
@@ -94,11 +90,13 @@
  },
  "news": {
   "ok": true,
-  "updated": "2026-12-15T13:56:00+00:00",
+  "updated": "2026-12-16T08:34:23+00:00",
   "info": {
-   "requests_ok": 12,
-   "new_articles": 65,
-   "errors": []
+   "requests_ok": 11,
+   "new_articles": 61,
+   "errors": [
+    "sands:zh"
+   ]
   }
  },
  "esg": {
