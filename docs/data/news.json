@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:44:15+00:00",
+ "updated": "2026-12-18T21:58:57+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-18",
@@ -181,7 +181,7 @@
     ],
     [
      "2026-12-16",
-     16
+     17
     ],
     [
      "2026-12-17",
@@ -189,13 +189,13 @@
     ],
     [
      "2026-12-18",
-     3
+     4
     ]
    ],
-   "total": 377,
+   "total": 379,
    "by_lang": {
-    "en": 152,
-    "zh": 225
+    "zh": 227,
+    "en": 152
    },
    "publishers": [
     [
@@ -240,6 +240,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "隨時起行去澳門！贏錢之旅💰",
+     "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNRzVGUHpJTGNYcFhvbGVDRXNCN2pjT2o3eElMZ25za0ZKdEJldkcxNlJJYUI5cVEzSjZCOW8ydWVfNXVXQUdOaUVjLXBhcm41NjQxdEl4cGNXVjFObVpyZWRyOVVoejZ5LWliVV9KUFl2c204ZWZNM1FiZVYxRWpYaGdxaTZvSTgxNDZ1NTRHOVlPU1lvRDJIMjhiNURESG1QM1ZhbHZMdzJGNGhjVXdUbWswY3pTT056b1dUcUo4Y3d5UExiX3Z5VlJ0S1RheVg4cWc0WlllNDdybnhmbjB5cnJzMHJpR3ZwNDB6d05YV0IwV2NYNWRFbTI3VTRlWTZSRF85Umh2TWxrUkRpZmZzTjF2NjU5SDNzTEZhaGVSOWcxMGlxQ25MeVU4bXhpaDJSZ1c0QkhNWThhVGtibWZ5Zml0OW5ZTDBEdDNCTTNsekJUTHpZVEVFRUdxRDVrSEV0d1Q5LW9LZDhTNTdIX1Z6eWRGTGlWZ2JFM0JmWmFpODFsTkdw?oc=5",
+     "source": "U Lifestyle",
+     "lang": "zh",
+     "date": "2026-12-18T16:14:44Z"
+    },
     {
      "title": "Arena shows in Macau likely to continue outselling smaller-scale events in 2027: expert",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTy1JMDQwVnJ2UGFQZzYtR242M1FXbmdNZHViSGo0bC14c3dmRF9tUHlJY3c1X2JkRDVLeTBqWndmcFBVZHhvXzBLZjduM0Fpc2lteDAyRUhKQVR1WUdPTzJQLXlrd3Joc1VQMWJuZTU4SHNVcDMtQkZsb0d0MG5IdXRsUUdzQjJfd0MwV1Vfb2tiYVV4U01MWGRGZWl0TTlqY0duNjFHZEhZLUh1UlFR?oc=5",
@@ -302,13 +309,6 @@
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-17T02:52:27Z"
-    },
-    {
-     "title": "大行評級｜花旗：預期2027年澳門博彩總收入同比跌1%至2455億澳門元，維持銀河娛樂為行業首選",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmUl9rQ3FCVFMtU2t6QWtQT2pxSWtyTXQ2YUlhZGo0SnBZMWZjOTlJOVJ3X3g1WndINGlVOW1jcU5sRTh0b1I3dzhmX0dNRWMySVlzTWY1LWVzZ3p0T04tcFN3dHhrRHpyQWYw?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-17T02:52:00Z"
     }
    ]
   },
@@ -484,7 +484,7 @@
     ],
     [
      "2026-12-15",
-     28
+     29
     ],
     [
      "2026-12-16",
@@ -492,17 +492,17 @@
     ],
     [
      "2026-12-17",
-     9
+     11
     ],
     [
      "2026-12-18",
-     10
+     14
     ]
    ],
-   "total": 418,
+   "total": 425,
    "by_lang": {
-    "zh": 277,
-    "en": 141
+    "zh": 282,
+    "en": 143
    },
    "publishers": [
     [
@@ -511,7 +511,7 @@
     ],
     [
      "AAstocks",
-     36
+     37
     ],
     [
      "Plataforma Media",
@@ -538,21 +538,42 @@
      14
     ],
     [
-     "GGRAsia",
-     12
+     "The Macau Post Daily",
+     13
     ],
     [
-     "The Macau Post Daily",
+     "GGRAsia",
      12
     ]
    ],
    "articles": [
+    {
+     "title": "NBA中國賽明年再臨澳門 溜馬拓荒者獻技",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xbFFvT0xoZHliOE9HeVJsVlRHWHpLdnJtQVpSSXhaSkNJZ01rY1lod3BIMkJQWDI3dUVuZ0VvRVhsNkZNbUF3MnZ1M2NlT0hKRFlSVng2cmRXeFZhal9KU2ZIWjhUSERuc21CWXgtLXN4Ykx2ZDkw?oc=5",
+     "source": "香港文匯報",
+     "lang": "zh",
+     "date": "2026-12-18T20:01:22Z"
+    },
+    {
+     "title": "華僑報",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpZTlvNy00S1M4QnlIdk5waW1FU2Q1V0JGZ28tMGV3N0dhbzNhMXN1WmZfVFlhQW1CMEVuMHhhT2ZwVFlUU29XanBBZTNjUU1jdFpYTUtMai0?oc=5",
+     "source": "華僑報",
+     "lang": "zh",
+     "date": "2026-12-18T19:28:44Z"
+    },
     {
      "title": "籃球／澳門連三年承辦NBA季前賽 拓荒者溜馬接棒再打海外雙戰",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15bkh2aFhjM0RleHo2TTFQbDBobjlscVpiNEswNDhqQzRFeGdTclQxNGRRYVVqc2lVdV9jVloyYlIwVVVZRlpJQnUwN0tKV1pVSGc?oc=5",
      "source": "蕃新聞",
      "lang": "zh",
      "date": "2026-12-18T11:25:49Z"
+    },
+    {
+     "title": "把 2027 年的周六下午留给她们，澳门伦敦人见|NamtanFilm|萬星國際娛樂文化|GMMTV|Glamorous|Fancon_新浪新闻",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIQ3Iya2hfR21Vb0pKV1VodWhpT1RKQWdER1hsVlVQS25rNXkzamZZY2RWQXVFcW55OGkzX1lrOGdCanVEZ0t4Rm93S0RPQ1BSY1UyX21KWm9jRTVXdi0yWTVTdw?oc=5",
+     "source": "手机新浪网",
+     "lang": "zh",
+     "date": "2026-12-18T11:02:00Z"
     },
     {
      "title": "印第安納溜馬與波特蘭拓荒者將於10月在澳門進行兩場季前賽",
@@ -567,6 +588,13 @@
      "source": "GGRAsia",
      "lang": "en",
      "date": "2026-12-18T07:51:24Z"
+    },
+    {
+     "title": "2027年NBA中國賽對戰組合正式官宣！溜馬與拓荒者將於澳門展開兩場季前熱身賽",
+     "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxQTFIwWEFsamZ4TEdRSkJ6LVh2dzFTcE1rLXdoV2Y2MldNTVNmRnEtbUFIcTBVLXJDXzUtbWJrZEczYk9pMlRIY1dpdkk3elZkbDhfRi04cWp1NmpwNEE4Yzk3b3k4TUxWWGtwc1M0a2R4STFJV2U1akdfaGN3YlFtcU9VN3JZNzZwQWVPS0txdXRFN2NjUlBLTHJpdnVPaHd3XzRySVdSaE1VbzZYLWJFVlQ0b0F2dUlVcTUycU9QcjYxWVhIS3F0c2M4YTZzNWJISzVsWW42VGhfdmIyRVQxMkR6eW1JOXJIcU5DQjRZNGZScXlQdk9FZndPT3hzQkNHRXc0cU9SNGhsZ3Q3QUZXRXA1RU9UNFNfNnFUNWxINUZCaFpldjEwSzdteHFtS3I4eDQ4X045MWdEUm1MYlAwZzBSZ3R4YXpOSzRIbWdiUThqSF9zclRhNU9YZEJlWEhFM2pMdlRicjg3Rk14RXdaaUhUSlk0aHUwZnR5dEhpQ3N0aWozaEtpSTRNUElhZlEyM3d0bkJiaDdPQ3dFNENrZURxY2djY3FrSmNmay1zLUJYbTBmT0ZBSzNwS2FiOEpKUm1kcTZ3QkNoSmlVYTZNX3laelFtU1ItQWtTRVJOOWFEYXJzbmRFOGg1bVhNeU84eHZwcnY1TWo5UjFEVVc2czNxWUY?oc=5",
+     "source": "籃球筆記",
+     "lang": "zh",
+     "date": "2026-12-18T07:31:00Z"
     },
     {
      "title": "NBA明年再戰澳門！溜馬強碰拓荒者 國慶連假激戰2場",
@@ -588,34 +616,6 @@
      "source": "GGRAsia",
      "lang": "en",
      "date": "2026-12-18T05:03:39Z"
-    },
-    {
-     "title": "印第安納溜馬與波特蘭拓荒者將於10月在澳門進行兩場季前賽",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ea2NXbXUtbm40WkVwYjJpZG9abXpYVFY5OGRNUndXYm9qaVViOExHVnBpcjR0OHBPOFdfZDdlYm1Ma0JPRm5fMURJTzgtZ1g4NGI4bnZieDZ4d2g2SzZ4OGJB0gFiQVVfeXFMTkRrY1dtdS1ubjRaRXBiMmlkb1ptelhUVjk4ZE1Sd1dib2ppVWI4TEdWcGlyNHQ4cE84V19kN2VibUxrQk9Gbl8xRElPOC1nWDg0YjhudmJ4Nnh3aDZLNng4YkE?oc=5",
-     "source": "經濟日報",
-     "lang": "zh",
-     "date": "2026-12-18T03:00:48Z"
-    },
-    {
-     "title": "INDIANA PACERS AND PORTLAND TRAIL BLAZERS TO PLAY TWO PRESEASON GAMES IN MACAO IN OCTOBER",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVBWeV9OanVsWExyUWgxNWwxMFRZc1gxSnF6UDBjUlR3QjVHdmxNdW9WdGhEcTVwOGNrLVl6RVVSMFlCNF9MUG5KZHJYUlBLMVhjVFh1U0w5Y3N2WTVhRUpCMkFQM1VpN0xHM29JeEJ3eTNXVlRhenZYUlJ2S0dPM1p1V0xOYnJRdWgxTm9QYVNuMXU4NE5pbjlWX3NtMEQtMWRPcTZHY2IzNXUyMXVsTzAyQUJNd3lBQXRCV3Q5TVI4anVMR2s4T2NZQ3JUbGt2M0RUQlBR?oc=5",
-     "source": "PR Newswire Asia",
-     "lang": "en",
-     "date": "2026-12-18T02:08:00Z"
-    },
-    {
-     "title": "NBA澳門賽2027年對戰組合出爐！溜馬、拓荒者10月對決",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JSWtkOEdOV1J2elZZUEJEcWVia3RyNW1DdG43b3JQVUlCb2pWWWdJMHpqbzlPZlk0RlVjMnFHclFBTllhUENjbG5aMU1ZTEEtN1o4?oc=5",
-     "source": "東森新聞",
-     "lang": "zh",
-     "date": "2026-12-18T01:13:00Z"
-    },
-    {
-     "title": "Sands China Performing Arts Programme’s ‘Sands China A Cappella Fest 2026’ a Hit",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd0JxSWRsc3RxeEtDN29BeUN0bm5uREdWbndCejlYX2lhMlh3X2lqWGhuLWFiNEFVcUs3YkpvYzJmeXo3SFpOdWtUQXA4NGRtOHd6bmVUYUprd09OdVJRNExtTGp1V3hyWHJYR0xKTUI1YldIMjBvRFRLbDYwcjlwNHRzV09PanV0eWtTZjhudzBrWVBLRFZfd0VuWlBMRFNmSGhQRERKVGt0NnA3THlQbGVYOA?oc=5",
-     "source": "macau daily times 澳門每日時報",
-     "lang": "en",
-     "date": "2026-12-18T00:35:38Z"
     }
    ]
   },
@@ -779,7 +779,7 @@
     ],
     [
      "2026-12-12",
-     1
+     2
     ],
     [
      "2026-12-13",
@@ -791,7 +791,7 @@
     ],
     [
      "2026-12-15",
-     16
+     18
     ],
     [
      "2026-12-16",
@@ -799,22 +799,22 @@
     ],
     [
      "2026-12-17",
-     12
+     14
     ],
     [
      "2026-12-18",
      1
     ]
    ],
-   "total": 390,
+   "total": 395,
    "by_lang": {
-    "en": 154,
-    "zh": 236
+    "en": 155,
+    "zh": 240
    },
    "publishers": [
     [
      "TDM",
-     67
+     69
     ],
     [
      "TradingView",
@@ -834,7 +834,7 @@
     ],
     [
      "澳門廣播電視股份有限公司",
-     10
+     11
     ],
     [
      "macau daily times 澳門每日時報",
@@ -845,11 +845,11 @@
      8
     ],
     [
-     "香港01",
+     "Moomoo",
      7
     ],
     [
-     "GGRAsia",
+     "香港01",
      7
     ]
    ],
@@ -860,6 +860,13 @@
      "source": "Yahoo Finance",
      "lang": "en",
      "date": "2026-12-18T05:13:03Z"
+    },
+    {
+     "title": "Citi Maintains Melco Resorts and Entertainment(MLCO.US) With Buy Rating, Maintains Target Price $5.5",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNG84WDlXQzNmeTFMdUlRS01fTkVoa09aTzJfcnd6QzZrZnBCUkl0SGdPd0M2QTE1MUY0S0JKcjZYM3lFSE9saDQ3U2FTNHEtVHR5S0RxV0l6T2pVU2ZWOTZkREFpdUg1SWVVaEdRaXdfS2FkMmRTclc4NlFxeWV1MWJ2YnQwTkV2NklGYi05QklvZHJYLVZFNG9TY2pPeWktcHNueTQyNEp3NjJDaDJRUkpMaw?oc=5",
+     "source": "Moomoo",
+     "lang": "en",
+     "date": "2026-12-17T20:45:17Z"
     },
     {
      "title": "Melco Resorts & Entertainment (NASDAQ:MLCO) Sets New 1-Year Low - Time to Sell?",
@@ -904,25 +911,18 @@
      "date": "2026-12-17T04:35:14Z"
     },
     {
+     "title": "萬星娛樂WanXingEntertainment",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HNnZoUGlXdnZhemQwbExHMG0xdGlsZUd5aFFoUTM2SHQxRVRPcTF5VzhWUVA5RmtnZlZmS2VEa2JvUFFjN2syYWN5X0FtZ01uZERhcWtCM2pwSGRqejlwbXdvNA?oc=5",
+     "source": "手机新浪网",
+     "lang": "zh",
+     "date": "2026-12-17T04:03:00Z"
+    },
+    {
      "title": "大行評級｜花旗：預期2027年澳門博彩總收入同比跌1%至2455億澳門元，維持銀河娛樂為行業首選",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVUi1POVVCYW12clgtWms5dDlsakR3TjctODFqejEybVN1eXRVUGhES3hzSUlLeXpfc0VHV1FkZGJCRHdGV1k0cGpuVEhZUUwtZ19weFFZajAtaXFhb1lDSVVJdkVvTjZicHc?oc=5",
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-17T03:08:37Z"
-    },
-    {
-     "title": "大行評級｜花旗：預期2027年澳門博彩總收入同比跌1%至2455億澳門元，維持銀河娛樂為行業首選",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aRjEtVnB5VllabmpEN2NRbmxPTVhHUVBkajRjVXFTQ09FZFpjQTBpVk4xTkpfMHFLbXRGUzU5X2NXWDV6aGNVVWZmdDdIdmRCcWhoSlo4VmRTZEhzMDVaek9OM1hpcTBCV0E?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-17T02:52:27Z"
-    },
-    {
-     "title": "大行評級｜花旗：預期2027年澳門博彩總收入同比跌1%至2455億澳門元，維持銀河娛樂為行業首選",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmUl9rQ3FCVFMtU2t6QWtQT2pxSWtyTXQ2YUlhZGo0SnBZMWZjOTlJOVJ3X3g1WndINGlVOW1jcU5sRTh0b1I3dzhmX0dNRWMySVlzTWY1LWVzZ3p0T04tcFN3dHhrRHpyQWYw?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-17T02:52:00Z"
     }
    ]
   },
@@ -1098,24 +1098,24 @@
     ],
     [
      "2026-12-15",
-     38
+     41
     ],
     [
      "2026-12-16",
-     25
+     26
     ],
     [
      "2026-12-17",
-     17
+     18
     ],
     [
      "2026-12-18",
      1
     ]
    ],
-   "total": 398,
+   "total": 403,
    "by_lang": {
-    "zh": 238,
+    "zh": 243,
     "en": 160
    },
    "publishers": [
@@ -1129,11 +1129,11 @@
     ],
     [
      "TDM",
-     32
+     34
     ],
     [
      "澳門廣播電視股份有限公司",
-     30
+     32
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1413,16 +1413,16 @@
     ],
     [
      "2026-12-17",
-     20
+     23
     ],
     [
      "2026-12-18",
      3
     ]
    ],
-   "total": 320,
+   "total": 323,
    "by_lang": {
-    "zh": 183,
+    "zh": 186,
     "en": 137
    },
    "publishers": [
@@ -1436,7 +1436,7 @@
     ],
     [
      "AAstocks",
-     15
+     17
     ],
     [
      "澳門日報",
@@ -1444,7 +1444,7 @@
     ],
     [
      "信報網站",
-     13
+     14
     ],
     [
      "Wynn Newsroom",
@@ -1724,13 +1724,13 @@
     ],
     [
      "2026-12-18",
-     3
+     4
     ]
    ],
-   "total": 219,
+   "total": 220,
    "by_lang": {
-    "zh": 137,
-    "en": 82
+    "en": 83,
+    "zh": 137
    },
    "publishers": [
     [
@@ -1762,19 +1762,26 @@
      7
     ],
     [
+     "IAG – Inside Asian Gaming",
+     6
+    ],
+    [
      "The Macau Post Daily",
      6
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
      6
-    ],
-    [
-     "IAG – Inside Asian Gaming",
-     5
     ]
    ],
    "articles": [
+    {
+     "title": "NBA China Games to return to Macau in 2027 with Portland Trail Blazers taking on Indiana Pacers at The Venetian Arena",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRnE2T0kyQ3VYV1c0blc0TmJyUTRDZFpfYmNNSXN1WEYxUmZ1VjgtSW5sbU5HM1VRelFCUi1SVzhVZ0hJQjRrd2I3MnhvSW92SWZVODVPVU9XWmlMdFl4YzJqNHJzckdqdkhmNHR4QkJUMkZtdldCQkpPMVJSSUFvRDU0TGEyb3FNOTBIbjNqaFpoQVFGaGdyREV5aGljeGpReU9YWHhwQ0tWQkVtM3dtVzdHR0xOWFNzYVp2M2xGZVZyTThhMUQ5U21oSE5BaW9COFIxd3JkOG0zMW8zMlJSQg?oc=5",
+     "source": "IAG – Inside Asian Gaming",
+     "lang": "en",
+     "date": "2026-12-18T19:55:16Z"
+    },
     {
      "title": "澳門聖誕好去處2026｜上葡京親子聖誕夢幻之旅：EL&N迪士尼主題甜品、葡賞四人節日盛宴、巨型聖誕樹打卡及高達10%購物回贈",
      "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxQYngtRFhrb2hWTF95LVFiaWVvODhQbXBXeGN4OXBzc3dIZVQ3SXJvajJGSGVyUEhGWlJBME1rdlZCR1o4VEFrU25LYjJtdVVIRmFfSFZlUVBTMEViVXVkQV9VbHpodkpPWnZITTVxaFdtWEJVZnNLd2hHaGw5TEdYXzVRUzFFbk8xSjdlNXg5NVRlcE5tWWxsQ1lZSjQ2VUN0ck15SWlCX2ppUzVHQXJVM0pONENqY3ViRGphdUxWZ2Z1ZXVlLV96OGp4c0NDVTJLMDZBZGQzN19WSUR4Z0ZDNmdjaDRROTZ5M1N4bTVORUx3WF9NV1FyRFQzTGt5MV9lbDNFajNZcVhQMEpiZTR4RVNRbzlLV00yVHJJT1F2bXd0U1dkMU91b3RId2ZJNWM4MEd4ZjJRRDFLSmduZnNzenRaaTRtN2xRM09LcVJDTFZpRWZYWU1WODFPd0xzNExfTHg3U3F0cUQwb2ItNm9aQjhMMko2aG1hWC03bTB2U3BjZFhZcjlFSGVZU0FoOXhfVVJMMTNtdUxSXzllQVczLS1aVHkyRVBreWxvR2RKOVJyUEcwZEZfNmVPZzdPQTRDV3RyTEpKTG9jTmxzd3ZpME5xdktsMmhJTWp6OUZ4ZUMyaUdGWERfa3o1aFRuT01LTkx2VGx6ZHJRQWZnLUxUX2VvZENtcDZXY09UQTdBTGJlZlFMNndYSVd4R3ktUjR1enBIdTdJSlFmN1FtYzJ0elBDOFY5VGhQU0ZHMWZCcFoxVkhFMVJ6Z1N3V0dzOTNmeXlCdXpVbjl4ejZ4QUFxR3hwSWs1dldhY183bURxVEJRQ0V6QmVyMWphUDJFbXN0TGdGVXJkbk9iR0tXMmhxdG11OXNBX3M?oc=5",
@@ -1837,19 +1844,9 @@
      "source": "AAstocks",
      "lang": "en",
      "date": "2026-12-17T02:41:00Z"
-    },
-    {
-     "title": "SJM lifts 2027 cap on STDM hotel services by 40% as Hotel Lisboa revamp continues",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNXdYTXM3RDJTSTBHSXRBVlZRN3NzeVJnQnNMQlBHc3Z2WVVGcmNOYUZMQ2FRU2ZqU2dfRFhrcXZlVThOM0hyVENGemtjZVdBOXMtSDJHN01tSE11d3pQZ1Y1bUp5dlhmOHMxV2ZYYWtxMGNWOFhERzBxUERZZWxKMm9wdXhyVElPR3V0ZHVxTHpTU3MxdG4ybHZGLVNIY1hBRURyVHI3aFFvNEl0cUM2OUtmeHMxMDROdXBVdzA5U3c?oc=5",
-     "source": "Asia Gaming Brief",
-     "lang": "en",
-     "date": "2026-12-17T00:55:00Z"
     }
    ]
   }
  },
- "errors": {
-  "melco:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%96%B0%E6%BF%A0%E5%8D%9A%E4%BA%9E%22+OR+%22%E6%96%B0%E6%BF%A0%E5%A4%A9%E5%9C%B0%22+OR+%22%E6%96%B0%E6",
-  "mgm:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22MGM+China%22+OR+%22MGM+Macau%22+OR+%22MGM+Cotai%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
- }
+ "errors": {}
 }
