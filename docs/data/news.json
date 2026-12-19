@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:04:08+00:00",
+ "updated": "2026-12-19T17:04:02+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-19",
@@ -1110,7 +1110,7 @@
     ],
     [
      "2026-12-15",
-     42
+     43
     ],
     [
      "2026-12-16",
@@ -1129,9 +1129,9 @@
      0
     ]
    ],
-   "total": 404,
+   "total": 405,
    "by_lang": {
-    "zh": 244,
+    "zh": 245,
     "en": 160
    },
    "publishers": [
@@ -1149,7 +1149,7 @@
     ],
     [
      "澳門廣播電視股份有限公司",
-     32
+     33
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1433,17 +1433,17 @@
     ],
     [
      "2026-12-18",
-     3
+     4
     ],
     [
      "2026-12-19",
      1
     ]
    ],
-   "total": 325,
+   "total": 326,
    "by_lang": {
     "en": 138,
-    "zh": 187
+    "zh": 188
    },
    "publishers": [
     [
@@ -1494,6 +1494,13 @@
      "source": "Macau Business",
      "lang": "en",
      "date": "2026-12-19T03:43:33Z"
+    },
+    {
+     "title": "雙賽聯動收官 無人機競速世界盃為青少年搭建科技實踐平台",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xcW14MEZkclZTWDhFWU14bEs1ZGpnR2xnRDItV0pNUUs0TFNnNHlkcnhWbVJ2UW5WczZyZXhmLVROd0NpZXB1b2o2MWtzSGNYVFN4SmpR?oc=5",
+     "source": "澳門商報",
+     "lang": "zh",
+     "date": "2026-12-18T21:33:43Z"
     },
     {
      "title": "永利澳門(01128)出現大手賣出110萬股，成交價$3.5，涉資385萬",
@@ -1550,13 +1557,6 @@
      "source": "大紀元時報香港",
      "lang": "zh",
      "date": "2026-12-17T08:34:00Z"
-    },
-    {
-     "title": "Wynn Once Again Garners Two Honors in Macao Convention and Exhibition Commendation Awards",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRlZIQWpyb3Y4clU5YTItOElpaHQyMUN6YzlRSGJCenIxcVFYaTZ6Smp4QmtfWWJoTEtfdFNzeDRZYW1Lc0R3eHpkR1VRcFhTY3BMcGQtZlFfTHR1bU5CLVFoYmNqQ0F4Vk5xWUEwZ0FIbnRoTTh4T3pNVnJuZnBUVUl5Qm4zMG5DSm00V2RBcnBJcXlfNzUybmUxRXgxalh3aERLMy1wUFcxN3BhR20zdGtmQnU2VGVrcllpSW1lYU4tNjQ0TkFnQ2lHaDRDLXFRODlWRWxHZE50aGFCeUNIY09FbDJDRW1uRmRmUjVHWEJaejV6bjRfMHZfeTQ1aXdkMTZGNjFpQXRiSmZNSFBLNEhMcEpMRklZaWw4LVZPZHo?oc=5",
-     "source": "Wynn Newsroom",
-     "lang": "en",
-     "date": "2026-12-17T08:31:58Z"
     }
    ]
   },
