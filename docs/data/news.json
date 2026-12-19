@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T21:58:57+00:00",
+ "updated": "2026-12-19T05:10:46+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
- "until": "2026-12-18",
- "days": 46,
+ "until": "2026-12-19",
+ "days": 47,
  "groups": {
   "galaxy": {
    "volume": [
@@ -190,6 +190,10 @@
     [
      "2026-12-18",
      4
+    ],
+    [
+     "2026-12-19",
+     0
     ]
    ],
    "total": 379,
@@ -480,7 +484,7 @@
     ],
     [
      "2026-12-14",
-     12
+     13
     ],
     [
      "2026-12-15",
@@ -496,12 +500,16 @@
     ],
     [
      "2026-12-18",
-     14
+     15
+    ],
+    [
+     "2026-12-19",
+     0
     ]
    ],
-   "total": 425,
+   "total": 427,
    "by_lang": {
-    "zh": 282,
+    "zh": 284,
     "en": 143
    },
    "publishers": [
@@ -511,7 +519,7 @@
     ],
     [
      "AAstocks",
-     37
+     38
     ],
     [
      "Plataforma Media",
@@ -547,6 +555,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "2027NBA季前賽溜馬拓荒者會師澳門",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tbERveDRRY2FsMEMwSjhreXZ2QmN1ZjRpTGZCdUEySFFNRmlaenZzY1lXelhFUWtSUGVrVTkxTGJBUDc5dEtleVR3YmhwWmVPdDFRTjlIWEhhYnk0Rmc?oc=5",
+     "source": "正報",
+     "lang": "zh",
+     "date": "2026-12-18T23:53:51Z"
+    },
     {
      "title": "NBA中國賽明年再臨澳門 溜馬拓荒者獻技",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xbFFvT0xoZHliOE9HeVJsVlRHWHpLdnJtQVpSSXhaSkNJZ01rY1lod3BIMkJQWDI3dUVuZ0VvRVhsNkZNbUF3MnZ1M2NlT0hKRFlSVng2cmRXeFZhal9KU2ZIWjhUSERuc21CWXgtLXN4Ykx2ZDkw?oc=5",
@@ -609,13 +624,6 @@
      "source": "鏡週刊Mirror Media",
      "lang": "zh",
      "date": "2026-12-18T07:09:00Z"
-    },
-    {
-     "title": "NBA preseasons bouncing back to Macau’s Venetian Arena with Indiana Pacers, Portland Trail Blazers in Oct 2027",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeC0wYWVVTDVnVWRTMzA3WFZMZzc2eTZMQlhuc005SWxfM1pSMmFGWHFEY05mNGJ5RzdaYmtSTmQ3OVlHS2l2N2UwbDRncjhob3dyNHltUk9kSzN0MXo1LXJVdk5ONmhVX2ItX0VaRFduOFRRTWtlWmVZN2lJa1ZQMl9nVTk4OElSN3BmUmtKU1JxcHdRNTFhM0xRM0k0YTRTaDVIRUVqaVBEUHE4NUswVHZNQ09nUldlZXgzbkp6a1l1czZ0bGNubmdqeUg?oc=5",
-     "source": "GGRAsia",
-     "lang": "en",
-     "date": "2026-12-18T05:03:39Z"
     }
    ]
   },
@@ -804,6 +812,10 @@
     [
      "2026-12-18",
      1
+    ],
+    [
+     "2026-12-19",
+     0
     ]
    ],
    "total": 395,
@@ -1111,6 +1123,10 @@
     [
      "2026-12-18",
      1
+    ],
+    [
+     "2026-12-19",
+     0
     ]
    ],
    "total": 403,
@@ -1418,12 +1434,16 @@
     [
      "2026-12-18",
      3
+    ],
+    [
+     "2026-12-19",
+     1
     ]
    ],
-   "total": 323,
+   "total": 324,
    "by_lang": {
-    "zh": 186,
-    "en": 137
+    "en": 138,
+    "zh": 186
    },
    "publishers": [
     [
@@ -1468,6 +1488,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Wynn honoured twice at 2026 Macao Convention and Exhibition Commendation Awards",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNWN0ODJGcHZfWUpTRUJFUmxxVGY2aGZvblY3SGx0M1Z0TzFHOHBTM0Vva05OV2NiaU9UbnhwT0tJMHJmc3NRUFVuMENfOEkwME0wNkVvZlpRU2I2cXAwd1o3eUNwNU01cEdzZlRFOWY1Y2ZSTnUzamdTVDNjeVhJbG1icjk0UWRRRmw2VzFTQ0lzWEJVcHEtV2NtUlcwVFlGbGVqTVROQU1BQQ?oc=5",
+     "source": "Macau Business",
+     "lang": "en",
+     "date": "2026-12-19T03:43:33Z"
+    },
     {
      "title": "永利澳門(01128)出現大手賣出110萬股，成交價$3.5，涉資385萬",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNmMxMmRQeVF0N3k2T0M3bzBuRHhQUWg1Wmhjb01ydEtlX3ladzJpZ01EcURWT1lZVzdGV3d5aGFPcEM0OFBNRmFNTWZ2dDYwdFVveXVQSHNwVDg0T1FOdjFSUXN0bGxoTTBzQ2d5VDNyZGhmRlZ0NHlab2ZITUhuUVQ2cWM3dw?oc=5",
@@ -1530,13 +1557,6 @@
      "source": "Wynn Newsroom",
      "lang": "en",
      "date": "2026-12-17T08:31:58Z"
-    },
-    {
-     "title": "永利再度榮膺「澳門會展嘉許獎」兩項殊榮",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhUDhIdzJBMHRFZDMxN3hyM0FuNUo3TnpQUWlNYWk5a0NmbjVETEh1S2tJQ3VmMWZMMG9HRlUzem05N3gwcE1GMVNqTG9MOW9vbEF3?oc=5",
-     "source": "澳門力報",
-     "lang": "zh",
-     "date": "2026-12-17T08:03:45Z"
     }
    ]
   },
@@ -1716,7 +1736,7 @@
     ],
     [
      "2026-12-16",
-     14
+     15
     ],
     [
      "2026-12-17",
@@ -1725,12 +1745,16 @@
     [
      "2026-12-18",
      4
+    ],
+    [
+     "2026-12-19",
+     1
     ]
    ],
-   "total": 220,
+   "total": 222,
    "by_lang": {
-    "en": 83,
-    "zh": 137
+    "en": 84,
+    "zh": 138
    },
    "publishers": [
     [
@@ -1775,6 +1799,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "BESTie earns first music show win 13 years after debut as song resurges",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVFTMGtnRDl1SkxxbTZtQ0pwVmozU2F1c3hzTWdOZjdZWHV3eGUwc2ZGbjlXdUplTkZQRVZZUElvY0ZLZWQ5d0dDSWtMUTB4MzhkbV93d3Ayb3RkUTlWZ0JLU0FGZmtVbmpPS0dQQjJsbWd3RklPT2hWc3RTcUcwSWZpMFVMQkdM0gGcAUFVX3lxTFBmMlgwMWFyT0RuNEgyOGdIbThHM2FVRXhON1phRnZxbk5oOXUxM2REbXctaXNub3N3WHBIbDZQYVhlSEw3aGFVWXNkMWwyQWxORGc1Y2VIdTl0Wko1c2lmakZpV3h6YjRpODdXYVlCQmhJVFBIcUQ0NGQ4dlJsN3RKbW1wbXlRSlpodGFld3RLVlVHNmRFc2dsZklyOQ?oc=5",
+     "source": "Chosunbiz",
+     "lang": "en",
+     "date": "2026-12-19T00:59:00Z"
+    },
     {
      "title": "NBA China Games to return to Macau in 2027 with Portland Trail Blazers taking on Indiana Pacers at The Venetian Arena",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRnE2T0kyQ3VYV1c0blc0TmJyUTRDZFpfYmNNSXN1WEYxUmZ1VjgtSW5sbU5HM1VRelFCUi1SVzhVZ0hJQjRrd2I3MnhvSW92SWZVODVPVU9XWmlMdFl4YzJqNHJzckdqdkhmNHR4QkJUMkZtdldCQkpPMVJSSUFvRDU0TGEyb3FNOTBIbjNqaFpoQVFGaGdyREV5aGljeGpReU9YWHhwQ0tWQkVtM3dtVzdHR0xOWFNzYVp2M2xGZVZyTThhMUQ5U21oSE5BaW9COFIxd3JkOG0zMW8zMlJSQg?oc=5",
@@ -1837,13 +1868,6 @@
      "source": "BigGo Finance",
      "lang": "en",
      "date": "2026-12-17T04:25:00Z"
-    },
-    {
-     "title": "Citi Cuts Macau 2027 GGR Forecast to 1% YoY Decline, Slashes TPs on 6 Casino Operators by 10%-34%; Downgrades WYNN MACAU (01128.HK) to Neutral",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUM3NEd2MkN5TkNiREJUSnY3SHRCT2ZrMnNoaTNnRlhuYmp4clAtQWRwMHFuWTVLczlDT3Rab2g1TGd2dTVIQUZIOXJ4b3VzZW03djhBT0JDRzFNUjFXVXMxQlJtYm4tSmZXUTBpWjdIVDNBakUtUEJMNkNsYWsyRWxVaHh0NU9iaF9Pa19KUnNsMVVDZHc?oc=5",
-     "source": "AAstocks",
-     "lang": "en",
-     "date": "2026-12-17T02:41:00Z"
     }
    ]
   }
