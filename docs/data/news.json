@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:04:02+00:00",
+ "updated": "2026-12-19T21:17:12+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-19",
@@ -484,7 +484,7 @@
     ],
     [
      "2026-12-14",
-     13
+     14
     ],
     [
      "2026-12-15",
@@ -504,13 +504,13 @@
     ],
     [
      "2026-12-19",
-     2
+     3
     ]
    ],
-   "total": 430,
+   "total": 432,
    "by_lang": {
-    "en": 144,
-    "zh": 286
+    "en": 145,
+    "zh": 287
    },
    "publishers": [
     [
@@ -523,7 +523,7 @@
     ],
     [
      "Plataforma Media",
-     27
+     28
     ],
     [
      "澳門會展經濟報",
@@ -561,6 +561,13 @@
      "source": "Tatler Asia",
      "lang": "en",
      "date": "2026-12-19T09:34:18Z"
+    },
+    {
+     "title": "Sands China Ltd. (1928/HKD) Earnings Date, Reports and Estimates",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uOUJXMVdEdkIwT2l2cGJhN3d6TE1qRVVrVkVsNWZ2Nm1yUkgtWHI4R2lGYVlxQzVydVdlc2VEV1o4enNjZUFqemJXRTdYWTRLbUZINDBTRnUxaFVfMldj?oc=5",
+     "source": "Traders Union",
+     "lang": "en",
+     "date": "2026-12-19T07:09:03Z"
     },
     {
      "title": "NBA中國賽明年再臨澳門溜馬拓荒者獻技- 體育",
@@ -617,13 +624,6 @@
      "source": "香港財經時報HKBT",
      "lang": "zh",
      "date": "2026-12-18T08:12:00Z"
-    },
-    {
-     "title": "Arena shows in Macau likely to continue outselling smaller-scale events in 2027: expert",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTy1JMDQwVnJ2UGFQZzYtR242M1FXbmdNZHViSGo0bC14c3dmRF9tUHlJY3c1X2JkRDVLeTBqWndmcFBVZHhvXzBLZjduM0Fpc2lteDAyRUhKQVR1WUdPTzJQLXlrd3Joc1VQMWJuZTU4SHNVcDMtQkZsb0d0MG5IdXRsUUdzQjJfd0MwV1Vfb2tiYVV4U01MWGRGZWl0TTlqY0duNjFHZEhZLUh1UlFR?oc=5",
-     "source": "GGRAsia",
-     "lang": "en",
-     "date": "2026-12-18T07:51:24Z"
     }
    ]
   },
@@ -799,7 +799,7 @@
     ],
     [
      "2026-12-15",
-     20
+     23
     ],
     [
      "2026-12-16",
@@ -818,10 +818,10 @@
      0
     ]
    ],
-   "total": 400,
+   "total": 403,
    "by_lang": {
     "en": 155,
-    "zh": 245
+    "zh": 248
    },
    "publishers": [
     [
@@ -834,7 +834,7 @@
     ],
     [
      "澳門廣播電視股份有限公司",
-     13
+     16
     ],
     [
      "澳門會展經濟報",
@@ -1102,7 +1102,7 @@
     ],
     [
      "2026-12-13",
-     5
+     6
     ],
     [
      "2026-12-14",
@@ -1114,7 +1114,7 @@
     ],
     [
      "2026-12-16",
-     26
+     27
     ],
     [
      "2026-12-17",
@@ -1129,9 +1129,9 @@
      0
     ]
    ],
-   "total": 405,
+   "total": 407,
    "by_lang": {
-    "zh": 245,
+    "zh": 247,
     "en": 160
    },
    "publishers": [
@@ -1144,12 +1144,12 @@
      51
     ],
     [
-     "TDM",
+     "澳門廣播電視股份有限公司",
      35
     ],
     [
-     "澳門廣播電視股份有限公司",
-     33
+     "TDM",
+     35
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1421,7 +1421,7 @@
     ],
     [
      "2026-12-15",
-     12
+     13
     ],
     [
      "2026-12-16",
@@ -1440,15 +1440,15 @@
      1
     ]
    ],
-   "total": 326,
+   "total": 327,
    "by_lang": {
     "en": 138,
-    "zh": 188
+    "zh": 189
    },
    "publishers": [
     [
      "TradingView",
-     54
+     55
     ],
     [
      "TDM",
