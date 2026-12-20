@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:21:35+00:00",
+ "updated": "2026-12-20T21:37:15+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-20",
@@ -181,7 +181,7 @@
     ],
     [
      "2026-12-16",
-     18
+     19
     ],
     [
      "2026-12-17",
@@ -197,13 +197,13 @@
     ],
     [
      "2026-12-20",
-     0
+     2
     ]
    ],
-   "total": 382,
+   "total": 385,
    "by_lang": {
-    "zh": 230,
-    "en": 152
+    "zh": 232,
+    "en": 153
    },
    "publishers": [
     [
@@ -248,6 +248,20 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Lady Dior 聖誕裝飾| U Community 社群平台",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV0xiVGdyNGx3eHlGQ2tpWmZMMkZxUkZ1RlRURTl3YlM0bWtLRVgweEFtcDhiX3Z4bV9mMk83Ul9kY0J2TC0xZkNIaFlGWEFhc0Y3Tm9UcmlEYXVVcGx4azR1NVozYUlDOU4wWjBRVG11RWhOcXplTVJvQ09hYS1fdXJSM0RTeUZLWVV3a29CclEyeXpUTXZXTkRjb3M5a3FKdXNkTWlRQXR5R2xXbUFTNFpiMmJxd3B4TmdkY3VOendOZXVmak54aGJId2JVRHozeHM1STRJaks1MW9GTi1oSnlyNDI4eFlmcVJN?oc=5",
+     "source": "U Lifestyle",
+     "lang": "zh",
+     "date": "2026-12-20T13:01:44Z"
+    },
+    {
+     "title": "Lady Dior 夢幼裝置 @ Galaxy",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRHA2VHZKZnEycG56QklTTlVEYTNGWTdKWDNicXlybU5vbW4xZGxUT2w3TC1KbDVGdWhPZGVXazYxQV9fTUhXQjVVVDBuelA5bE0xblZjbk92Q0JxV2l1d1BHaWh5Y1pvLW1UOUtFWGc3bGJMcjEtNkMwRVh4bkxSa2toTWoxamo3TUNWaGlDb056elN5aDJHQjhCTlBGZWE0TWgxY0V6OEVGMkwwR0lKeFJoTm16U2QzZzFfSFdzMmVfVEFsczhFUW80YkRiUmNMMVUwMk14YTVpblNVNTYzWmhaTHotcDBSRlhj?oc=5",
+     "source": "U Lifestyle",
+     "lang": "zh",
+     "date": "2026-12-20T12:53:09Z"
+    },
     {
      "title": "隨時起行去澳門！贏錢之旅💰",
      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNRzVGUHpJTGNYcFhvbGVDRXNCN2pjT2o3eElMZ25za0ZKdEJldkcxNlJJYUI5cVEzSjZCOW8ydWVfNXVXQUdOaUVjLXBhcm41NjQxdEl4cGNXVjFObVpyZWRyOVVoejZ5LWliVV9KUFl2c204ZWZNM1FiZVYxRWpYaGdxaTZvSTgxNDZ1NTRHOVlPU1lvRDJIMjhiNURESG1QM1ZhbHZMdzJGNGhjVXdUbWswY3pTT056b1dUcUo4Y3d5UExiX3Z5VlJ0S1RheVg4cWc0WlllNDdybnhmbjB5cnJzMHJpR3ZwNDB6d05YV0IwV2NYNWRFbTI3VTRlWTZSRF85Umh2TWxrUkRpZmZzTjF2NjU5SDNzTEZhaGVSOWcxMGlxQ25MeVU4bXhpaDJSZ1c0QkhNWThhVGtibWZ5Zml0OW5ZTDBEdDNCTTNsekJUTHpZVEVFRUdxRDVrSEV0d1Q5LW9LZDhTNTdIX1Z6eWRGTGlWZ2JFM0JmWmFpODFsTkdw?oc=5",
@@ -303,20 +317,6 @@
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-17T03:08:37Z"
-    },
-    {
-     "title": "大行評級｜花旗：預期2027年澳門博彩總收入同比跌1%至2455億澳門元，維持銀河娛樂為行業首選",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKei1DbXhMUk9DdlpnVmM2NGtHTE45SlM3VjNlYVF2MWpOdjhjbEFpc0MwNlAzVDBZVGlscl9tZW0wVEhNTk84cGY4SFZScFhIel9pTTA2eFVzTmhxUk5GYmpSZFNLblNnbHc?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-17T02:52:27Z"
-    },
-    {
-     "title": "大行評級｜花旗：預期2027年澳門博彩總收入同比跌1%至2455億澳門元，維持銀河娛樂為行業首選",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aRjEtVnB5VllabmpEN2NRbmxPTVhHUVBkajRjVXFTQ09FZFpjQTBpVk4xTkpfMHFLbXRGUzU5X2NXWDV6aGNVVWZmdDdIdmRCcWhoSlo4VmRTZEhzMDVaek9OM1hpcTBCV0E?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-17T02:52:27Z"
     }
    ]
   },
@@ -512,13 +512,13 @@
     ],
     [
      "2026-12-20",
-     0
+     1
     ]
    ],
-   "total": 436,
+   "total": 437,
    "by_lang": {
-    "zh": 290,
-    "en": 146
+    "en": 147,
+    "zh": 290
    },
    "publishers": [
     [
@@ -550,12 +550,12 @@
      18
     ],
     [
-     "香港經濟日報HKET",
+     "The Macau Post Daily",
      14
     ],
     [
-     "The Macau Post Daily",
-     13
+     "香港經濟日報HKET",
+     14
     ],
     [
      "GGRAsia",
@@ -563,6 +563,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Pacers, Blazers to play NBA China Games 2027",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZT21YZllPbW85Y2xhdDVQMHU1cFZtQmhRenc0YVFMOTRlNHpfaU91Q0l0cjBHN1VHc182b09TclQxZXVydWpxRDRMTE1sZXRhU00w?oc=5",
+     "source": "The Macau Post Daily",
+     "lang": "en",
+     "date": "2026-12-20T19:02:06Z"
+    },
     {
      "title": "溜馬拓荒者明年10月會師濠江",
      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQd2tvUnlEVTA5Y0JPbE5GWnZMbm83ZnJuZGtJOFlTVXVFeVlKanJLNVlIbEVDYUdsYU90YWVISDgxY010SVhwMmdyWFU1U2lFOXdyci01V3BnaGpuNGtqMEVkNnhSeXZMdmNSTlZpa3ZhejJJOGpnU3pWbmhQN1Y1OEZkdFJ1STR1NE8wN3VEUWtpR2o3Yl80NzMxRFlyQXBmSG45ZWJ5V0dsX1dKRTdhTlhYYWl4djV6akxmX2FPT2pXVnIyZzhLelY0SGFTc29CY3hNMkt0NGRDNVVGdW9LdXlEMHlzeURQWnhWQ3hvb3FjX0o5dXc1emJFWG02Q2ZWYjc5U3JYcWZBTmFHWUdvQWEybDlQVXc4ZUpESjVB?oc=5",
@@ -625,13 +632,6 @@
      "source": "手机新浪网",
      "lang": "zh",
      "date": "2026-12-18T11:02:00Z"
-    },
-    {
-     "title": "淘寶 88VIP 呈獻 NBA 中國賽 2027 澳門開打 10 月 9 日、11 日威尼斯人綜藝館 溜馬對拓荒者",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXWkk0VkJPem5rcDFHTUk1ZnFWWjhqZ1hRcThZLS15aXd2Z3VSb3ZqVjJCWDB4Z3RSbkRWTzFkS3o3dzhGTlVZT3BrVi1fS3FxQzRB?oc=5",
-     "source": "澳門力報",
-     "lang": "zh",
-     "date": "2026-12-18T09:35:00Z"
     }
    ]
   },
@@ -803,7 +803,7 @@
     ],
     [
      "2026-12-14",
-     8
+     9
     ],
     [
      "2026-12-15",
@@ -830,15 +830,15 @@
      0
     ]
    ],
-   "total": 409,
+   "total": 410,
    "by_lang": {
     "en": 157,
-    "zh": 252
+    "zh": 253
    },
    "publishers": [
     [
      "TDM",
-     71
+     72
     ],
     [
      "TradingView",
@@ -1130,7 +1130,7 @@
     ],
     [
      "2026-12-17",
-     20
+     21
     ],
     [
      "2026-12-18",
@@ -1145,10 +1145,10 @@
      0
     ]
    ],
-   "total": 415,
+   "total": 416,
    "by_lang": {
     "zh": 255,
-    "en": 160
+    "en": 161
    },
    "publishers": [
     [
@@ -1257,11 +1257,11 @@
      "date": "2026-12-17T08:00:00Z"
     },
     {
-     "title": "IAG announces return of “The Industry Party” (TIP) networking event at Vista at MGM COTAI on Wed 19 May 2027 during G2E Asia in Macau",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdnVXSWk2R3FORHNfMkJ6ME4zNW4zZVBQLWNBZzI3bTJvZ3l3bS1pczNUXzNGeUU1cXZXemdlQldYS3ZUQ0cyZlFYMk45eFMyaVdzQlZjNmVuNWZabWRvTHk2cVVkZFF2ZElyX1ZsZXBnN2xDSkxDYzlYTTk3N3V6SC01WUhYS1ZycWl6VGo5ajVtcnpqVmxETVRUYTE5VktwY2JuWEZuVVVvVnlNMnd6TFpqeWk2MVZJVDR3NDRuQ0hBM29nV2pNYS0xM2hWT3d2YjFoVUZhVEdrNkRhZU5IY0JvUENUS3duOEQzQjdFQzE?oc=5",
-     "source": "IAG – Inside Asian Gaming",
+     "title": "Citi Remains a Buy on MGM China Holdings (MCHVF)",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnFSd3RqS1dGeFJtbDNkZE12NDNaQ0Q0cFlwc3N0b1FoZ3JoUDdYQlJfM1V3NnBfNTl6ellTanVrQWl6MjlZOXdaemlORGdkM0ZFa0VPTGFJd0hGUVVPa1B4b0NGRW1NZUk4V1kxUkFGc0VkdUdvOWZ0UVVUdWNuckduTS1kTkxYRm1XdkFQQkk0b1JzWHkzTV95Nm1mbEl1Nnl4RHJ1TUR2aFU0UGswZmNFeU80cDg2Mmt5X3V2TkFqT1ZfNjNVWHByWmk?oc=5",
+     "source": "The Globe and Mail",
      "lang": "en",
-     "date": "2026-12-17T04:48:25Z"
+     "date": "2026-12-17T08:00:00Z"
     }
    ]
   },
@@ -1449,7 +1449,7 @@
     ],
     [
      "2026-12-18",
-     4
+     5
     ],
     [
      "2026-12-19",
@@ -1460,9 +1460,9 @@
      0
     ]
    ],
-   "total": 328,
+   "total": 329,
    "by_lang": {
-    "en": 138,
+    "en": 139,
     "zh": 190
    },
    "publishers": [
@@ -1523,6 +1523,13 @@
      "date": "2026-12-18T21:33:43Z"
     },
     {
+     "title": "Wynn Macau, Limited (1128.HK) Stock Price, News, Quote & History",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UQi04ZlYxUGgxOENSYzVBU29QVUpDOG1KbnRmLW9ZZWJETWR2Wk5ZLUlOblNzTzU2TzVHX3AxZ01NOTI3UGxlNmNoUlZxUkhoWTJRODFR?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "lang": "en",
+     "date": "2026-12-18T08:08:42Z"
+    },
+    {
      "title": "永利澳門(01128)出現大手賣出110萬股，成交價$3.5，涉資385萬",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNmMxMmRQeVF0N3k2T0M3bzBuRHhQUWg1Wmhjb01ydEtlX3ladzJpZ01EcURWT1lZVzdGV3d5aGFPcEM0OFBNRmFNTWZ2dDYwdFVveXVQSHNwVDg0T1FOdjFSUXN0bGxoTTBzQ2d5VDNyZGhmRlZ0NHlab2ZITUhuUVQ2cWM3dw?oc=5",
      "source": "AAstocks",
@@ -1570,13 +1577,6 @@
      "source": "Wynn Newsroom",
      "lang": "zh",
      "date": "2026-12-17T10:43:11Z"
-    },
-    {
-     "title": "恒指低收84點、科指跌逾1% 花旗降永利澳門評級",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92UGM0WVVxYmEwXzA2RUVoS1BqNjNsaE8zdWR0Yy1QOWpxMEpPSGJuTFNxTmFLSjhvbGZkTkRHMDVla1BJanFBLW5GN2dWaFpEM0lidnpkcldCbzdFaHZn?oc=5",
-     "source": "大紀元時報香港",
-     "lang": "zh",
-     "date": "2026-12-17T08:34:00Z"
     }
    ]
   },
@@ -1896,8 +1896,5 @@
    ]
   }
  },
- "errors": {
-  "galaxy:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Galaxy+Macau%22+OR+%22Galaxy+Entertainment%22+OR+%22StarWorld+Macau%22+when%3A7d&hl=en-US&gl=US&ceid=US%",
-  "galaxy:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%BE%B3%E9%96%80%E9%8A%80%E6%B2%B3%22+OR+%22%E9%8A%80%E6%B2%B3%E5%A8%9B%E6%A8%82%22+OR+%22%E6%BE%B3%E9"
- }
+ "errors": {}
 }
