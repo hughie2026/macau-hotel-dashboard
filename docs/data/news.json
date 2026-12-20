@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:15:26+00:00",
+ "updated": "2026-12-20T17:21:35+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-20",
@@ -500,7 +500,7 @@
     ],
     [
      "2026-12-17",
-     11
+     12
     ],
     [
      "2026-12-18",
@@ -515,9 +515,9 @@
      0
     ]
    ],
-   "total": 435,
+   "total": 436,
    "by_lang": {
-    "zh": 289,
+    "zh": 290,
     "en": 146
    },
    "publishers": [
@@ -811,7 +811,7 @@
     ],
     [
      "2026-12-16",
-     0
+     1
     ],
     [
      "2026-12-17",
@@ -819,7 +819,7 @@
     ],
     [
      "2026-12-18",
-     3
+     4
     ],
     [
      "2026-12-19",
@@ -830,10 +830,10 @@
      0
     ]
    ],
-   "total": 407,
+   "total": 409,
    "by_lang": {
-    "zh": 252,
-    "en": 155
+    "en": 157,
+    "zh": 252
    },
    "publishers": [
     [
@@ -878,6 +878,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Melco International Development (200 HK) — Analyst Research",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUdwOWhiWG14eENJM2VLYjV3Nkd2aXRUZWJjbE9wakoyNFc2RFdQN29kU25hX1UxTDdNSTg5eUx3QlFMaWNTWm5qTWRUZVBlNG5CNWxMNzRWM2VvVjZFNlRRRVVjdWZpTnlZTTdVbWJNQW9SUC1iN3Nad3I3OXFVUnBnR0J5WUZ2MERreXktZkxHXzdNd3hVV3hn?oc=5",
+     "source": "Smartkarma",
+     "lang": "en",
+     "date": "2026-12-18T15:38:26Z"
+    },
     {
      "title": "【電影】「澳門8分鐘」三位青年導演以短片重看濠江 ｜2026",
      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQM01UWWxMSWVJN05raE5zeFdqbVBvYTg5NExIb0JneFZVX3RYNWlIaFZIeGFzamxNeDA2RzV4ckY0R05XMGI1X2NUYW5oSzA3akw4MlM1X05zRHBSLWJvRmZ3c2oyQXF0N3NHMkZrZHlyTEJzbjcxUGdJQ0lYM2RKYzRDR2dBN1JYNlN4cDhaZFFRX2J2T2I4QUVaTTdhLVFHMUYwQXlzT3MyQUM4OWppSnlYaXpNVUh3Ym1aT2FDdDd5dWhGMVVoMTdMZVJ4WW5fMUJVY09VRVBEemI3ZGxGdUFQQzJtejkyMWxtbEpadUV0OGdMZnFZZ0pvWDh2V0VYd0thQktVcHFmT3A5SnhMSnFkWm85NFBFdUI5YVFnVGtGTjBYU3k1WkJicUlUdXhVNmNUUGRqM1JyalNIT3F3em1TTk4wRU1zVzJ6eGNuSHJtTTRFSkZtdEctZ2duZEwtZk5lcUJjOUFtZE0?oc=5",
@@ -940,13 +947,6 @@
      "source": "Benzinga",
      "lang": "en",
      "date": "2026-12-17T11:11:04Z"
-    },
-    {
-     "title": "崔勝鉉T.O.P演唱會2027澳門加場｜開2場門票$999起+連結/座位表",
-     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPNkJNek5qbEJpQVhUckw2aHBwdVJ0WWJzby1YOXprb1JZWFU2STlhelNOTUZub2JJcE4xTTFqN2dlOUdaVEhyVXk1MDg3YV91RUhKRlJOQTN3aEozQk9HQnN1Z1ItSG5qUXZSSXp5SVg5ekxBR1lIOGdwTmdSZ1NuVHNnSVJDTUtrb2VqNFlSNHpiSjlodG1iUThDTTJralFsWWhZME9OQXlRcVRyUjVRUXk1UFF5dXRxNmN0VTNoQ0tmak5LaDVhQWhhSmNGelRJZHhEVVVfVlRWdkdlTy1pWGYxWkpYUENaYnJaSkdBcUpRdTI5dXlEVXp3NHVVOU5vck9PQ3dBZmxtYm1MUkJEaXVnZF9yWUtfeHFZZFFEdjBocnBQT2VvWU9DZ09PSFNxWDFtemtOT2pJbVd5bTExM2cyOWNveC1HcjBSalRlQkJvcGdESzhsZFY3N1dFNl9leUZOUUUxRVlVWC1SVE56Vw?oc=5",
-     "source": "香港01",
-     "lang": "zh",
-     "date": "2026-12-17T04:35:14Z"
     }
    ]
   },
@@ -1118,7 +1118,7 @@
     ],
     [
      "2026-12-14",
-     14
+     15
     ],
     [
      "2026-12-15",
@@ -1145,9 +1145,9 @@
      0
     ]
    ],
-   "total": 414,
+   "total": 415,
    "by_lang": {
-    "zh": 254,
+    "zh": 255,
     "en": 160
    },
    "publishers": [
@@ -1161,7 +1161,7 @@
     ],
     [
      "TDM",
-     39
+     40
     ],
     [
      "澳門廣播電視股份有限公司",
@@ -1896,5 +1896,8 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "galaxy:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Galaxy+Macau%22+OR+%22Galaxy+Entertainment%22+OR+%22StarWorld+Macau%22+when%3A7d&hl=en-US&gl=US&ceid=US%",
+  "galaxy:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%BE%B3%E9%96%80%E9%8A%80%E6%B2%B3%22+OR+%22%E9%8A%80%E6%B2%B3%E5%A8%9B%E6%A8%82%22+OR+%22%E6%BE%B3%E9"
+ }
 }
