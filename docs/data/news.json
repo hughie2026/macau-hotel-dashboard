@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:59:15+00:00",
+ "updated": "2026-12-20T12:15:26+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-20",
@@ -504,7 +504,7 @@
     ],
     [
      "2026-12-18",
-     16
+     17
     ],
     [
      "2026-12-19",
@@ -515,10 +515,10 @@
      0
     ]
    ],
-   "total": 434,
+   "total": 435,
    "by_lang": {
     "zh": 289,
-    "en": 145
+    "en": 146
    },
    "publishers": [
     [
@@ -807,7 +807,7 @@
     ],
     [
      "2026-12-15",
-     24
+     25
     ],
     [
      "2026-12-16",
@@ -819,7 +819,7 @@
     ],
     [
      "2026-12-18",
-     2
+     3
     ],
     [
      "2026-12-19",
@@ -830,15 +830,15 @@
      0
     ]
    ],
-   "total": 405,
+   "total": 407,
    "by_lang": {
-    "en": 155,
-    "zh": 250
+    "zh": 252,
+    "en": 155
    },
    "publishers": [
     [
      "TDM",
-     70
+     71
     ],
     [
      "TradingView",
@@ -878,6 +878,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "【電影】「澳門8分鐘」三位青年導演以短片重看濠江 ｜2026",
+     "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQM01UWWxMSWVJN05raE5zeFdqbVBvYTg5NExIb0JneFZVX3RYNWlIaFZIeGFzamxNeDA2RzV4ckY0R05XMGI1X2NUYW5oSzA3akw4MlM1X05zRHBSLWJvRmZ3c2oyQXF0N3NHMkZrZHlyTEJzbjcxUGdJQ0lYM2RKYzRDR2dBN1JYNlN4cDhaZFFRX2J2T2I4QUVaTTdhLVFHMUYwQXlzT3MyQUM4OWppSnlYaXpNVUh3Ym1aT2FDdDd5dWhGMVVoMTdMZVJ4WW5fMUJVY09VRVBEemI3ZGxGdUFQQzJtejkyMWxtbEpadUV0OGdMZnFZZ0pvWDh2V0VYd0thQktVcHFmT3A5SnhMSnFkWm85NFBFdUI5YVFnVGtGTjBYU3k1WkJicUlUdXhVNmNUUGRqM1JyalNIT3F3em1TTk4wRU1zVzJ6eGNuSHJtTTRFSkZtdEctZ2duZEwtZk5lcUJjOUFtZE0?oc=5",
+     "source": "The Culturist",
+     "lang": "zh",
+     "date": "2026-12-18T09:02:15Z"
+    },
     {
      "title": "Melco Resorts & Entertainment L (MLCO) Stock Forecasts",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR3hFV1htM01pUkV5OVM4RW93MGtaR0dWWUhaM0QyVDNMeldlUFBrQkpUVEpPWFBveWxnLUtYa1BKdDlDZm41UXZSWmNaaUc1UDJSXzcxYV9YOUpJLVFCWnJlZHZYSVplYkUxbHQwM19rZFR6Y2NmM2JjNnBRV2VBanp1QzExbkVOZ0gxdw?oc=5",
@@ -940,13 +947,6 @@
      "source": "香港01",
      "lang": "zh",
      "date": "2026-12-17T04:35:14Z"
-    },
-    {
-     "title": "萬星娛樂WanXingEntertainment",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HNnZoUGlXdnZhemQwbExHMG0xdGlsZUd5aFFoUTM2SHQxRVRPcTF5VzhWUVA5RmtnZlZmS2VEa2JvUFFjN2syYWN5X0FtZ01uZERhcWtCM2pwSGRqejlwbXdvNA?oc=5",
-     "source": "手机新浪网",
-     "lang": "zh",
-     "date": "2026-12-17T04:03:00Z"
     }
    ]
   },
@@ -1122,15 +1122,15 @@
     ],
     [
      "2026-12-15",
-     43
+     45
     ],
     [
      "2026-12-16",
-     28
+     29
     ],
     [
      "2026-12-17",
-     19
+     20
     ],
     [
      "2026-12-18",
@@ -1138,16 +1138,16 @@
     ],
     [
      "2026-12-19",
-     0
+     1
     ],
     [
      "2026-12-20",
      0
     ]
    ],
-   "total": 409,
+   "total": 414,
    "by_lang": {
-    "zh": 249,
+    "zh": 254,
     "en": 160
    },
    "publishers": [
@@ -1160,12 +1160,12 @@
      51
     ],
     [
-     "澳門廣播電視股份有限公司",
-     35
+     "TDM",
+     39
     ],
     [
-     "TDM",
-     35
+     "澳門廣播電視股份有限公司",
+     36
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1193,6 +1193,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "葡京人及關閘口岸一帶將滅蚊",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lSlVBZHp4dTNtQ3p4NUYwT01ZLUNXWkNTZVhjUlVxQnVBVnkwR21Bdll5RGZ1M2FqQkEtMmtxcGVlLUlLYkxkV3h1emJsUmEydl9qQ2xpSVIxQQ?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-19T20:30:48Z"
+    },
     {
      "title": "一張澳門機票，就把聖誕假期過得無比精彩！走進美獅美高梅酒店，收藏美食、藝術與光影交織的冬日回憶",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbldvXzdrMXV3NXpCSUFLMnZUZGFYSjhUU3FqdzJPNUhoeE1TX1AwRThXMWVNVTVoUm1CWi1oOHlBdXBDQldUWWZBVmpQR3NvbGh0Y3BSOXR5TXV5QlpRYQ?oc=5",
@@ -1255,13 +1262,6 @@
      "source": "IAG – Inside Asian Gaming",
      "lang": "en",
      "date": "2026-12-17T04:48:25Z"
-    },
-    {
-     "title": "UNU Macau AI Conference 2026 Connects Global Dialogue with Practical Learning through AI × Education Workshop Day",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORzdwa2FPc01YR1BvWkx1bkhDRlo3SXBxaGtGTFZVVTJoMGotVGxqMHNVUWlYcHI5bEs1UEJKeFk4R1NUS0IxLVltWFVGYnlrNjJtaTM5RTdlbnk3ODRHQmM5S3oxYzFYSFhKWVV5Q1JTT0s0WW96WVhRcnhQb3gza0EzYjAtcGw4Zm5BZzYyMmZXeVNtMXFvWklmQnF5MHFWbHAzZWRMQXpJS28zQTRz?oc=5",
-     "source": "UNU | United Nations University",
-     "lang": "en",
-     "date": "2026-12-17T04:26:44Z"
     }
    ]
   },
