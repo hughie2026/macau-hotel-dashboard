@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T21:17:12+00:00",
+ "updated": "2026-12-20T04:59:15+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
- "until": "2026-12-19",
- "days": 47,
+ "until": "2026-12-20",
+ "days": 48,
  "groups": {
   "galaxy": {
    "volume": [
@@ -193,6 +193,10 @@
     ],
     [
      "2026-12-19",
+     0
+    ],
+    [
+     "2026-12-20",
      0
     ]
    ],
@@ -488,7 +492,7 @@
     ],
     [
      "2026-12-15",
-     29
+     30
     ],
     [
      "2026-12-16",
@@ -504,13 +508,17 @@
     ],
     [
      "2026-12-19",
-     3
+     4
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ],
-   "total": 432,
+   "total": 434,
    "by_lang": {
-    "en": 145,
-    "zh": 287
+    "zh": 289,
+    "en": 145
    },
    "publishers": [
     [
@@ -555,6 +563,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "溜馬拓荒者明年10月會師濠江",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQd2tvUnlEVTA5Y0JPbE5GWnZMbm83ZnJuZGtJOFlTVXVFeVlKanJLNVlIbEVDYUdsYU90YWVISDgxY010SVhwMmdyWFU1U2lFOXdyci01V3BnaGpuNGtqMEVkNnhSeXZMdmNSTlZpa3ZhejJJOGpnU3pWbmhQN1Y1OEZkdFJ1STR1NE8wN3VEUWtpR2o3Yl80NzMxRFlyQXBmSG45ZWJ5V0dsX1dKRTdhTlhYYWl4djV6akxmX2FPT2pXVnIyZzhLelY0SGFTc29CY3hNMkt0NGRDNVVGdW9LdXlEMHlzeURQWnhWQ3hvb3FjX0o5dXc1emJFWG02Q2ZWYjc5U3JYcWZBTmFHWUdvQWEybDlQVXc4ZUpESjVB?oc=5",
+     "source": "東方日報",
+     "lang": "zh",
+     "date": "2026-12-19T19:38:49Z"
+    },
     {
      "title": "Celebrate Christmas and New Year’s Eve the Parisian way at Brasserie",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnhzV0tEamY4Y1dCYmRFU2oxUWpWbl80VG9YWXpRMkRkeWNvSGkwY3lPRUdfN0RIVTQwcDZSM1lKbl9PTTU3VUtzNW85RDMxcURaYXZZN3lKcXZpTGJxWDE3NnNEdEZPQjg3X3BVblN1MHUxY3BwU1ZjbHhmcm5iNE9OXy16Y04yYUs2MFFuelpYYnRnR3c?oc=5",
@@ -617,13 +632,6 @@
      "source": "澳門力報",
      "lang": "zh",
      "date": "2026-12-18T09:35:00Z"
-    },
-    {
-     "title": "印第安納溜馬與波特蘭拓荒者將於10月在澳門進行兩場季前賽",
-     "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZFViVkp1ZkJiZG5VMmpZTE1ySWdXTlB3N3BCdjBwaWJ0NGxLYnJKaWZ6bUpHaDkxcmNYN3VrelM3T0lyNFNMUjI4WmRVeXFFd3dTdHJwVTRRb0lHR3prY05uRm5XUGZFN0dkTUM3amdEVm1zWFk4UXBFejVjOVlVbW1GLUE4aG1FUHNvaGd2VlJjeTZheWFWblFRYmxZaEpQTVVqRk5pRFgtZkx6NzRtQ2ZaUnhJd3JCX3U0NVNoMWhMbFdFY2ZFWEY0ODFWTm1yaE1GTDJseFdyVUhFOWkxQlBEUDhwYUF1TnE3bUVQNVN2ZXZYLXdKRnVTellSa1hyY3JHQVFNVFk4SG96Zjk0WlVKa1BFOVlsODZrLTQ0MEFNdzhrVENEbUVkd3pES0tZckFVOWtkUW1lbG1tbGVBMXlYdFAzd1k3NHppTTZncER4WS1ZeF9GbFJJajBCaENZV2VnajlOczJLdw?oc=5",
-     "source": "香港財經時報HKBT",
-     "lang": "zh",
-     "date": "2026-12-18T08:12:00Z"
     }
    ]
   },
@@ -795,11 +803,11 @@
     ],
     [
      "2026-12-14",
-     7
+     8
     ],
     [
      "2026-12-15",
-     23
+     24
     ],
     [
      "2026-12-16",
@@ -816,17 +824,21 @@
     [
      "2026-12-19",
      0
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ],
-   "total": 403,
+   "total": 405,
    "by_lang": {
     "en": 155,
-    "zh": 248
+    "zh": 250
    },
    "publishers": [
     [
      "TDM",
-     69
+     70
     ],
     [
      "TradingView",
@@ -834,7 +846,7 @@
     ],
     [
      "澳門廣播電視股份有限公司",
-     16
+     17
     ],
     [
      "澳門會展經濟報",
@@ -1114,11 +1126,11 @@
     ],
     [
      "2026-12-16",
-     27
+     28
     ],
     [
      "2026-12-17",
-     18
+     19
     ],
     [
      "2026-12-18",
@@ -1127,11 +1139,15 @@
     [
      "2026-12-19",
      0
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ],
-   "total": 407,
+   "total": 409,
    "by_lang": {
-    "zh": 247,
+    "zh": 249,
     "en": 160
    },
    "publishers": [
@@ -1160,11 +1176,11 @@
      16
     ],
     [
-     "IAG – Inside Asian Gaming",
-     14
+     "澳門會展經濟報",
+     15
     ],
     [
-     "澳門會展經濟報",
+     "IAG – Inside Asian Gaming",
      14
     ],
     [
@@ -1172,7 +1188,7 @@
      13
     ],
     [
-     "GGRAsia",
+     "信報網站",
      9
     ]
    ],
@@ -1227,6 +1243,13 @@
      "date": "2026-12-17T08:41:38Z"
     },
     {
+     "title": "異動股丨濠賭股捱沽 花旗降澳門博彩收入預測",
+     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOUWE2ZE9lWHA2QzNqemhGSncxSnZZWUI5X0xKMmVmdHNvemhtU2piRVdiUktTQWVfZGJpZ1prczNZWWhqMk80T05VOUtjSTdEa3NZcy1OOTZuSkt4cXZQZURRYmE4djcyeW9IQkV5NmExOE9KQjZNV0JhYmFhQW5LVk1RVTNjQTdaSGVJVGJBaDd5b2lnSU13R1k1ZG1qZVRPMHdaeEkyejVPMWxYdzhrMmxpM2NGRE50Z2FySXlXYUt5N0Z6bTdkZURZMk1CMFF6ZFEtQmJMTUF3WnRuV1F1MEZESXJtNVA5QXdrTWh5bkZlbXJzUHBhbVY4b1QzM0xuRlpDaENHenFvSFdwSnJLeF9IRG5oR0lMYlBZX0Y4cmM0T3FPOHJwRDBoZ01pdHVqSnRnUHlQQ3BvalV3WmhHOVhKdzFqNXZKZEpaYm15emJWS0FUZnpsRlo4SW9xMmFzS3dZYnBUQVdMcGwwclpLSW0yc3RwYU16MkF0bVNDZXlpdWdiLXBVbThRTG5SMEk4Y082QkFtQVFfUGlOdmlLLW4xMGJXS2l2NEVDNkhQRHdUWGRQanR4U0syMklyamZVNFR0a2hnV2UyVU5wSmhqTnZnekxPb3Nxa1dGTjJFLWxFT2VEQUNiTUlfZERpWURZd3R2aFNn?oc=5",
+     "source": "信報網站",
+     "lang": "zh",
+     "date": "2026-12-17T08:00:00Z"
+    },
+    {
      "title": "IAG announces return of “The Industry Party” (TIP) networking event at Vista at MGM COTAI on Wed 19 May 2027 during G2E Asia in Macau",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdnVXSWk2R3FORHNfMkJ6ME4zNW4zZVBQLWNBZzI3bTJvZ3l3bS1pczNUXzNGeUU1cXZXemdlQldYS3ZUQ0cyZlFYMk45eFMyaVdzQlZjNmVuNWZabWRvTHk2cVVkZFF2ZElyX1ZsZXBnN2xDSkxDYzlYTTk3N3V6SC01WUhYS1ZycWl6VGo5ajVtcnpqVmxETVRUYTE5VktwY2JuWEZuVVVvVnlNMnd6TFpqeWk2MVZJVDR3NDRuQ0hBM29nV2pNYS0xM2hWT3d2YjFoVUZhVEdrNkRhZU5IY0JvUENUS3duOEQzQjdFQzE?oc=5",
      "source": "IAG – Inside Asian Gaming",
@@ -1239,13 +1262,6 @@
      "source": "UNU | United Nations University",
      "lang": "en",
      "date": "2026-12-17T04:26:44Z"
-    },
-    {
-     "title": "Citi Flips Macau Gaming Revenue Forecast From Growth to Decline, Cuts Target Prices Across Six Operators; Wynn Macau Downgraded",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEZFBWZkpvd1hlMDJWVnFQaURXZk9NUC10M2Z4Tm1TSU14VDkweFdSc1dGVUlRM3NRQjNTZ095WFgyb1hCZ2hfb19hejJfcVVQOTA1Y0ZGOFQ4ZjN1aERCZklvZHVySjhqckpuckNaTVRjWWVHRkE?oc=5",
-     "source": "BigGo Finance",
-     "lang": "en",
-     "date": "2026-12-17T04:25:00Z"
     }
    ]
   },
@@ -1429,7 +1445,7 @@
     ],
     [
      "2026-12-17",
-     24
+     25
     ],
     [
      "2026-12-18",
@@ -1438,12 +1454,16 @@
     [
      "2026-12-19",
      1
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ],
-   "total": 327,
+   "total": 328,
    "by_lang": {
     "en": 138,
-    "zh": 189
+    "zh": 190
    },
    "publishers": [
     [
@@ -1464,7 +1484,7 @@
     ],
     [
      "信報網站",
-     14
+     15
     ],
     [
      "Wynn Newsroom",
@@ -1749,6 +1769,10 @@
     [
      "2026-12-19",
      1
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ],
    "total": 224,
