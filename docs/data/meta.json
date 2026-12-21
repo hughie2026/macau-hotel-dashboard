@@ -1,14 +1,16 @@
 {
  "osm": {
-  "ok": true,
+  "ok": false,
   "updated": "2026-12-20T21:36:34+00:00",
   "info": {
    "hotels": 115
-  }
+  },
+  "last_error": "RuntimeError: 所有 Overpass 鏡像失敗: Expecting value: line 1 column 1 (char 0)",
+  "last_attempt": "2026-12-21T05:38:26+00:00"
  },
  "pageviews": {
   "ok": true,
-  "updated": "2026-12-20T21:36:46+00:00",
+  "updated": "2026-12-21T05:38:37+00:00",
   "info": {
    "articles": 12,
    "missing": [
@@ -20,7 +22,7 @@
  },
  "stocks": {
   "ok": true,
-  "updated": "2026-12-20T21:36:47+00:00",
+  "updated": "2026-12-21T05:38:40+00:00",
   "info": {
    "tickers": 6
   }
@@ -64,25 +66,25 @@
  },
  "gdelt": {
   "ok": true,
-  "updated": "2026-12-20T21:39:33+00:00",
+  "updated": "2026-12-21T05:41:22+00:00",
   "info": {
    "refreshed": [
-    "galaxy"
+    "sands"
    ],
    "skipped": [
-    "sands",
-    "melco",
-    "mgm"
+    "sjm",
+    "galaxy"
    ],
    "errors": [
-    "wynn",
-    "sjm"
+    "melco",
+    "mgm",
+    "wynn"
    ]
   }
  },
  "financials": {
   "ok": true,
-  "updated": "2026-12-20T21:36:54+00:00",
+  "updated": "2026-12-21T05:38:48+00:00",
   "info": {
    "companies": 6,
    "errors": []
@@ -90,10 +92,10 @@
  },
  "news": {
   "ok": true,
-  "updated": "2026-12-20T21:37:15+00:00",
+  "updated": "2026-12-21T05:39:09+00:00",
   "info": {
    "requests_ok": 12,
-   "new_articles": 7,
+   "new_articles": 4,
    "errors": []
   }
  },
