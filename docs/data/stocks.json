@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:16:36+00:00",
+ "updated": "2026-12-22T00:34:08+00:00",
  "source": "Yahoo Finance via yfinance",
  "tickers": {
   "1928.HK": {
@@ -4965,8 +4965,8 @@
   "MLCO": {
    "group": "melco",
    "currency": "USD",
-   "last": 3.785,
-   "change_1y_pct": -52.63,
+   "last": 3.76,
+   "change_1y_pct": -52.94,
    "data": [
     [
      "2025-12-22",
@@ -5970,7 +5970,7 @@
     ],
     [
      "2026-12-21",
-     3.785
+     3.76
     ]
    ]
   }
