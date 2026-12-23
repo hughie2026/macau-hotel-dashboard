@@ -1,16 +1,14 @@
 {
  "osm": {
-  "ok": false,
-  "updated": "2026-12-22T00:33:58+00:00",
+  "ok": true,
+  "updated": "2026-12-23T05:59:12+00:00",
   "info": {
    "hotels": 115
-  },
-  "last_error": "RuntimeError: 所有 Overpass 鏡像失敗: Expecting value: line 1 column 1 (char 0)",
-  "last_attempt": "2026-12-22T23:04:52+00:00"
+  }
  },
  "pageviews": {
   "ok": true,
-  "updated": "2026-12-22T23:05:01+00:00",
+  "updated": "2026-12-23T05:59:24+00:00",
   "info": {
    "articles": 12,
    "missing": [
@@ -22,7 +20,7 @@
  },
  "stocks": {
   "ok": true,
-  "updated": "2026-12-22T23:05:03+00:00",
+  "updated": "2026-12-23T05:59:27+00:00",
   "info": {
    "tickers": 6
   }
@@ -82,11 +80,11 @@
    ]
   },
   "last_error": "RuntimeError: GDELT 本次沒有更新任何集團。錯誤: {'galaxy': 'RuntimeError: 請求失敗：ReadTimeout', 'melco': '連續 3 次連線失敗（ReadTimeout）'}",
-  "last_attempt": "2026-12-22T23:06:14+00:00"
+  "last_attempt": "2026-12-23T06:00:40+00:00"
  },
  "financials": {
   "ok": true,
-  "updated": "2026-12-22T23:05:11+00:00",
+  "updated": "2026-12-23T05:59:34+00:00",
   "info": {
    "companies": 6,
    "errors": []
@@ -94,11 +92,13 @@
  },
  "news": {
   "ok": true,
-  "updated": "2026-12-22T23:05:32+00:00",
+  "updated": "2026-12-23T05:59:54+00:00",
   "info": {
-   "requests_ok": 12,
-   "new_articles": 17,
-   "errors": []
+   "requests_ok": 11,
+   "new_articles": 12,
+   "errors": [
+    "wynn:zh"
+   ]
   }
  },
  "esg": {
