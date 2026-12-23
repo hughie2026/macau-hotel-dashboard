@@ -1,14 +1,16 @@
 {
  "osm": {
-  "ok": true,
+  "ok": false,
   "updated": "2026-12-23T13:47:09+00:00",
   "info": {
    "hotels": 115
-  }
+  },
+  "last_error": "RuntimeError: 所有 Overpass 鏡像失敗: 504 Server Error: Gateway Time-out for url: https://overpass.kumi.systems/api/interpreter",
+  "last_attempt": "2026-12-23T22:55:26+00:00"
  },
  "pageviews": {
   "ok": true,
-  "updated": "2026-12-23T13:47:20+00:00",
+  "updated": "2026-12-23T22:55:34+00:00",
   "info": {
    "articles": 12,
    "missing": [
@@ -20,7 +22,7 @@
  },
  "stocks": {
   "ok": true,
-  "updated": "2026-12-23T13:47:22+00:00",
+  "updated": "2026-12-23T22:55:36+00:00",
   "info": {
    "tickers": 6
   }
@@ -64,25 +66,25 @@
  },
  "gdelt": {
   "ok": true,
-  "updated": "2026-12-23T13:49:49+00:00",
+  "updated": "2026-12-23T22:58:09+00:00",
   "info": {
    "refreshed": [
-    "galaxy"
+    "melco",
+    "mgm"
    ],
    "skipped": [
     "wynn",
     "sjm",
-    "sands"
+    "galaxy"
    ],
    "errors": [
-    "melco",
-    "mgm"
+    "sands"
    ]
   }
  },
  "financials": {
   "ok": true,
-  "updated": "2026-12-23T13:47:30+00:00",
+  "updated": "2026-12-23T22:55:44+00:00",
   "info": {
    "companies": 6,
    "errors": []
@@ -90,11 +92,13 @@
  },
  "news": {
   "ok": true,
-  "updated": "2026-12-23T13:47:51+00:00",
+  "updated": "2026-12-23T22:56:04+00:00",
   "info": {
-   "requests_ok": 12,
-   "new_articles": 14,
-   "errors": []
+   "requests_ok": 11,
+   "new_articles": 16,
+   "errors": [
+    "wynn:en"
+   ]
   }
  },
  "esg": {

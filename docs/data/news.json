@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:47:51+00:00",
+ "updated": "2026-12-23T22:56:04+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-23",
@@ -201,20 +201,20 @@
     ],
     [
      "2026-12-21",
-     6
+     7
     ],
     [
      "2026-12-22",
-     9
+     10
     ],
     [
      "2026-12-23",
      2
     ]
    ],
-   "total": 403,
+   "total": 405,
    "by_lang": {
-    "zh": 246,
+    "zh": 248,
     "en": 157
    },
    "publishers": [
@@ -318,17 +318,17 @@
     },
     {
      "title": "【麥格理快線】生科個別發展百濟逆市回吐",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CWWtjSzliMl9BaHFRdmtBVWVYVENMOUEtaHBjNV9HSHdWc1M3VkQyU2lzWENleDhnN2dRM09GVVlnMmxvWE5PWmtvN0d0QmVTckpjMnJ0T2hUU1hoMHp4RTc0VkxrTzBlMUotRHlYdkdCcjFQY2xDQkh3?oc=5",
+     "source": "Now 財經",
+     "lang": "zh",
+     "date": "2026-12-22T02:28:49Z"
+    },
+    {
+     "title": "【麥格理快線】生科個別發展百濟逆市回吐",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWNlhTREtoWXRWUlZpUnFxUGJubUFyV0hteGJ2WlpqWGtlLUZITGFfMklVNkpaN0Nrak1ta0lZdHhuUFcyWV9qXzRFemJEYzlHYTBueHd2dkFqNzQ?oc=5",
      "source": "Now 財經",
      "lang": "zh",
      "date": "2026-12-22T02:28:13Z"
-    },
-    {
-     "title": "GEG collaborates with local schools to spread Christmas cheer through musical performances",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObGMxZkItcGltVUNpRWhMMXhHSUszN0p1TE1iNUUzOXdjTlUwdE8zejdlNVZOYkUxSkJVQ1p0VjRxQmlPc3VaNVZfWnppZWd1YzNvbml4UmVmOG5fdWN1TWlYVnUyRkx6a2VZeXdQc0w3SUhJOXRtNXhSWnpZM2dzOU1GVG9ueTlOaEMxSDUzVWlTRWhmcHA0QVA0QXUtUWVFTUMtSHVzckI4RWtId2hFcVRfYVB4aHN3MkFTc29kZ1k5ZVNL?oc=5",
-     "source": "macau daily times 澳門每日時報",
-     "lang": "en",
-     "date": "2026-12-22T00:25:55Z"
     }
    ]
   },
@@ -536,13 +536,13 @@
     ],
     [
      "2026-12-23",
-     3
+     4
     ]
    ],
-   "total": 453,
+   "total": 454,
    "by_lang": {
     "zh": 300,
-    "en": 153
+    "en": 154
    },
    "publishers": [
     [
@@ -602,6 +602,13 @@
      "date": "2026-12-23T04:01:52Z"
     },
     {
+     "title": "NBA China Games Return to Macau with Upcoming Portland Trail Blazers vs Indiana Pacers Clashes",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTy04TG1DUjlzSkZ5aTItWnNjMFdiVm5OUDUyQWc0NkFrMm5FUU9qZUxKZ2k5UHVVdVNYZVVuYU11eV9jRS03dE9mdkRxSVJGVFVmN0ZUWmJQeWM5elcyQXBZNkdId1NIMGlxYm8ydC1XY3JGNEVwYWRnYmd5OWoxUzV2XzMxTGZBY0g0MGI4QnlYeHJWSkY1UUJGc0JQNGhKVWNtMGtpbmJqQXBLUWdwTVdteHpoa1VjRDJCenlhNEV2V0k0eDRnUw?oc=5",
+     "source": "Gambling News",
+     "lang": "en",
+     "date": "2026-12-23T03:21:00Z"
+    },
+    {
      "title": "Sands China stock plans US$700 million note redemption",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQnBuSTR3Tm9xSDBkLUJKUDdGdkZ1em1tYmRuUWF3MmYtQlpKN0lUOWxBcUF3ME15RmFaOHVsa29pVy14LWdTakV2Zl9tSFVmeVMzX2swRlU0SUo4eDdRWXR6UFNXQ3I4cVpoZzk4OURhNUJmWVpFd2RFODl3YVlsWVA2b1AxNE1KZjN1NDh2NHUzQndZZ2NFZEFJOXhOVFp3ZzVfMHpUSlFxVF9xVmc4bjBYYw?oc=5",
      "source": "AD HOC NEWS",
@@ -646,13 +653,6 @@
     {
      "title": "金沙中國有限公司(01928)出現大手賣出190萬股，成交價$9.765，涉資1.855千萬",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGgyQjQzUEpqWjk4M19HUkttNjNPdWpaRkp1R2dHeU1BV09NNHRMWFFPTUlwWWVwVkNkZHJfV29UUG9xdmRLSVZEeEVKaVZFWV9DSjV5Z2V2eTY3RUt1QVMzV2ZveEhjV3NOT1hJWk5pVzJUM1VLYlM3cFYxYXB3aU9kTDBVSnB1aXJzZQ?oc=5",
-     "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-22T08:08:00Z"
-    },
-    {
-     "title": "金沙中國有限公司(01928)出現大手賣出190萬股，成交價$9.765，涉資1.855千萬",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM21ka09teFlWaVY4Skk0cVVEanRLTklrck5TNVFxYUxZejd5bVktWk4zZ0Q5ek5wVV9ZbGM2Z0M1N3R5OE9nejJWSWxhT09rUWt0eFE3aFZDMVpmVXgxdW4wYXBzRnJJX0JuQ25DZnVOeDMyeDNjY2tvdF9lSkVhTVd4aWtWUQ?oc=5",
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-22T08:08:00Z"
@@ -839,7 +839,7 @@
     ],
     [
      "2026-12-17",
-     18
+     19
     ],
     [
      "2026-12-18",
@@ -847,42 +847,42 @@
     ],
     [
      "2026-12-19",
-     11
+     12
     ],
     [
      "2026-12-20",
-     6
+     7
     ],
     [
      "2026-12-21",
-     6
+     7
     ],
     [
      "2026-12-22",
-     7
+     8
     ],
     [
      "2026-12-23",
      0
     ]
    ],
-   "total": 456,
+   "total": 461,
    "by_lang": {
-    "zh": 298,
+    "zh": 303,
     "en": 158
    },
    "publishers": [
     [
      "TDM",
-     97
+     98
     ],
     [
      "澳門廣播電視股份有限公司",
-     26
+     29
     ],
     [
      "TradingView",
-     26
+     27
     ],
     [
      "澳門會展經濟報",
@@ -920,6 +920,13 @@
      "source": "澳門廣播電視股份有限公司",
      "lang": "zh",
      "date": "2026-12-22T15:31:27Z"
+    },
+    {
+     "title": "新濠博亞第三季淨收入3.4萬美元",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXBIXzhIYWctMk1EbTBqUG5BSmN4MDFTLV9KN2FaSFdqa0hCQktCV1RxSVV1SzE3Wk1QZTRDOFFIYlVFR1p0VFhfWlBuYVltZUFKa3NocEU1T0FaQ21FODJmUU1OX09TNVNSRktEd2V5X2ZOc0pXeVJZWXB5OTFybmkwRjg3N0tybEtvbGdnQkJTQzN0Q2hmd0tyQjFXbEk?oc=5",
+     "source": "澳門廣播電視股份有限公司",
+     "lang": "zh",
+     "date": "2026-12-22T15:09:49Z"
     },
     {
      "title": "中央政治局會議 部署甘肅抗震救災工作",
@@ -976,13 +983,6 @@
      "source": "TDM",
      "lang": "zh",
      "date": "2026-12-21T16:50:28Z"
-    },
-    {
-     "title": "马场东大马路大厦簷篷起火已救熄无人伤",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc01CX29kZ2xXUFpzUUd5cHVtYVBWNHJsaVFhbVdadElKZzAtVnRBUlMxVGkwM3lUYWNCOW1EVTltempkYUMyb3E4VWVyNTRpNU5IdEk2V1l6SHFNS3lhNXF2a2w2d1J2VnhFbVZkY3JuRzlGUEtaa3hPLUgyVW5iaklSRVpBWFJmcHFzMjJ3?oc=5",
-     "source": "澳門廣播電視股份有限公司",
-     "lang": "zh",
-     "date": "2026-12-21T16:12:16Z"
     }
    ]
   },
@@ -1174,15 +1174,15 @@
     ],
     [
      "2026-12-19",
-     3
+     5
     ],
     [
      "2026-12-20",
-     1
+     3
     ],
     [
      "2026-12-21",
-     3
+     4
     ],
     [
      "2026-12-22",
@@ -1193,9 +1193,9 @@
      3
     ]
    ],
-   "total": 432,
+   "total": 437,
    "by_lang": {
-    "zh": 268,
+    "zh": 273,
     "en": 164
    },
    "publishers": [
@@ -1209,11 +1209,11 @@
     ],
     [
      "TDM",
-     44
+     46
     ],
     [
      "澳門廣播電視股份有限公司",
-     39
+     42
     ],
     [
      "Investing.com 香港 - 股市報價& 財經新聞",
@@ -1299,17 +1299,17 @@
     },
     {
      "title": "葡京人及關閘口岸一帶將滅蚊",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelRHMTVIZFlBdElMLWhacHB4azA1TENjb3oyVVZfNGRGM3ZJYm50RzhsWVNwMDVCeUQ2Q2V2Rzc2LTBoVFRTeHltTXFGR2NxN2ZBRWJ6b0l0Y2RWU0xxLUhuWWlPcEx2d0t3TkIwXzNmU1pvS05JOVViQVBTeGZUUTdveWRGam9kTW5sTEVJX1V6Z1pNN013cHd3?oc=5",
-     "source": "澳門廣播電視股份有限公司",
-     "lang": "zh",
-     "date": "2026-12-20T02:21:05Z"
-    },
-    {
-     "title": "葡京人及關閘口岸一帶將滅蚊",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lSlVBZHp4dTNtQ3p4NUYwT01ZLUNXWkNTZVhjUlVxQnVBVnkwR21Bdll5RGZ1M2FqQkEtMmtxcGVlLUlLYkxkV3h1emJsUmEydl9qQ2xpSVIxQQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEpJdldCQWVoQ1RGMFl6X04xNXZjWEFxNndPTUtteDMxN3BpOWFDM1NEMXFvOGRDcWRPN1htUnVYYVhaSG1ySzA4TEo4bWx4aE9XanVnalZTNVNYME0tUm9lNnVhUTBrSTc4Y2pwVmczRWE0N1dKd1h3SHlsUWFYZktpUjFCOGIy?oc=5",
      "source": "TDM",
      "lang": "zh",
-     "date": "2026-12-19T20:30:48Z"
+     "date": "2026-12-21T00:07:12Z"
+    },
+    {
+     "title": "路氹威尼斯人倫敦人及鏡湖一帶將滅蚊",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNVJ1VWVuQ09fM01NNXdTM2RsSVY3V3VocVNBNnEzV1dubWZVVWx1N05VXy0xcUw1NVFmZFBqLWZIcGQ3SVNzdl9BQWpjQm9IQzJHVnpGa21CU3BCNFJ0S1J1MXdZLVZ2Zi1Yd21lUnFXc1kzV0I3T1R1Z0pIRVBUd1J5N1Q2WE9WUlpSTzBLdw?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-20T06:06:56Z"
     }
    ]
   },
@@ -1493,7 +1493,7 @@
     ],
     [
      "2026-12-17",
-     28
+     29
     ],
     [
      "2026-12-18",
@@ -1509,26 +1509,26 @@
     ],
     [
      "2026-12-21",
-     0
+     1
     ],
     [
      "2026-12-22",
-     5
+     6
     ],
     [
      "2026-12-23",
      1
     ]
    ],
-   "total": 340,
+   "total": 343,
    "by_lang": {
     "en": 144,
-    "zh": 196
+    "zh": 199
    },
    "publishers": [
     [
      "TradingView",
-     59
+     60
     ],
     [
      "TDM",
@@ -1611,6 +1611,20 @@
      "date": "2026-12-22T02:37:00Z"
     },
     {
+     "title": "港股異動丨濠賭股反彈，亞博科技控股升近8%，大行看多+政策託底",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04d0NyZGxGQ0NhZ2F3OVVQLTE2eUFteDBTeF8xUGR2eXlqaUJIa2trYmxOT3FVUkxGRjNKc3FFbGR3d0x3dmFZUWR5end1aVFQblozRm9aMFE3aDJMSkQ5NUNwT1JKWHNXeGpB?oc=5",
+     "source": "TradingView",
+     "lang": "zh",
+     "date": "2026-12-22T02:37:00Z"
+    },
+    {
+     "title": "澳門聖誕好去處2026｜15+聖誕活動 倒掛聖誕樹/塔石市集/光影節",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQN0lvV05Ec0QzQjFHRkh5aVNlaU1lUWFJNThLczhfUzJTUkNvX0t2emZZY19YUlh6c25seWNtMVVrUjZGc2JiUFBMRjJhZDI0QmJKZ1Iwc2FlZGhvQm9BRmo1cU9tREowWDVvdkd4SDlYVlZ3UHVOa2FaN215MzBRTzlwZmtmRXN6SHY2X1hKTDNKaFJxTWJQZFVIQkxERnlFTDZhU000ZDY2X0JFV1o5Yl9HQUVmSGFZdmRLaUpJVjJ2NGhDek1ZczB0RVNZQi1JMzF1STdYXy1WVGRITEthb0kwSWtRbmc3YVZQY2VpdXYxQ1FzS2hnTmgwNE9yZXo1cHVLQWhFNjV6SC0yNmdoS2VaV3dMWVhySjE1aTc5WTNHRHY5UFlXMzY1VkpEMFVDS0hVcXQ0cU9CVUM4VldRc0phbnBqOWh3WUJncjQ5cEJFODZLNmp3VFpUbms3cjlBVlRZNzhlU3dLaFc2RHFYVXV3bk42aE5QSEtZZEFWRWI?oc=5",
+     "source": "香港01",
+     "lang": "zh",
+     "date": "2026-12-21T15:52:29Z"
+    },
+    {
      "title": "“2026無人機競速世界盃（中國澳門站）暨澳門無人機科技創新精英賽” 成功舉行",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hSEJkU1gyNmpYc3BEdVZTN1lMcVdoOXozSnZ3TERpeWNySnVJRklJbjREREh6Q1pvUjBic0VaVndFYmxHdk02WlpYakk1ZjE2YlVkMHVzYWVqZldPdlE?oc=5",
      "source": "澳門會展經濟報",
@@ -1623,20 +1637,6 @@
      "source": "TDM",
      "lang": "zh",
      "date": "2026-12-19T20:42:28Z"
-    },
-    {
-     "title": "Wynn honoured twice at 2026 Macao Convention and Exhibition Commendation Awards",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNWN0ODJGcHZfWUpTRUJFUmxxVGY2aGZvblY3SGx0M1Z0TzFHOHBTM0Vva05OV2NiaU9UbnhwT0tJMHJmc3NRUFVuMENfOEkwME0wNkVvZlpRU2I2cXAwd1o3eUNwNU01cEdzZlRFOWY1Y2ZSTnUzamdTVDNjeVhJbG1icjk0UWRRRmw2VzFTQ0lzWEJVcHEtV2NtUlcwVFlGbGVqTVROQU1BQQ?oc=5",
-     "source": "Macau Business",
-     "lang": "en",
-     "date": "2026-12-19T03:43:33Z"
-    },
-    {
-     "title": "雙賽聯動收官 無人機競速世界盃為青少年搭建科技實踐平台",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xcW14MEZkclZTWDhFWU14bEs1ZGpnR2xnRDItV0pNUUs0TFNnNHlkcnhWbVJ2UW5WczZyZXhmLVROd0NpZXB1b2o2MWtzSGNYVFN4SmpR?oc=5",
-     "source": "澳門商報",
-     "lang": "zh",
-     "date": "2026-12-18T21:33:43Z"
     }
    ]
   },
@@ -1968,5 +1968,7 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "wynn:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Wynn+Macau%22+OR+%22Wynn+Palace%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+ }
 }
