@@ -6,11 +6,11 @@
    "hotels": 115
   },
   "last_error": "RuntimeError: 所有 Overpass 鏡像失敗: 504 Server Error: Gateway Time-out for url: https://overpass.kumi.systems/api/interpreter",
-  "last_attempt": "2026-12-23T22:55:26+00:00"
+  "last_attempt": "2026-12-24T06:01:42+00:00"
  },
  "pageviews": {
   "ok": true,
-  "updated": "2026-12-23T22:55:34+00:00",
+  "updated": "2026-12-24T06:01:49+00:00",
   "info": {
    "articles": 12,
    "missing": [
@@ -22,7 +22,7 @@
  },
  "stocks": {
   "ok": true,
-  "updated": "2026-12-23T22:55:36+00:00",
+  "updated": "2026-12-24T06:01:51+00:00",
   "info": {
    "tickers": 6
   }
@@ -65,7 +65,7 @@
   "last_error": "未設定 SEC_CONTACT，已跳過（可選）"
  },
  "gdelt": {
-  "ok": true,
+  "ok": false,
   "updated": "2026-12-23T22:58:09+00:00",
   "info": {
    "refreshed": [
@@ -80,11 +80,13 @@
    "errors": [
     "sands"
    ]
-  }
+  },
+  "last_error": "RuntimeError: GDELT 本次沒有更新任何集團。錯誤: {'galaxy': 'RuntimeError: 請求失敗：ReadTimeout', 'sands': '連續 3 次連線失敗（ReadTimeout）'}",
+  "last_attempt": "2026-12-24T06:03:00+00:00"
  },
  "financials": {
   "ok": true,
-  "updated": "2026-12-23T22:55:44+00:00",
+  "updated": "2026-12-24T06:01:59+00:00",
   "info": {
    "companies": 6,
    "errors": []
@@ -92,12 +94,12 @@
  },
  "news": {
   "ok": true,
-  "updated": "2026-12-23T22:56:04+00:00",
+  "updated": "2026-12-24T06:02:19+00:00",
   "info": {
    "requests_ok": 11,
-   "new_articles": 16,
+   "new_articles": 10,
    "errors": [
-    "wynn:en"
+    "melco:zh"
    ]
   }
  },
