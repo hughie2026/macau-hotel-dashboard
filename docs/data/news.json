@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:51:55+00:00",
+ "updated": "2026-12-24T22:53:26+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-24",
@@ -544,12 +544,12 @@
     ],
     [
      "2026-12-24",
-     1
+     3
     ]
    ],
-   "total": 460,
+   "total": 462,
    "by_lang": {
-    "zh": 303,
+    "zh": 305,
     "en": 157
    },
    "publishers": [
@@ -582,11 +582,11 @@
      18
     ],
     [
-     "The Macau Post Daily",
-     14
+     "香港經濟日報HKET",
+     15
     ],
     [
-     "香港經濟日報HKET",
+     "The Macau Post Daily",
      14
     ],
     [
@@ -596,11 +596,25 @@
    ],
    "articles": [
     {
+     "title": "2026澳門聖誕節打卡全攻略｜一日遊遍歐洲三城 璀璨節慶裝置亮燈",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01eXk4c1F5T2R6ZmdNWDFJNUo4Unh5RExhNDBRVk9USTc5aWFXTG1WYjJFQnpDZjdKbE95RzVOM3l3bW1EVFhLa1VERElOQQ?oc=5",
+     "source": "SundayMore",
+     "lang": "zh",
+     "date": "2026-12-24T09:39:03Z"
+    },
+    {
      "title": "金沙中國有限公司(01928)出現大手賣出100萬股，成交價$9.62，涉資962萬",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2tHYUo2SjRCNEhlT2lJNmhvQ3p4NENlUE0tcVRQVmVBNWJGdEQ1ZjN6TzBXLUF0ODQtR0txNHNLQnctbENkVy1URXR3NWJrWU5CeHA3QjlkXzY5TjVWLXhEMnZCZU5tMWt2MmNHTlVFR1hLeHZaa1FRbFBybEV5a1BVZ1FQZw?oc=5",
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-24T04:08:00Z"
+    },
+    {
+     "title": "TRAVEL｜金沙中國煙花及無人機跨年倒數盛典 三大綜合度假村延長營業",
+     "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOOUMwTkloXzQxak0ya2U0djFQMEZpWXF1bDZtWlBON0VpenNlTG8yVHJvSTBtbldWdjBZTUhZZkl4T1hEVFFJa0Y5VFFLSENlQUhxOGRUX1U5b2tISHBPVWlTQ3J1OC1udEpkTUV6enoxV3BVMWlMTkxFMGFsUUk2anphNHB6eTF0MFNrVFBxcGh3N0RxVVVZZHJJS3lRN2VZRHBqWXA5OXFqVDdPbG9tSXlTTUxQV1hBazVpRXRJVEh6Tzd2RnQwRlZoc2w0SEVUVjlNbm52QjFael82b0RBalFyNk9fNmpfMVgtLUpDVWpud1lxdUdKOUhrYlNPN2ZWTGJSbTFHeTFaM1hwcVgtdXZhM1VfdFVOdm02NDZnRW5WbnRQS29fMEF2RWxJa3R5cHRwTFVsY21MMy1DdHFUM2Rkd3dxSDV0cnZJci1JLUFpVFBpQVVGQWxlcnZFYzBTMjFEeUpHTjlUR2Yzem9tUmJlcU5XQm9rdEczakJBYzJobWVIMDNPbF93cFZncGJBd0FhMUt6bmV3MjgtakRUUmloNGFuTTFaSjg4N01DdFE3eGFERkFnRlI1R0lxblIwaHc?oc=5",
+     "source": "香港經濟日報HKET",
+     "lang": "zh",
+     "date": "2026-12-24T02:27:49Z"
     },
     {
      "title": "澳門威尼斯人再迎NBA中國賽2027",
@@ -650,20 +664,6 @@
      "source": "dotdotnews",
      "lang": "zh",
      "date": "2026-12-22T23:00:00Z"
-    },
-    {
-     "title": "Sands China Ltd. Market Cap – LS:A0YFEW",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YTGg4Umt1aTl2a1VLMzhrMG82blJaOEpEVHd1UVhQVHNZSVExVVl0b0YyS2xHMkhyMVRidG5TUVJSMEdBVGR2VUJqYjBaSUZmLVA0VldRaV9PRmhXdU9mRDlSTUxpeHZuZFVHa0JpYURENUlYYTVF?oc=5",
-     "source": "TradingView",
-     "lang": "en",
-     "date": "2026-12-22T17:02:58Z"
-    },
-    {
-     "title": "20 years on: an insider view of Macao’s business events transformation",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcWtNRU1xYmNFdzgwNHJzQkFlMUdfNjRubmN0VU5EUU5aRlRHdkJXaXlIRzdGUTdrVjdZTzJzcEVTcmVoT2F6dVZPQ0xFZkM2OENrMk1JMmFHOUstcWtITUlORW5lYUNhNzNhcGFhRjVVZGNnWlJ3Y2lKdDVQaHFkM0pxNFo3ZERMcGJ1cmhCREdmVlFnMl9zdUNYX1BlLWhTQjRlN1NMSG5HZ0RpdkRyV1FISjlrUkFKalhLQnpPTnd5bklhT0ViSDlrREd0eFU?oc=5",
-     "source": "Meetings & Conventions Asia",
-     "lang": "en",
-     "date": "2026-12-22T10:08:11Z"
     }
    ]
   },
@@ -855,7 +855,7 @@
     ],
     [
      "2026-12-19",
-     14
+     17
     ],
     [
      "2026-12-20",
@@ -875,22 +875,22 @@
     ],
     [
      "2026-12-24",
-     2
+     3
     ]
    ],
-   "total": 469,
+   "total": 473,
    "by_lang": {
-    "zh": 311,
-    "en": 158
+    "en": 159,
+    "zh": 314
    },
    "publishers": [
     [
      "TDM",
-     101
+     103
     ],
     [
      "澳門廣播電視股份有限公司",
-     32
+     33
     ],
     [
      "TradingView",
@@ -926,6 +926,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "The Story Behind Melco's Latest Earnings: 3 Takeaways",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS2FfZXNZUk1ocm1RNVQ2cVZkejQyXzhsYU5pR29ld3BXMUlYbFVJTURnajJvTk44X0s2dnhoMkVqWExxUGQ0cFdyYnB3NkdDZ2xVNWE5OGFnR2RxNkFvbGdidHZ4TWNIZG9iMzdaN2thVjFnSHVCV2JjWHJmZjRldWZsVHMzOGtyQ2trelJzblJJd0FwZWdwZHd0d2VCMV9MZXBnWTNBY3F3OS1ibUhPTUh2NDNpSlVXQ1UxSjRIdVE1NHc2N3VyZ1J5aUNmajVvNk93UQ?oc=5",
+     "source": "The Globe and Mail",
+     "lang": "en",
+     "date": "2026-12-24T21:39:29Z"
+    },
     {
      "title": "​何猷龍：積極配合適度多元發展策略 加強「旅遊+」融合",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6d0R0UWY5QzlwY2djR0JZZDFnX0ptNHJBWmNMVjZJMU14QWNibElMdU50MWxlclVrNmNfTWZaTWtFRjZPUHhqSjR2S2J4V2cxTUoyenBn?oc=5",
@@ -988,13 +995,6 @@
      "source": "www.5news.com.hk",
      "lang": "zh",
      "date": "2026-12-22T08:42:00Z"
-    },
-    {
-     "title": "美眾議院通過收緊晶片出口管制法案",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQXZZaXBUQ3IxSnp6VV9icGxvd0tFRjhLY2gyZWsxN3hpNEpMZzdKWEpWMXNydG95Nlc4WWVndDhISWdiNmdCNkQwX3lhOTM4VG16U1pnRGhpRnU3aktXM3o4OGs2eUpTQTlCWVZ4a3JYS1pUUUxMSmRkbFJDalRkQzJEbXNrb0E?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-22T06:35:33Z"
     }
    ]
   },
@@ -1202,22 +1202,22 @@
     ],
     [
      "2026-12-23",
-     5
+     6
     ],
     [
      "2026-12-24",
      0
     ]
    ],
-   "total": 440,
+   "total": 441,
    "by_lang": {
-    "en": 165,
+    "en": 166,
     "zh": 275
    },
    "publishers": [
     [
      "TradingView",
-     60
+     61
     ],
     [
      "AAstocks",
@@ -1263,6 +1263,13 @@
      "source": "TradingView",
      "lang": "en",
      "date": "2026-12-23T14:20:40Z"
+    },
+    {
+     "title": "MGM China Holdings Limited Market Cap – GETTEX:M04",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92djVHMU5Yc0s0RTB0NmhhQ0dCSmNXZDVNc1RxOW5iUnFRZWRmOWkyZVJWNlpsZmxYZzJxemRzdFlNa1BTdHMzSXBQelRIM2JqOUVvUWRFN1J3Z0ZycVU4QURJczBhQ0tZY2J6QmhxM1pBNTJLQzN0Xw?oc=5",
+     "source": "TradingView",
+     "lang": "en",
+     "date": "2026-12-23T13:36:34Z"
     },
     {
      "title": "“美高梅澳門城市漫遊指南” 深化社區旅遊推廣",
@@ -1316,13 +1323,6 @@
     {
      "title": "BLACKPINK's Lisa To Hold 2 Solo Concerts in Macau in Feb",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaWI2blc5OVdqZ0w5RExvdTdaOGNrbFFXOXk1UVhqcE9wRTlIak01ZHFRTHlCbnlMeFpYSzZWakJiR2c4UW5xeHhlakZNNk1wMDlqTE00dnpLVDNlN1hXLUxSQmxSY0pYc3c0bmxwV2k5UExsUzFlV1ZZaUtia2hWNUxKYmszdw?oc=5",
-     "source": "AAstocks",
-     "lang": "en",
-     "date": "2026-12-21T09:41:00Z"
-    },
-    {
-     "title": "BLACKPINK's Lisa To Hold 2 Solo Concerts in Macau in Feb",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UNFA5Zzh6MnBzVkFyNk14TjEtVjk0V01DcVptcnVYUWV3VUhqVF9KbXVrSXdCZkRmOVVRUTlyQWFrTlNteEV0cGwtTkZsY29sMnNEWklUMlJ2VDlwa1NYeDRFdnRWcW9qX0V5YnpfUU0?oc=5",
      "source": "AAstocks",
      "lang": "en",
      "date": "2026-12-21T09:41:00Z"
@@ -1868,13 +1868,13 @@
     ],
     [
      "2026-12-24",
-     1
+     2
     ]
    ],
-   "total": 242,
+   "total": 243,
    "by_lang": {
-    "en": 88,
-    "zh": 154
+    "zh": 155,
+    "en": 88
    },
    "publishers": [
     [
@@ -1898,11 +1898,11 @@
      9
     ],
     [
-     "澳門力報",
-     7
+     "華僑報",
+     8
     ],
     [
-     "華僑報",
+     "澳門力報",
      7
     ],
     [
@@ -1919,6 +1919,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "華僑報",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41eXZtLXhWaHFqZGRLR181eDRKZ2RzZ1MzY0FUR1g5TVJDdmdzV1BUbzJkaUFFOV8ySTNmdWs2bjU1TWZpZFRWREpDVUR6NXZvTndSWnVaamY?oc=5",
+     "source": "華僑報",
+     "lang": "zh",
+     "date": "2026-12-24T19:18:45Z"
+    },
     {
      "title": "SJM Holdings Co., Ltd. Market Cap – KRX:025530",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIaTNEU1p4dklEWXhCMldWVVBzb0RjdEE1WjBiVjNwNGV4RkFJc29NQVJzNXpMTGVWWHVwbFluX1cyamxyQ3drLWJDRzgyZldDNks1a2NodUVOU3U3QWVxandGZ3NwQXVFZFNrS0lrd0xYUTNha3hCLQ?oc=5",
@@ -1979,13 +1986,6 @@
      "title": "港股異動丨濠賭股反彈，亞博科技控股漲近8%，大行看多+政策託底",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5S0JDNUkxblV5bU5feHkwNzJGbU1BV0d4RjdqM1hXbG1yanpNUWw1NU16OG9OaGhzemZhRjlXbmJXdHB5SDFwZnhkRE44czFmUnRTVnJCdVJ4eUl0cTAyVkN6cFRKYk03RjJCRTR6aw?oc=5",
      "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:00Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股漲近8%，大行看多+政策託底財經新聞Financial News",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2h6bktwLUxDOGRKM2M2LWVmZjV3R1NIZzRubUxlNXRPM2o3UXRfVjZiZkxGRkZCSVR1ai1PQS1DUGRabW5vRWhjNzBjNnE5c3BJV3llVklyMHhUbmp6c0E2MnZ4b2wwaDdHV1J6SjdOZjFHSlVjWkpmZVNtbHcxel9CSUs?oc=5",
-     "source": "AAstocks",
      "lang": "zh",
      "date": "2026-12-22T02:37:00Z"
     }
