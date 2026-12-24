@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:02:19+00:00",
+ "updated": "2026-12-24T13:51:55+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-24",
@@ -209,16 +209,16 @@
     ],
     [
      "2026-12-23",
-     2
+     4
     ],
     [
      "2026-12-24",
-     2
+     3
     ]
    ],
-   "total": 408,
+   "total": 411,
    "by_lang": {
-    "zh": 250,
+    "zh": 253,
     "en": 158
    },
    "publishers": [
@@ -228,7 +228,7 @@
     ],
     [
      "澳門會展經濟報",
-     24
+     25
     ],
     [
      "macau daily times 澳門每日時報",
@@ -265,6 +265,13 @@
    ],
    "articles": [
     {
+     "title": "銀河娛樂(00027)出現大手賣出53.5萬股，成交價$30.94，涉資1.655千萬",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnAteFdCOVhPRE5uVzU5a0tkVmd6RVJCT3diNGtqd0NJWkZndHJkY3VkYVVwdnRKLTczWUdRMURQV0U2N1dWekdhTTlGTHVIOGpXQk40Sm41TXlsSTRIWlBPNE5vTWpRVnVYcjhDMThDVHFTN3Q0R1ZrTEt0UHRtOHhEUTAtRDI5Zm4yYQ?oc=5",
+     "source": "AASTOCKS.com",
+     "lang": "zh",
+     "date": "2026-12-24T04:08:00Z"
+    },
+    {
      "title": "澳門多家博企酒店聖誕元旦檔期近乎爆滿預計入住率超90%財經新聞Financial News",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVRBX2pEdlM2VUVYSUJiWG0wdG83eU95X21xejdfeUNNS1Rva3lYMkdpRktBaG0zazRJU2taYVRqZjJzejZKZjFJVV8ycm1VWS1YTW5IckoxZjUwb3BZQlhaRGVmMFpBb2JsTllzOGo2SkVzSk9yb1FqNnZlckpNWHpWTzA?oc=5",
      "source": "AASTOCKS.com",
@@ -277,6 +284,20 @@
      "source": "macau daily times 澳門每日時報",
      "lang": "en",
      "date": "2026-12-24T00:31:01Z"
+    },
+    {
+     "title": "珠寶級黃金進入頂奢場域",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CLWlXQ2Jfbk1TWG41cmR0M1FvakhxalYwcTM3VUZaYkZjV0QxNjFCdHpfUHVNWWJoc0ltQWRIa3FLVDhQTlc0bXVzNVNMSjBDU090NTFaSEh5NHZpM3c?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-12-23T13:11:30Z"
+    },
+    {
+     "title": "君佩黃金澳門首店入駐澳門銀河",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObkRSN1l6V1k4c3ZPQWt0ZThtbmo3R3I4YVlPUFdlUUp0b2k5b29NSmRPMGtfVjk1eXJ0ZDNXbDk1MnFaVVg2WGNBRGp4cWxWTHFLZ2ZBLW54eG1Ta2hOY2xGWVdYR3lVY0xGN1RmS0EyTUxUT1lDSVRUeXV6Zkl2Z2VZTnJlbEtwR0FUYi14MDBISlJrOXpmd2w5M0RENkh2elpGNTZqTkFJcFlmbGxzMzV5MnVJTHZmTUxTeUUwcGdCSDJqMW1ZNkNYYnZpOC0wODhucHdzdHctWnpielI2QkpTMVZ1emZ4UDhmdHVFU3Zvdmlf?oc=5",
+     "source": "新華澳報",
+     "lang": "zh",
+     "date": "2026-12-23T13:00:47Z"
     },
     {
      "title": "珠寶級黃金進入頂奢場域",
@@ -312,27 +333,6 @@
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-22T06:12:14Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股升近8%，大行看多+政策託底",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xdmFDeENzX1drRjd0Szc4YVlPYjVaWV9LZk15MXdtTnI3VWI2V3J0UXZyNUlOZzNORVpiV1A4OWZlTk5HVGVGUDlWYXdodWtZajl2ZzVjQTJhcUhrMVl3cFMzejJ0cUtCcWc?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:24Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股漲近8%，大行看多+政策託底",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5S0JDNUkxblV5bU5feHkwNzJGbU1BV0d4RjdqM1hXbG1yanpNUWw1NU16OG9OaGhzemZhRjlXbmJXdHB5SDFwZnhkRE44czFmUnRTVnJCdVJ4eUl0cTAyVkN6cFRKYk03RjJCRTR6aw?oc=5",
-     "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:00Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股升近8%，大行看多+政策託底",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04d0NyZGxGQ0NhZ2F3OVVQLTE2eUFteDBTeF8xUGR2eXlqaUJIa2trYmxOT3FVUkxGRjNKc3FFbGR3d0x3dmFZUWR5end1aVFQblozRm9aMFE3aDJMSkQ5NUNwT1JKWHNXeGpB?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:00Z"
     }
    ]
   },
@@ -520,7 +520,7 @@
     ],
     [
      "2026-12-18",
-     19
+     20
     ],
     [
      "2026-12-19",
@@ -536,21 +536,21 @@
     ],
     [
      "2026-12-22",
-     9
+     10
     ],
     [
      "2026-12-23",
-     5
+     6
     ],
     [
      "2026-12-24",
-     0
+     1
     ]
    ],
-   "total": 456,
+   "total": 460,
    "by_lang": {
-    "zh": 301,
-    "en": 155
+    "zh": 303,
+    "en": 157
    },
    "publishers": [
     [
@@ -567,7 +567,7 @@
     ],
     [
      "澳門會展經濟報",
-     24
+     25
     ],
     [
      "澳門力報",
@@ -595,6 +595,20 @@
     ]
    ],
    "articles": [
+    {
+     "title": "金沙中國有限公司(01928)出現大手賣出100萬股，成交價$9.62，涉資962萬",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2tHYUo2SjRCNEhlT2lJNmhvQ3p4NENlUE0tcVRQVmVBNWJGdEQ1ZjN6TzBXLUF0ODQtR0txNHNLQnctbENkVy1URXR3NWJrWU5CeHA3QjlkXzY5TjVWLXhEMnZCZU5tMWt2MmNHTlVFR1hLeHZaa1FRbFBybEV5a1BVZ1FQZw?oc=5",
+     "source": "AASTOCKS.com",
+     "lang": "zh",
+     "date": "2026-12-24T04:08:00Z"
+    },
+    {
+     "title": "澳門威尼斯人再迎NBA中國賽2027",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoWTBHVmZ4MjUwY3N6OGhhQWkzVnJ0TmJiQW9kaDJpbjVoVmdscF9JTnVqWjk5b3Y0eWRpUWVUbGJFQmpSTzFrZE54TE8xSzNncGwtaVRFTFlJLXg3?oc=5",
+     "source": "澳門會展經濟報",
+     "lang": "zh",
+     "date": "2026-12-23T16:32:27Z"
+    },
     {
      "title": "金沙中國呈獻 璀璨煙花及無人機跨年倒數盛典",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nX3V0SWlYVmVkOXhfb3hNTmc1NF80bGs4dVozbDhfM2lRZ0k1VUM2UXBRSnVsVWR6WFplV2lUVldkYmdHTU56eDhUZ3ZBZnZwNnpJ?oc=5",
@@ -650,20 +664,6 @@
      "source": "Meetings & Conventions Asia",
      "lang": "en",
      "date": "2026-12-22T10:08:11Z"
-    },
-    {
-     "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUjhGT2hyVGJ0aTFieTlLZ19EOTBKTXI2RjJVakNKcWdWTmtvNGpaSmJSU0R5SGZ1dlV6Qjlja1VzZXlad3JLblVSeVE5djJHQ01nZHVxMkw4WXU0Q0l3NXdHWnNPVnpzWVE?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T09:17:49Z"
-    },
-    {
-     "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XYXNoUXBwck1UVmd3VktEU2VoMlFHanlHY2VLSHpfUWRYd2tjbHpBcjU3VEpPbERERUJQQjN2R2tPclMxNzdFblhhWl9xRWcwcGVWdjkxdFBiME9TYy1TOXR0YjI1TVh3d0E?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T09:17:49Z"
     }
    ]
   },
@@ -847,7 +847,7 @@
     ],
     [
      "2026-12-17",
-     19
+     20
     ],
     [
      "2026-12-18",
@@ -855,7 +855,7 @@
     ],
     [
      "2026-12-19",
-     12
+     14
     ],
     [
      "2026-12-20",
@@ -863,7 +863,7 @@
     ],
     [
      "2026-12-21",
-     7
+     9
     ],
     [
      "2026-12-22",
@@ -871,26 +871,26 @@
     ],
     [
      "2026-12-23",
-     0
+     1
     ],
     [
      "2026-12-24",
-     0
+     2
     ]
    ],
-   "total": 461,
+   "total": 469,
    "by_lang": {
-    "zh": 303,
+    "zh": 311,
     "en": 158
    },
    "publishers": [
     [
      "TDM",
-     98
+     101
     ],
     [
      "澳門廣播電視股份有限公司",
-     29
+     32
     ],
     [
      "TradingView",
@@ -926,6 +926,27 @@
     ]
    ],
    "articles": [
+    {
+     "title": "​何猷龍：積極配合適度多元發展策略 加強「旅遊+」融合",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6d0R0UWY5QzlwY2djR0JZZDFnX0ptNHJBWmNMVjZJMU14QWNibElMdU50MWxlclVrNmNfTWZaTWtFRjZPUHhqSjR2S2J4V2cxTUoyenBn?oc=5",
+     "source": "大衆報",
+     "lang": "zh",
+     "date": "2026-12-24T07:44:39Z"
+    },
+    {
+     "title": "方明任橫琴粵澳深度合作區管委會副主任",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR3dqaURFMVpjdE9QY3RYdWtnQ0cyVFVsTWE0MGt6djlUQmpuSGtlVk03WC1CbEhVMjRucjRhMm1wNlY5Tmt0YUJYNTdhaC05QlZBSTJvakktaVdfNVplUW8xNnRud3FlYU95eVVGdHJHVTBuMllSWUxlNW9Vak5UeUxoc0hSd3BYVHRneEJfdC1xM1liLXlVTnVDN0F6XzFiVDF2UW53MA?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-24T05:59:57Z"
+    },
+    {
+     "title": "晉運城有廠區爆炸 多個建築物被波及",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdHlwcXVubk1XS2hnbWprR2o1Wk5GN0dwMVVCSWVfQU14VUQxZG9adFdWNnh2dGdQUUVHZy1XUnFxRDNoWUpqbEltRFU0aVdmaldsVk9Tc2dHUnRfMFI1QkFvTmtaUEREeU1Pa2NMNi01U1diakdvak55dXdTbmhwYkZ0NkFoNWRERmdEQ01QX3Nhb2VqMkJvQVpBNVhYTFBN?oc=5",
+     "source": "澳門廣播電視股份有限公司",
+     "lang": "zh",
+     "date": "2026-12-23T16:41:09Z"
+    },
     {
      "title": "廈金大橋廈門段海上主線橋驗收具通車條件",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHlPeDFkRHFJU1dOWDB3REtQdGRzTmxUVFd0X0lzQXh4dWpxTnZ0TTVHSWZ2ejY0NXI2SDFaOHZjZHdJSUpTMlVPNV9QWXZIRTlWTmlraXdvY25IMU93NmxIeXRxaVJCSlZmVHU3NE5aQUJJbTc1RlVBVEljejFYQUtHRl92NEdfMlBxNzlR?oc=5",
@@ -974,27 +995,6 @@
      "source": "TDM",
      "lang": "zh",
      "date": "2026-12-22T06:35:33Z"
-    },
-    {
-     "title": "大行評級丨花旗：維持全年澳門博彩收入同比增6%的預測，行業首選銀河娛樂",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlbzl1bnJ5Nk1JcHo4TlJRaXpBdFplVzEzWWxEaEEtbVVOU0d4RS1HTzFxblJic1ZCWDF2UzlMd1BySUpieW9xSWJJNjgyZnhVQkdkMHJXSFk2cVJ2enFEajdzc2Vmclh0WGc?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T06:12:14Z"
-    },
-    {
-     "title": "馬場東大馬路大廈簷篷起火已救熄無人傷",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjZDOTBQRmplMURuQ0E1YlJwSlU1VjlMLWZOWF92Y3h5SVp0MGFxbFAzbWF6c0lXSUlfdUVwa2pBOTlqeWVJaWIyb0FFSlZld09EYnJncm9rbEFjQjBtUnFGSTlDajlySE0zVERFTXg2V1RKZ1g2dEVNNzFmRVUzazNuZFJQWTItVVpYaDU2ZFJCdzRqOWl3bW53?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-21T21:51:26Z"
-    },
-    {
-     "title": "马场东大马路大厦簷篷起火已救熄无人伤",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTAyUl93TXlvckt6Zjk5SGJXbDNiQWc4RkZPT0NlcWM2NjlYajBMY0JoNjZrV0Mxa3l2b2VpZUdkVFZzUEczdUVnZXV6b0NYU2xuUUl0X2RaQm9IVEhGam45NjlEYUk5NkgycV9INkNXY3J3TTZHMVA4aC0zZkF6SHVwQ2NwNjh2YnRzSjV5d1lQXzJLTFRZZUJJZ094c0E?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-21T16:50:28Z"
     }
    ]
   },
@@ -1525,11 +1525,11 @@
     ],
     [
      "2026-12-21",
-     1
+     3
     ],
     [
      "2026-12-22",
-     7
+     8
     ],
     [
      "2026-12-23",
@@ -1540,19 +1540,19 @@
      0
     ]
    ],
-   "total": 344,
+   "total": 347,
    "by_lang": {
     "en": 144,
-    "zh": 200
+    "zh": 203
    },
    "publishers": [
     [
      "TradingView",
-     61
+     62
     ],
     [
      "TDM",
-     22
+     24
     ],
     [
      "AAstocks",
@@ -1631,6 +1631,13 @@
      "date": "2026-12-22T06:12:14Z"
     },
     {
+     "title": "港股異動丨濠賭股反彈，亞博科技控股升近8%，大行看多+政策託底",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xdmFDeENzX1drRjd0Szc4YVlPYjVaWV9LZk15MXdtTnI3VWI2V3J0UXZyNUlOZzNORVpiV1A4OWZlTk5HVGVGUDlWYXdodWtZajl2ZzVjQTJhcUhrMVl3cFMzejJ0cUtCcWc?oc=5",
+     "source": "TradingView",
+     "lang": "zh",
+     "date": "2026-12-22T02:37:24Z"
+    },
+    {
      "title": "港股異動丨濠賭股反彈，亞博科技控股漲近8%，大行看多+政策託底",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5S0JDNUkxblV5bU5feHkwNzJGbU1BV0d4RjdqM1hXbG1yanpNUWw1NU16OG9OaGhzemZhRjlXbmJXdHB5SDFwZnhkRE44czFmUnRTVnJCdVJ4eUl0cTAyVkN6cFRKYk03RjJCRTR6aw?oc=5",
      "source": "AASTOCKS.com",
@@ -1650,13 +1657,6 @@
      "source": "香港01",
      "lang": "zh",
      "date": "2026-12-21T15:52:29Z"
-    },
-    {
-     "title": "“2026無人機競速世界盃（中國澳門站）暨澳門無人機科技創新精英賽” 成功舉行",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hSEJkU1gyNmpYc3BEdVZTN1lMcVdoOXozSnZ3TERpeWNySnVJRklJbjREREh6Q1pvUjBic0VaVndFYmxHdk02WlpYakk1ZjE2YlVkMHVzYWVqZldPdlE?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-20T17:16:28Z"
     }
    ]
   },
@@ -1856,7 +1856,7 @@
     ],
     [
      "2026-12-21",
-     3
+     4
     ],
     [
      "2026-12-22",
@@ -1868,18 +1868,18 @@
     ],
     [
      "2026-12-24",
-     0
+     1
     ]
    ],
-   "total": 240,
+   "total": 242,
    "by_lang": {
-    "zh": 153,
-    "en": 87
+    "en": 88,
+    "zh": 154
    },
    "publishers": [
     [
      "TradingView",
-     32
+     33
     ],
     [
      "澳門會展經濟報",
@@ -1887,7 +1887,7 @@
     ],
     [
      "TDM",
-     17
+     18
     ],
     [
      "澳門日報",
@@ -1919,6 +1919,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "SJM Holdings Co., Ltd. Market Cap – KRX:025530",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIaTNEU1p4dklEWXhCMldWVVBzb0RjdEE1WjBiVjNwNGV4RkFJc29NQVJzNXpMTGVWWHVwbFluX1cyamxyQ3drLWJDRzgyZldDNks1a2NodUVOU3U3QWVxandGZ3NwQXVFZFNrS0lrd0xYUTNha3hCLQ?oc=5",
+     "source": "TradingView",
+     "lang": "en",
+     "date": "2026-12-24T10:14:10Z"
+    },
     {
      "title": "“小馬寶莉友誼魔法夢幻派對” 亮相上葡京",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yWTcxSktiWm5qV3pKZTFDNFpnZnViQ3liemg2VFZDa0FsaHlLcGpWMVp0MlpUSi1RRXNrQVl6Nk9fdVBCQTRMQUdOSEp1TURNUF90YXJia2hJNHMx?oc=5",
@@ -1981,18 +1988,9 @@
      "source": "AAstocks",
      "lang": "zh",
      "date": "2026-12-22T02:37:00Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股升近8%，大行看多+政策託底",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04d0NyZGxGQ0NhZ2F3OVVQLTE2eUFteDBTeF8xUGR2eXlqaUJIa2trYmxOT3FVUkxGRjNKc3FFbGR3d0x3dmFZUWR5end1aVFQblozRm9aMFE3aDJMSkQ5NUNwT1JKWHNXeGpB?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:00Z"
     }
    ]
   }
  },
- "errors": {
-  "melco:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%96%B0%E6%BF%A0%E5%8D%9A%E4%BA%9E%22+OR+%22%E6%96%B0%E6%BF%A0%E5%A4%A9%E5%9C%B0%22+OR+%22%E6%96%B0%E6"
- }
+ "errors": {}
 }
