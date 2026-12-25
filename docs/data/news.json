@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:59:29+00:00",
+ "updated": "2026-12-25T13:46:30+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-25",
@@ -213,16 +213,16 @@
     ],
     [
      "2026-12-24",
-     3
+     4
     ],
     [
      "2026-12-25",
-     0
+     1
     ]
    ],
-   "total": 412,
+   "total": 414,
    "by_lang": {
-    "zh": 254,
+    "zh": 256,
     "en": 158
    },
    "publishers": [
@@ -269,11 +269,25 @@
    ],
    "articles": [
     {
+     "title": "微醺地圖｜2027開年微醺盛事《雙城調酒航線》串聯澳門 × 高雄12間知名酒吧，3天喝齊亞洲50大、澳門最佳！",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQlhaQS1DS0gtOWExd3c1aVFWQ0c0TGxjUVFKeVBOTTFCVmhEUUtnaGJEa2oxNnJLalo2T0JkYWhHcWVydE0wOWNsX2pxQ0FGdWxiSFgwOWdKZ2VrVnZYTnpBVm4zNG9VN2tPWG1iNmZiQVdCRDEtR2EzNXZQTkU3LW9tVHNFdDY2WEZKVjVaQnhGQU9vQ2tnWWxJckRMeFhDRVRnNHdvbFdiVXdIMlZETzBNdGcwTXBqeWhhQWcwWEk?oc=5",
+     "source": "Vogue Taiwan",
+     "lang": "zh",
+     "date": "2026-12-25T06:28:39Z"
+    },
+    {
      "title": "銀河娛樂(00027)出現大手賣出53.5萬股，成交價$30.94，涉資1.655千萬",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnAteFdCOVhPRE5uVzU5a0tkVmd6RVJCT3diNGtqd0NJWkZndHJkY3VkYVVwdnRKLTczWUdRMURQV0U2N1dWekdhTTlGTHVIOGpXQk40Sm41TXlsSTRIWlBPNE5vTWpRVnVYcjhDMThDVHFTN3Q0R1ZrTEt0UHRtOHhEUTAtRDI5Zm4yYQ?oc=5",
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-24T04:08:00Z"
+    },
+    {
+     "title": "《AI》銀河娛樂(00027.HK)出現「頭肩頂」技術圖表形態",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOGRmeVJ2amRXelpVZ09SbmZjMlhNMENXS3d0V205WS13Ymx1dWVMLW5rNG16RUlKMGtzel9UaG5JTmFwNFF3cmljM3FDTjh6bVhseEVOSHdSSjBmemxhaHBRS2Vud20yaURjZEhUVDFkUWxFaXZjQnFKN0xZdGpVbExBMmFLd1lHSzdFVUpOQWtURnNs?oc=5",
+     "source": "AASTOCKS.com",
+     "lang": "zh",
+     "date": "2026-12-24T02:10:00Z"
     },
     {
      "title": "澳門多家博企酒店聖誕元旦檔期近乎爆滿預計入住率超90%財經新聞Financial News",
@@ -323,20 +337,6 @@
      "source": "TradingView",
      "lang": "en",
      "date": "2026-12-22T16:14:04Z"
-    },
-    {
-     "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XYXNoUXBwck1UVmd3VktEU2VoMlFHanlHY2VLSHpfUWRYd2tjbHpBcjU3VEpPbERERUJQQjN2R2tPclMxNzdFblhhWl9xRWcwcGVWdjkxdFBiME9TYy1TOXR0YjI1TVh3d0E?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T09:17:49Z"
-    },
-    {
-     "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUjhGT2hyVGJ0aTFieTlLZ19EOTBKTXI2RjJVakNKcWdWTmtvNGpaSmJSU0R5SGZ1dlV6Qjlja1VzZXlad3JLblVSeVE5djJHQ01nZHVxMkw4WXU0Q0l3NXdHWnNPVnpzWVE?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T09:17:49Z"
     }
    ]
   },
@@ -540,7 +540,7 @@
     ],
     [
      "2026-12-22",
-     14
+     15
     ],
     [
      "2026-12-23",
@@ -552,12 +552,12 @@
     ],
     [
      "2026-12-25",
-     0
+     1
     ]
    ],
-   "total": 469,
+   "total": 471,
    "by_lang": {
-    "zh": 311,
+    "zh": 313,
     "en": 158
    },
    "publishers": [
@@ -574,12 +574,12 @@
      30
     ],
     [
-     "澳門會展經濟報",
+     "澳門力報",
      25
     ],
     [
-     "澳門力報",
-     23
+     "澳門會展經濟報",
+     25
     ],
     [
      "macau daily times 澳門每日時報",
@@ -603,6 +603,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "毛戈平澳門首店開業 東方光影美學登陸澳門威尼斯人",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84T2lkRUZUOG9Jb05rSHFvZC13WVZHeFFzM1F6TFgzMHNIdkM0clMtM2VtWHBaRkdvQmVXMUI2ekZGUmZEbzlsVVJrQTR1YWJ5VDJMRVNNc3ZUVmdNNUhCYQ?oc=5",
+     "source": "澳門力報",
+     "lang": "zh",
+     "date": "2026-12-25T10:47:41Z"
+    },
     {
      "title": "波士頓龍蝦 帶子 鮑魚海鮮吧任食｜澳門巴黎人 聖誕大餐折上折優惠碼 - 東張+",
      "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOVUREaVl4V1p4U2IzbHVMVnl5WWVVWjBoNktNQmtETFozSjBQenFjLVJKT05XNWNDRFdJclIySldZVjhuQmZySzJoMERZSGRpMS1GWU5YTC1lUXNSTHF6RE9pQ3NzcFBIRWdzUWppanpWRENWaUhhbzAwejJzSGN2M05EcEprLVdPTTBndzVIN2FzX08xbXFVZTNGNkxPWkZDOEU2aWJaWHVKVTdMSnMwNEJTWnJKWkxWTmhEbDRGUmhfV2dGR1EzeWY2alphajFjN1plV19zS29BZ1Y4bTF3ZlFVTVFRTm41NEhoemRiTjV5Mi12TkZ4YTk5QTY1Uk9nai1EZFNxM0ZQVWtXOHFGeHMxcVR5dXJOelR4ZFhiMTFncVpSb1VvV1FoVXFyQ2o3bEFESTlKd1RqbnExcFNnLXhZbDdFVGVCUjFlZnpDRmR3c3hyOTlscUFkMjF3VXB1d3BELVg4NU1HYWtZQ1lxVVFJR0pvbGFxZWVNMFNHaVRWdnlKQzdZMUcwYVdBYjdBN0ZXcVN0NHJHS0UyQnNWa1lEdHNmODNtUzZ3bEZSaHdBdTZRYzYzU1g5cExXUG5LZ2c0M2RxRUJwbjdseEhYUHkyOC1TY1RyTGo0dGl3VHplb0R5U0xiQkx2emZqQU5VUWJfUUJ3?oc=5",
@@ -665,13 +672,6 @@
      "source": "Gambling News",
      "lang": "en",
      "date": "2026-12-23T03:21:00Z"
-    },
-    {
-     "title": "Sands China stock plans US$700 million note redemption",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQnBuSTR3Tm9xSDBkLUJKUDdGdkZ1em1tYmRuUWF3MmYtQlpKN0lUOWxBcUF3ME15RmFaOHVsa29pVy14LWdTakV2Zl9tSFVmeVMzX2swRlU0SUo4eDdRWXR6UFNXQ3I4cVpoZzk4OURhNUJmWVpFd2RFODl3YVlsWVA2b1AxNE1KZjN1NDh2NHUzQndZZ2NFZEFJOXhOVFp3ZzVfMHpUSlFxVF9xVmc4bjBYYw?oc=5",
-     "source": "AD HOC NEWS",
-     "lang": "en",
-     "date": "2026-12-23T01:08:37Z"
     }
    ]
   },
@@ -871,15 +871,15 @@
     ],
     [
      "2026-12-21",
-     10
+     11
     ],
     [
      "2026-12-22",
-     9
+     10
     ],
     [
      "2026-12-23",
-     1
+     3
     ],
     [
      "2026-12-24",
@@ -887,22 +887,22 @@
     ],
     [
      "2026-12-25",
-     0
+     1
     ]
    ],
-   "total": 476,
+   "total": 481,
    "by_lang": {
-    "en": 159,
-    "zh": 317
+    "zh": 322,
+    "en": 159
    },
    "publishers": [
     [
      "TDM",
-     105
+     107
     ],
     [
      "澳門廣播電視股份有限公司",
-     34
+     36
     ],
     [
      "TradingView",
@@ -922,7 +922,7 @@
     ],
     [
      "鏡週刊Mirror Media",
-     9
+     10
     ],
     [
      "macau daily times 澳門每日時報",
@@ -938,6 +938,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "聖誕倒數月曆竟有「夫妻情趣版」！法國人妻好奇問1事 郭彥均妙回：老公會很害怕",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43Vlg3QUhESld1cFlnTF81a240UV9hNmt2cDg0ZUJPZ3M1M0FXLXJLZ1RYdkxtd192Q1FMaWJxZGlEUTU3Y3V3empNOXJMNERWLXo3cmx1RGpYeXdVQnFqbUd5UXQ?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "lang": "zh",
+     "date": "2026-12-25T05:31:00Z"
+    },
     {
      "title": "The Story Behind Melco's Latest Earnings: 3 Takeaways",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS2FfZXNZUk1ocm1RNVQ2cVZkejQyXzhsYU5pR29ld3BXMUlYbFVJTURnajJvTk44X0s2dnhoMkVqWExxUGQ0cFdyYnB3NkdDZ2xVNWE5OGFnR2RxNkFvbGdidHZ4TWNIZG9iMzdaN2thVjFnSHVCV2JjWHJmZjRldWZsVHMzOGtyQ2trelJzblJJd0FwZWdwZHd0d2VCMV9MZXBnWTNBY3F3OS1ibUhPTUh2NDNpSlVXQ1UxSjRIdVE1NHc2N3VyZ1J5aUNmajVvNk93UQ?oc=5",
@@ -967,6 +974,20 @@
      "date": "2026-12-23T16:41:09Z"
     },
     {
+     "title": "2男女確診登革熱列輸入病例 多處須滅蚊",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZk5vWEFFM0w0U3MzNmhqdzgzSzRsWmFCUWVLNm5oN0VQVFBMNHRJWG1DVFROczIwWGZNTnMyeU1NU3k2djJZdERSeTZIbklFdHZkcC1WQXc2ZWx2WWxSU2c0ek9USFU3RlJHcXVQYVNaVVJlbWYwWTVBZmVrZ3FHWWRYSHZuMkFYd1g5dUpYOXRUeUREUkF4ZkV4OXFFajA?oc=5",
+     "source": "澳門廣播電視股份有限公司",
+     "lang": "zh",
+     "date": "2026-12-23T08:00:00Z"
+    },
+    {
+     "title": "至早上11時11.5萬人次入境",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSW5fZnZrY3hMbVNkSE8ya3JtcUhuVVNfcWFYbkE0eC0ycDBHQ1B2R2ItbEhfUUdZZVRESlZyUEV3UFFDQXFNV3BvWDlnNlZkSkpuZ2Q2bjRsWXVzU1JBUkZXXzB0Wi1NOU5EZjhxM2dhZ05uWV9iQldEdFFYei1hTEdKMzRSbmFFLWlKell1R0JkbGJiQkRUTHl1SElGcENZ?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-23T06:27:43Z"
+    },
+    {
      "title": "廈金大橋廈門段海上主線橋驗收具通車條件",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHlPeDFkRHFJU1dOWDB3REtQdGRzTmxUVFd0X0lzQXh4dWpxTnZ0TTVHSWZ2ejY0NXI2SDFaOHZjZHdJSUpTMlVPNV9QWXZIRTlWTmlraXdvY25IMU93NmxIeXRxaVJCSlZmVHU3NE5aQUJJbTc1RlVBVEljejFYQUtHRl92NEdfMlBxNzlR?oc=5",
      "source": "澳門廣播電視股份有限公司",
@@ -986,27 +1007,6 @@
      "source": "TDM",
      "lang": "zh",
      "date": "2026-12-22T09:30:00Z"
-    },
-    {
-     "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUjhGT2hyVGJ0aTFieTlLZ19EOTBKTXI2RjJVakNKcWdWTmtvNGpaSmJSU0R5SGZ1dlV6Qjlja1VzZXlad3JLblVSeVE5djJHQ01nZHVxMkw4WXU0Q0l3NXdHWnNPVnpzWVE?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T09:17:49Z"
-    },
-    {
-     "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XYXNoUXBwck1UVmd3VktEU2VoMlFHanlHY2VLSHpfUWRYd2tjbHpBcjU3VEpPbERERUJQQjN2R2tPclMxNzdFblhhWl9xRWcwcGVWdjkxdFBiME9TYy1TOXR0YjI1TVh3d0E?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T09:17:49Z"
-    },
-    {
-     "title": "KKday 推出澳門快閃折扣：卡丁車低至 22 蚊，水上樂園及親子票亦有減價",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9icnpsa183R2VWby0xbDBqcWZtUGNXOWs5UTJONTVyTFBkb2JrTjBsSWI0Vlo5ZDNfTG9BaU9kUzhNWkRxMGJnT3RLNTZoSWpBcEhNSjNUMV92MExsY3ZXbnhhMDR6QnpuZFE?oc=5",
-     "source": "www.5news.com.hk",
-     "lang": "zh",
-     "date": "2026-12-22T08:42:00Z"
     }
    ]
   },
@@ -1206,7 +1206,7 @@
     ],
     [
      "2026-12-21",
-     5
+     6
     ],
     [
      "2026-12-22",
@@ -1222,13 +1222,13 @@
     ],
     [
      "2026-12-25",
-     0
+     1
     ]
    ],
-   "total": 442,
+   "total": 444,
    "by_lang": {
-    "en": 167,
-    "zh": 275
+    "zh": 276,
+    "en": 168
    },
    "publishers": [
     [
@@ -1273,6 +1273,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "琉璃夢幻花園🎄聖誕樹裝置| U Community 社群平台",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTnVTcHh0WTAwMGRZYVVRUjN3Uk1lVTBrS1JOdVhBcEtFZGV0VVNKQ2E1MnRSQW0tNF8yUTJDTVBMVEYwYUlsT0dsa2RGMjU5blBwZFJyZmNFa3ljZ0U0MjU4OVRNRTQ2WksyUnpldTZqdU9Ec3Z3dFFUeDltYk5kOEl6Z2RkVXBkbnBNZElKYnE5VWhuMnh6Q3dmUy1QSTNlTXBZRWVybEJMVGgtekRzNWotVEV0MmYtUGJKUG5mNzFBMW5BQlZXZVdabkxFMmhiTEZ6RGtYU2FxZnJockQ0?oc=5",
+     "source": "U Lifestyle",
+     "lang": "zh",
+     "date": "2026-12-25T11:35:30Z"
+    },
     {
      "title": "My First Overseas Adventure: Macao Stole My Heart, One Egg Tart At A Time",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2t3Vlc0OHE1eTQtbkNJdTBGaEt0b2s1VmdJc0trQXNfZXB6VXY4d1ZkdnM0Mi10dXNnNW13X0ZjalVWMDBtZWQ5b0dBdWtWd1NGbEszQmtoLVlzZkJTdmRqTWRBMzUtNVoxeHBlZWZBRVVHWGVDdVEza1RWcVBJazFWYjZOQnJYYXUzMDhUTW42OWRkNDBmVXlzTjJXaGlZN2RDN0NR?oc=5",
@@ -1335,13 +1342,6 @@
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-22T02:37:00Z"
-    },
-    {
-     "title": "路氹威尼斯人倫敦人及鏡湖一帶將滅蚊",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEtzRkhmc0t1UlFhOFNIVUkxWDlwZmhpR2xadnhHS3JZVkF3N0RtakgzRHV1M3NqTWVFTkotSTlhUGpiSUdIcEFIdUtvRXhPQ2otc29IOXE2MDRBVG9oc1FaMjkxenl1OV9UQlRYSVI2VTMyVWhaUF9QRm1RTklCSHFnam5kQ2FQSVZQYmhWcDZMMjlrQ3hMYl9B?oc=5",
-     "source": "澳門廣播電視股份有限公司",
-     "lang": "zh",
-     "date": "2026-12-21T11:20:53Z"
     }
    ]
   },
@@ -1541,7 +1541,7 @@
     ],
     [
      "2026-12-21",
-     3
+     4
     ],
     [
      "2026-12-22",
@@ -1557,12 +1557,12 @@
     ],
     [
      "2026-12-25",
-     0
+     3
     ]
    ],
-   "total": 348,
+   "total": 352,
    "by_lang": {
-    "zh": 204,
+    "zh": 208,
     "en": 144
    },
    "publishers": [
@@ -1608,6 +1608,27 @@
     ]
    ],
    "articles": [
+    {
+     "title": "兩大投資主題：AI革命及高實質利率時代！2027年如何部署",
+     "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNQ3dCMGFmbzlSR0REbmEwN3FkVVNzYTMzX2xUdmRpTW52LXI2ak1YSmxnTWg4d2Z5a29DdHdDVEJzMS1JU3NLZko5UTVwcU9ya1lvbzZSMTJpeVZYN19mcUFleEFZV2R2dVlETXVRNlFJMk4zbl9nNDhSa1E2WE5nZ0JoZk00WDJmd3lpdTM5WEN2OVVPNTNXRFVpb3d0Z3J3V0NfbmdZRDJjM2FoSlNYOXhuVTdsWTVkVzgwQWhfdm54NkxvZ3NUdTRlU3pSZGJ3N3drUFhyaTVBZGp0aG00MWZrSF9jUlhkaGxfaUc1TW1PUDBINnJjSkxWOWNpbFNPV05fb2lmQWhLMUJ3c3FzYTdRM2tEeHNLcWx1ajF0TUU2bEF1aG9pWld3WkpNcmQwNk1tenFiVjF6ay1UYWJEaHBSbDF2SlNzejlXdQ?oc=5",
+     "source": "香港財經時報HKBT",
+     "lang": "zh",
+     "date": "2026-12-25T09:51:00Z"
+    },
+    {
+     "title": "理財個案 ｜疫情初13.16元買永利澳門坐艇至今蝕入肉想回本可以點",
+     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQdjZLekdqSlg4blIwdFR6YWhzQVpabnNfZEVHU1JUUWFKbUwxcjd3bnM5SDIwSlNYdE5HeWRqUFZFRFhXSzREVFdxSXVfSFVaWThoOE4yWDVnTW5sdUJGS3hBTDIwTC1zMjA2ak10N3NSZHh6V0NkaXVfZS1lUzFITm1Vak9PWnV1U0UyZk9ONXJvWTJJNzBxTWNQYlN2S0RseGp4VFVTVkNIMW1JMENNQl9YN2MwNHhOb2ZOQV9ady1xS1FpeWcxUV9TX3VXTFVRaXZWd3ZoS3dtaHI1X1M2SzVqeVFxQXVFRlgtZm01bjhnNUVRaHl6UFZ5TGQ2YzFwWVZFZ1o1cWlCUWdicW4tU2F5YXlNMS16eWhwei1MWHI5MXFGZWxrVWcwQmIxYjhNR3I1VTRhakNVbUFhZnBYNzBFZGlQQlFEeFpxT19OTFJDWVR4dkRqUWY5MllKUQ?oc=5",
+     "source": "香港財經時報HKBT",
+     "lang": "zh",
+     "date": "2026-12-25T08:51:00Z"
+    },
+    {
+     "title": "微醺地圖｜2027開年微醺盛事《雙城調酒航線》串聯澳門 × 高雄12間知名酒吧，3天喝齊亞洲50大、澳門最佳！",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQlhaQS1DS0gtOWExd3c1aVFWQ0c0TGxjUVFKeVBOTTFCVmhEUUtnaGJEa2oxNnJLalo2T0JkYWhHcWVydE0wOWNsX2pxQ0FGdWxiSFgwOWdKZ2VrVnZYTnpBVm4zNG9VN2tPWG1iNmZiQVdCRDEtR2EzNXZQTkU3LW9tVHNFdDY2WEZKVjVaQnhGQU9vQ2tnWWxJckRMeFhDRVRnNHdvbFdiVXdIMlZETzBNdGcwTXBqeWhhQWcwWEk?oc=5",
+     "source": "Vogue Taiwan",
+     "lang": "zh",
+     "date": "2026-12-25T06:28:39Z"
+    },
     {
      "title": "《公司業績》永利澳門(01128.HK)第三季純利2.2億美元 按年減8.2%",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTS1hbTNTVzBXTm5CNzZXVE9UTU5zRWtFaXlBQm1GOGl1MTJGSnRJRTJSc0RnVHlkVzNieEhELU1WWnRKdHFFLTE1TGJWbDJodFFka2FrYldpZENLQV9LUzBxUS1NVVRSODFhUlZ1d1ZMaGF4S2M5TjRwMXBhT3lGak95Ym1QT0MwMkpqLTBOUWU0NDBFYUhfZDY1eWk4OWs1?oc=5",
@@ -1656,27 +1677,6 @@
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-22T06:12:14Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股升近8%，大行看多+政策託底",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xdmFDeENzX1drRjd0Szc4YVlPYjVaWV9LZk15MXdtTnI3VWI2V3J0UXZyNUlOZzNORVpiV1A4OWZlTk5HVGVGUDlWYXdodWtZajl2ZzVjQTJhcUhrMVl3cFMzejJ0cUtCcWc?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:24Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股漲近8%，大行看多+政策託底",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5S0JDNUkxblV5bU5feHkwNzJGbU1BV0d4RjdqM1hXbG1yanpNUWw1NU16OG9OaGhzemZhRjlXbmJXdHB5SDFwZnhkRE44czFmUnRTVnJCdVJ4eUl0cTAyVkN6cFRKYk03RjJCRTR6aw?oc=5",
-     "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:00Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股升近8%，大行看多+政策託底",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04d0NyZGxGQ0NhZ2F3OVVQLTE2eUFteDBTeF8xUGR2eXlqaUJIa2trYmxOT3FVUkxGRjNKc3FFbGR3d0x3dmFZUWR5end1aVFQblozRm9aMFE3aDJMSkQ5NUNwT1JKWHNXeGpB?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:00Z"
     }
    ]
   },
@@ -2016,5 +2016,7 @@
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "galaxy:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Galaxy+Macau%22+OR+%22Galaxy+Entertainment%22+OR+%22StarWorld+Macau%22+when%3A7d&hl=en-US&gl=US&ceid=US%"
+ }
 }
