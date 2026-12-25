@@ -1,25 +1,21 @@
 {
- "updated": "2026-12-24T22:55:33+00:00",
+ "updated": "2026-12-25T06:01:33+00:00",
  "source": "The GDELT Project, DOC 2.0 API",
  "timespan": "3months",
  "groups": {
-  "melco": {
+  "galaxy": {
    "tone": [],
    "avg_tone": null,
-   "updated": "2026-12-24T22:55:14+00:00"
-  },
-  "mgm": {
-   "tone": [],
-   "avg_tone": null,
-   "updated": "2026-12-24T22:55:33+00:00"
+   "updated": "2026-12-25T06:00:05+00:00"
   }
  },
  "errors": {
-  "galaxy": "RuntimeError: 請求失敗：被限流",
-  "sands": "RuntimeError: 請求失敗：被限流"
+  "sands": "RuntimeError: 請求失敗：ReadTimeout",
+  "wynn": "RuntimeError: 請求失敗：ReadTimeout"
  },
  "skipped": [
   "sjm",
-  "wynn"
+  "melco",
+  "mgm"
  ]
 }

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T22:53:26+00:00",
+ "updated": "2026-12-25T05:59:29+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
- "until": "2026-12-24",
- "days": 52,
+ "until": "2026-12-25",
+ "days": 53,
  "groups": {
   "galaxy": {
    "volume": [
@@ -205,7 +205,7 @@
     ],
     [
      "2026-12-22",
-     10
+     11
     ],
     [
      "2026-12-23",
@@ -214,17 +214,21 @@
     [
      "2026-12-24",
      3
+    ],
+    [
+     "2026-12-25",
+     0
     ]
    ],
-   "total": 411,
+   "total": 412,
    "by_lang": {
-    "zh": 253,
+    "zh": 254,
     "en": 158
    },
    "publishers": [
     [
      "TradingView",
-     72
+     73
     ],
     [
      "澳門會展經濟報",
@@ -328,11 +332,11 @@
      "date": "2026-12-22T09:17:49Z"
     },
     {
-     "title": "大行評級丨花旗：維持全年澳門博彩收入同比增6%的預測，行業首選銀河娛樂",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlbzl1bnJ5Nk1JcHo4TlJRaXpBdFplVzEzWWxEaEEtbVVOU0d4RS1HTzFxblJic1ZCWDF2UzlMd1BySUpieW9xSWJJNjgyZnhVQkdkMHJXSFk2cVJ2enFEajdzc2Vmclh0WGc?oc=5",
+     "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUjhGT2hyVGJ0aTFieTlLZ19EOTBKTXI2RjJVakNKcWdWTmtvNGpaSmJSU0R5SGZ1dlV6Qjlja1VzZXlad3JLblVSeVE5djJHQ01nZHVxMkw4WXU0Q0l3NXdHWnNPVnpzWVE?oc=5",
      "source": "TradingView",
      "lang": "zh",
-     "date": "2026-12-22T06:12:14Z"
+     "date": "2026-12-22T09:17:49Z"
     }
    ]
   },
@@ -520,7 +524,7 @@
     ],
     [
      "2026-12-18",
-     20
+     22
     ],
     [
      "2026-12-19",
@@ -536,7 +540,7 @@
     ],
     [
      "2026-12-22",
-     10
+     14
     ],
     [
      "2026-12-23",
@@ -544,18 +548,22 @@
     ],
     [
      "2026-12-24",
-     3
+     4
+    ],
+    [
+     "2026-12-25",
+     0
     ]
    ],
-   "total": 462,
+   "total": 469,
    "by_lang": {
-    "zh": 305,
-    "en": 157
+    "zh": 311,
+    "en": 158
    },
    "publishers": [
     [
      "TradingView",
-     42
+     45
     ],
     [
      "AAstocks",
@@ -595,6 +603,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "波士頓龍蝦 帶子 鮑魚海鮮吧任食｜澳門巴黎人 聖誕大餐折上折優惠碼 - 東張+",
+     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOVUREaVl4V1p4U2IzbHVMVnl5WWVVWjBoNktNQmtETFozSjBQenFjLVJKT05XNWNDRFdJclIySldZVjhuQmZySzJoMERZSGRpMS1GWU5YTC1lUXNSTHF6RE9pQ3NzcFBIRWdzUWppanpWRENWaUhhbzAwejJzSGN2M05EcEprLVdPTTBndzVIN2FzX08xbXFVZTNGNkxPWkZDOEU2aWJaWHVKVTdMSnMwNEJTWnJKWkxWTmhEbDRGUmhfV2dGR1EzeWY2alphajFjN1plV19zS29BZ1Y4bTF3ZlFVTVFRTm41NEhoemRiTjV5Mi12TkZ4YTk5QTY1Uk9nai1EZFNxM0ZQVWtXOHFGeHMxcVR5dXJOelR4ZFhiMTFncVpSb1VvV1FoVXFyQ2o3bEFESTlKd1RqbnExcFNnLXhZbDdFVGVCUjFlZnpDRmR3c3hyOTlscUFkMjF3VXB1d3BELVg4NU1HYWtZQ1lxVVFJR0pvbGFxZWVNMFNHaVRWdnlKQzdZMUcwYVdBYjdBN0ZXcVN0NHJHS0UyQnNWa1lEdHNmODNtUzZ3bEZSaHdBdTZRYzYzU1g5cExXUG5LZ2c0M2RxRUJwbjdseEhYUHkyOC1TY1RyTGo0dGl3VHplb0R5U0xiQkx2emZqQU5VUWJfUUJ3?oc=5",
+     "source": "myTV SUPER",
+     "lang": "zh",
+     "date": "2026-12-24T09:50:00Z"
+    },
     {
      "title": "2026澳門聖誕節打卡全攻略｜一日遊遍歐洲三城 璀璨節慶裝置亮燈",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01eXk4c1F5T2R6ZmdNWDFJNUo4Unh5RExhNDBRVk9USTc5aWFXTG1WYjJFQnpDZjdKbE95RzVOM3l3bW1EVFhLa1VERElOQQ?oc=5",
@@ -657,13 +672,6 @@
      "source": "AD HOC NEWS",
      "lang": "en",
      "date": "2026-12-23T01:08:37Z"
-    },
-    {
-     "title": "發現灣區｜澳門巴黎人17米「倒掛聖誕樹」登場巨型紅緞結點亮巴黎鐵塔- 早晨灣區",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4eUZCZTcyUDQ4R3djN0Zidy1nVlp3T25Wdl94UUtObmRCTFlNQURqNVQ2bWhsTUdwYlI1aWNDbmdxR3dTSXRLZS1LNERxVENGTjBkMlQ3QV9yaV9za1lVcFZpbFlqRmVLTnNmaklnMTQycjhiQWExM0F3?oc=5",
-     "source": "dotdotnews",
-     "lang": "zh",
-     "date": "2026-12-22T23:00:00Z"
     }
    ]
   },
@@ -859,15 +867,15 @@
     ],
     [
      "2026-12-20",
-     7
+     8
     ],
     [
      "2026-12-21",
-     9
+     10
     ],
     [
      "2026-12-22",
-     8
+     9
     ],
     [
      "2026-12-23",
@@ -876,21 +884,25 @@
     [
      "2026-12-24",
      3
+    ],
+    [
+     "2026-12-25",
+     0
     ]
    ],
-   "total": 473,
+   "total": 476,
    "by_lang": {
     "en": 159,
-    "zh": 314
+    "zh": 317
    },
    "publishers": [
     [
      "TDM",
-     103
+     105
     ],
     [
      "澳門廣播電視股份有限公司",
-     33
+     34
     ],
     [
      "TradingView",
@@ -1206,12 +1218,16 @@
     ],
     [
      "2026-12-24",
+     1
+    ],
+    [
+     "2026-12-25",
      0
     ]
    ],
-   "total": 441,
+   "total": 442,
    "by_lang": {
-    "en": 166,
+    "en": 167,
     "zh": 275
    },
    "publishers": [
@@ -1257,6 +1273,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "My First Overseas Adventure: Macao Stole My Heart, One Egg Tart At A Time",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2t3Vlc0OHE1eTQtbkNJdTBGaEt0b2s1VmdJc0trQXNfZXB6VXY4d1ZkdnM0Mi10dXNnNW13X0ZjalVWMDBtZWQ5b0dBdWtWd1NGbEszQmtoLVlzZkJTdmRqTWRBMzUtNVoxeHBlZWZBRVVHWGVDdVEza1RWcVBJazFWYjZOQnJYYXUzMDhUTW42OWRkNDBmVXlzTjJXaGlZN2RDN0NR?oc=5",
+     "source": "Sarawak Tribune",
+     "lang": "en",
+     "date": "2026-12-24T23:00:00Z"
+    },
     {
      "title": "MGM China Holdings Limited Market Cap – HKEX:2282",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iVkhuOGlpX1BqUXJxQkRrV2MyQ3RqbU5ELUxIdW1kaFdXYXFsZmpDMk9XOTllNVYzb3F1VWZLRl9TNmo3SmQxSTItdjlJd3R6MXJ1QWx4ckhZNjl1OE9PZDhfSEFXaU5ZU2VZcEo1TDQtUEVpVXBJ?oc=5",
@@ -1319,13 +1342,6 @@
      "source": "澳門廣播電視股份有限公司",
      "lang": "zh",
      "date": "2026-12-21T11:20:53Z"
-    },
-    {
-     "title": "BLACKPINK's Lisa To Hold 2 Solo Concerts in Macau in Feb",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaWI2blc5OVdqZ0w5RExvdTdaOGNrbFFXOXk1UVhqcE9wRTlIak01ZHFRTHlCbnlMeFpYSzZWakJiR2c4UW5xeHhlakZNNk1wMDlqTE00dnpLVDNlN1hXLUxSQmxSY0pYc3c0bmxwV2k5UExsUzFlV1ZZaUtia2hWNUxKYmszdw?oc=5",
-     "source": "AAstocks",
-     "lang": "en",
-     "date": "2026-12-21T09:41:00Z"
     }
    ]
   },
@@ -1537,13 +1553,17 @@
     ],
     [
      "2026-12-24",
+     1
+    ],
+    [
+     "2026-12-25",
      0
     ]
    ],
-   "total": 347,
+   "total": 348,
    "by_lang": {
-    "en": 144,
-    "zh": 203
+    "zh": 204,
+    "en": 144
    },
    "publishers": [
     [
@@ -1588,6 +1608,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "《公司業績》永利澳門(01128.HK)第三季純利2.2億美元 按年減8.2%",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTS1hbTNTVzBXTm5CNzZXVE9UTU5zRWtFaXlBQm1GOGl1MTJGSnRJRTJSc0RnVHlkVzNieEhELU1WWnRKdHFFLTE1TGJWbDJodFFka2FrYldpZENLQV9LUzBxUS1NVVRSODFhUlZ1d1ZMaGF4S2M5TjRwMXBhT3lGak95Ym1QT0MwMkpqLTBOUWU0NDBFYUhfZDY1eWk4OWs1?oc=5",
+     "source": "AASTOCKS.com",
+     "lang": "zh",
+     "date": "2026-12-24T04:25:00Z"
+    },
     {
      "title": "Wynn Macau Ltd. Market Cap – FWB:8WY",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DSXlibzF4NkdDZzV3WXlzUi1mQTV2MkdOWU5SSm1acnZWRHFhSmtsUEtMRkUzRkNTMFpTd0hJR2dYcTFUZWE4aDJzcGNCQUVPc0xPblJWc2V4STVwamtOLXhPMXJwd1NrOXo1SVk2WUJtUU5W?oc=5",
@@ -1650,13 +1677,6 @@
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-22T02:37:00Z"
-    },
-    {
-     "title": "澳門聖誕好去處2026｜15+聖誕活動 倒掛聖誕樹/塔石市集/光影節",
-     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQN0lvV05Ec0QzQjFHRkh5aVNlaU1lUWFJNThLczhfUzJTUkNvX0t2emZZY19YUlh6c25seWNtMVVrUjZGc2JiUFBMRjJhZDI0QmJKZ1Iwc2FlZGhvQm9BRmo1cU9tREowWDVvdkd4SDlYVlZ3UHVOa2FaN215MzBRTzlwZmtmRXN6SHY2X1hKTDNKaFJxTWJQZFVIQkxERnlFTDZhU000ZDY2X0JFV1o5Yl9HQUVmSGFZdmRLaUpJVjJ2NGhDek1ZczB0RVNZQi1JMzF1STdYXy1WVGRITEthb0kwSWtRbmc3YVZQY2VpdXYxQ1FzS2hnTmgwNE9yZXo1cHVLQWhFNjV6SC0yNmdoS2VaV3dMWVhySjE1aTc5WTNHRHY5UFlXMzY1VkpEMFVDS0hVcXQ0cU9CVUM4VldRc0phbnBqOWh3WUJncjQ5cEJFODZLNmp3VFpUbms3cjlBVlRZNzhlU3dLaFc2RHFYVXV3bk42aE5QSEtZZEFWRWI?oc=5",
-     "source": "香港01",
-     "lang": "zh",
-     "date": "2026-12-21T15:52:29Z"
     }
    ]
   },
@@ -1869,6 +1889,10 @@
     [
      "2026-12-24",
      2
+    ],
+    [
+     "2026-12-25",
+     0
     ]
    ],
    "total": 243,

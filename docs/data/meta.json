@@ -1,14 +1,14 @@
 {
  "osm": {
   "ok": true,
-  "updated": "2026-12-24T22:52:46+00:00",
+  "updated": "2026-12-25T05:58:51+00:00",
   "info": {
    "hotels": 115
   }
  },
  "pageviews": {
   "ok": true,
-  "updated": "2026-12-24T22:52:54+00:00",
+  "updated": "2026-12-25T05:58:58+00:00",
   "info": {
    "articles": 12,
    "missing": [
@@ -20,7 +20,7 @@
  },
  "stocks": {
   "ok": true,
-  "updated": "2026-12-24T22:52:56+00:00",
+  "updated": "2026-12-25T05:59:00+00:00",
   "info": {
    "tickers": 6
   }
@@ -64,25 +64,25 @@
  },
  "gdelt": {
   "ok": true,
-  "updated": "2026-12-24T22:55:33+00:00",
+  "updated": "2026-12-25T06:01:33+00:00",
   "info": {
    "refreshed": [
-    "melco",
-    "mgm"
+    "galaxy"
    ],
    "skipped": [
     "sjm",
-    "wynn"
+    "melco",
+    "mgm"
    ],
    "errors": [
-    "galaxy",
-    "sands"
+    "sands",
+    "wynn"
    ]
   }
  },
  "financials": {
   "ok": true,
-  "updated": "2026-12-24T22:53:05+00:00",
+  "updated": "2026-12-25T05:59:08+00:00",
   "info": {
    "companies": 6,
    "errors": []
@@ -90,10 +90,10 @@
  },
  "news": {
   "ok": true,
-  "updated": "2026-12-24T22:53:26+00:00",
+  "updated": "2026-12-25T05:59:29+00:00",
   "info": {
    "requests_ok": 12,
-   "new_articles": 8,
+   "new_articles": 13,
    "errors": []
   }
  },
