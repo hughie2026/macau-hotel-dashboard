@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:46:30+00:00",
+ "updated": "2026-12-25T22:53:56+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-25",
@@ -552,13 +552,13 @@
     ],
     [
      "2026-12-25",
-     1
+     4
     ]
    ],
-   "total": 471,
+   "total": 474,
    "by_lang": {
-    "zh": 313,
-    "en": 158
+    "zh": 315,
+    "en": 159
    },
    "publishers": [
     [
@@ -603,6 +603,27 @@
     ]
    ],
    "articles": [
+    {
+     "title": "華僑報",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45VVBRSVRtUlNHVmhQQk1VdmlQZ3pPZkcwYUtQa0FCVkEtdDdHTHVxQk5KVjFQdDBvV0dWY0FyYXVlVnVxclNZYlA5RDNTc3dIN0ZxbWNHTjI?oc=5",
+     "source": "華僑報",
+     "lang": "zh",
+     "date": "2026-12-25T19:24:54Z"
+    },
+    {
+     "title": "Live Sands China Ltd. (1928/HKD) Technical Analysis",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmQURiZm1LOHVPRTQwZGpOR2tSM1ZKYUZWOWsxUklsODY3TlZjT0xSbHZTNWRaQzQ4c3Jmd1poY0RxQV80ekFqRHNJSW9mbl9HbE9VdlYxaGFwUGhaUlR3Q1otOXVZYU5tTDA4d1QtOA?oc=5",
+     "source": "Traders Union",
+     "lang": "en",
+     "date": "2026-12-25T16:11:10Z"
+    },
+    {
+     "title": "男星開唱「慘遭沙粒活埋」！台下觀眾竟笑出聲 張敬軒澳門演出影片掀論戰",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxU2pzbC1LeGRhd19UMEZTdGdqNlEzOWNsVTJTVTYwdFlmLVU1UzhXMDE0SlNTQlRlYVY4WHJVc2JZOS12NnNrZGN4cTFSbVZDcEZBWnlKVVFpWnl6SDlrUTRMc08?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "lang": "zh",
+     "date": "2026-12-25T13:18:00Z"
+    },
     {
      "title": "毛戈平澳門首店開業 東方光影美學登陸澳門威尼斯人",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84T2lkRUZUOG9Jb05rSHFvZC13WVZHeFFzM1F6TFgzMHNIdkM0clMtM2VtWHBaRkdvQmVXMUI2ekZGUmZEbzlsVVJrQTR1YWJ5VDJMRVNNc3ZUVmdNNUhCYQ?oc=5",
@@ -651,27 +672,6 @@
      "source": "澳門力報",
      "lang": "zh",
      "date": "2026-12-23T09:12:00Z"
-    },
-    {
-     "title": "Sands China brings regional voices together",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMW1kYlhjZFVUcmQ3VTRSYW9BUGM1U3Nockl6TVl3d19lWVlYZF9HbHI2Y1VpYUZIZHNBczZBcjh5SkZfemhscnhITnc2NUY2Zlg4WnNhR21NYUFaZzAzWm81NTcwRGVUeTVRNW5lOG9OMHBtTTFnLUNkc3I2dTJRU0pnWUtyMFRvSDFVWDBYandZMWRmb3N3dmE5REVzZVNu?oc=5",
-     "source": "Plataforma Media",
-     "lang": "en",
-     "date": "2026-12-23T04:01:52Z"
-    },
-    {
-     "title": "金沙中國表演藝術計劃「金沙中國無伴奏音樂祭2026」圓滿舉行",
-     "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOMVpzWHlCRE5NRGtGVzg0c3VNeXc0R1VOQ0NmdDl3N29OMVRPam5WdWJwT0VCeGxtdU83QUNXcm1yN2J4eTgtNzhOeDRnbmp1U01PTlV4eENDTVB6YUJLVmhYbFBUd1JPaktyTjFTVG9ESm9CVTczQWdKZHhvT3M0ZDczWHVUX25yZHdYMmJCWjFkdUV1SFZRTkowVzYxamVPNV9wRURBbjZhVWF0eWl5UDB3S3VBd2VWVHJhQ3h0YTdvQkxOVUUybE5la2ZzTE9FSkRzbjkyd3hHcFdJYmYwWFNxNUp0S0lQYzg1MzhyTWVneXp1WmprUzgwS2ZyaVNadjBZTDlEd0Z5MlZhcEtBYlI5dGM4bUt5eE5yX2NIeEFqWjh6ajlRSFBzNFktTlcyWnRCTG1hRC1heEE1X1l2bklfUVB5dGdOMnJBNF90Z2FRaUFXbzZzX0hOMVZUYS1ZOVFVMXVRNmdPYmZo?oc=5",
-     "source": "Plataforma Media",
-     "lang": "zh",
-     "date": "2026-12-23T04:00:47Z"
-    },
-    {
-     "title": "NBA China Games Return to Macau with Upcoming Portland Trail Blazers vs Indiana Pacers Clashes",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTy04TG1DUjlzSkZ5aTItWnNjMFdiVm5OUDUyQWc0NkFrMm5FUU9qZUxKZ2k5UHVVdVNYZVVuYU11eV9jRS03dE9mdkRxSVJGVFVmN0ZUWmJQeWM5elcyQXBZNkdId1NIMGlxYm8ydC1XY3JGNEVwYWRnYmd5OWoxUzV2XzMxTGZBY0g0MGI4QnlYeHJWSkY1UUJGc0JQNGhKVWNtMGtpbmJqQXBLUWdwTVdteHpoa1VjRDJCenlhNEV2V0k0eDRnUw?oc=5",
-     "source": "Gambling News",
-     "lang": "en",
-     "date": "2026-12-23T03:21:00Z"
     }
    ]
   },
@@ -867,7 +867,7 @@
     ],
     [
      "2026-12-20",
-     8
+     9
     ],
     [
      "2026-12-21",
@@ -879,21 +879,21 @@
     ],
     [
      "2026-12-23",
-     3
+     4
     ],
     [
      "2026-12-24",
-     3
+     4
     ],
     [
      "2026-12-25",
      1
     ]
    ],
-   "total": 481,
+   "total": 484,
    "by_lang": {
-    "zh": 322,
-    "en": 159
+    "zh": 324,
+    "en": 160
    },
    "publishers": [
     [
@@ -902,7 +902,7 @@
     ],
     [
      "澳門廣播電視股份有限公司",
-     36
+     37
     ],
     [
      "TradingView",
@@ -953,6 +953,13 @@
      "date": "2026-12-24T21:39:29Z"
     },
     {
+     "title": "The Story Behind Melco's Latest Earnings: 3 Takeaways",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWtfYmdIQ01jMlpMLXBiVGJqUFY5MFlGWXZ0MkJzdjFBeWNHZGZYTW1Xc1dCakxXZ0J3VkNtSURiVF9iOXhlRmRrVUNvNEpwRnBBUWlqbW82bFY5QXBHMTFHUHUwSW80ZEFJc1dQWHdoTXloQk9PWU5KanRUYmlld2dXdmNIdThfYzBkR1RudG1hTzlUb1BabTdCX0pxT2ZCblE?oc=5",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "date": "2026-12-24T21:20:02Z"
+    },
+    {
      "title": "​何猷龍：積極配合適度多元發展策略 加強「旅遊+」融合",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6d0R0UWY5QzlwY2djR0JZZDFnX0ptNHJBWmNMVjZJMU14QWNibElMdU50MWxlclVrNmNfTWZaTWtFRjZPUHhqSjR2S2J4V2cxTUoyenBn?oc=5",
      "source": "大衆報",
@@ -981,6 +988,13 @@
      "date": "2026-12-23T08:00:00Z"
     },
     {
+     "title": "基孔肯雅熱患者曾訪澳 3風險區將滅蚊",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWtjbG5GbGZVNU5Gek5CSzRTVFUzM3ZkY00wbGYwY19SazdBc0EzYWNXVXJqdm5MdTMwR3Z1N2RWZGxWMExJbGR4Z0ROZE5uNDNPT21lMEVvcnlqMVV1R0RrSTBieHVpbVp4TFBZZkJSNkhGTjl5c0h6em5ucm1NbEZxcXljZkxnQU5CSklobzdyVm9YTlAweWJ3?oc=5",
+     "source": "澳門廣播電視股份有限公司",
+     "lang": "zh",
+     "date": "2026-12-23T08:00:00Z"
+    },
+    {
      "title": "至早上11時11.5萬人次入境",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSW5fZnZrY3hMbVNkSE8ya3JtcUhuVVNfcWFYbkE0eC0ycDBHQ1B2R2ItbEhfUUdZZVRESlZyUEV3UFFDQXFNV3BvWDlnNlZkSkpuZ2Q2bjRsWXVzU1JBUkZXXzB0Wi1NOU5EZjhxM2dhZ05uWV9iQldEdFFYei1hTEdKMzRSbmFFLWlKell1R0JkbGJiQkRUTHl1SElGcENZ?oc=5",
      "source": "TDM",
@@ -993,20 +1007,6 @@
      "source": "澳門廣播電視股份有限公司",
      "lang": "zh",
      "date": "2026-12-22T15:31:27Z"
-    },
-    {
-     "title": "新濠博亞第三季淨收入3.4萬美元",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXBIXzhIYWctMk1EbTBqUG5BSmN4MDFTLV9KN2FaSFdqa0hCQktCV1RxSVV1SzE3Wk1QZTRDOFFIYlVFR1p0VFhfWlBuYVltZUFKa3NocEU1T0FaQ21FODJmUU1OX09TNVNSRktEd2V5X2ZOc0pXeVJZWXB5OTFybmkwRjg3N0tybEtvbGdnQkJTQzN0Q2hmd0tyQjFXbEk?oc=5",
-     "source": "澳門廣播電視股份有限公司",
-     "lang": "zh",
-     "date": "2026-12-22T15:09:49Z"
-    },
-    {
-     "title": "中央政治局會議 部署甘肅抗震救災工作",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSWZXVGNMWmhzem85eGVvQzVHbEZMeDl2aDVrNjdGZWJyUTF4Q3R2MlVuR29hVmdOMzdnWGhBOVdNTG1DTkNWSUtXV05JbGZ0T1B5eXRKZFNNZFRyb2F2YjZpNFBtZ01IU0ZfYklXTEdTRkl6Qm1lWFFSWmpXTlBkbE02XzY1NGc?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-22T09:30:00Z"
     }
    ]
   },
@@ -1214,7 +1214,7 @@
     ],
     [
      "2026-12-23",
-     6
+     7
     ],
     [
      "2026-12-24",
@@ -1225,9 +1225,9 @@
      1
     ]
    ],
-   "total": 444,
+   "total": 445,
    "by_lang": {
-    "zh": 276,
+    "zh": 277,
     "en": 168
    },
    "publishers": [
@@ -1245,7 +1245,7 @@
     ],
     [
      "澳門廣播電視股份有限公司",
-     42
+     43
     ],
     [
      "澳門會展經濟報",
@@ -1323,6 +1323,13 @@
      "date": "2026-12-23T08:58:41Z"
     },
     {
+     "title": "基孔肯雅熱患者曾訪澳 3風險區將滅蚊",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWtjbG5GbGZVNU5Gek5CSzRTVFUzM3ZkY00wbGYwY19SazdBc0EzYWNXVXJqdm5MdTMwR3Z1N2RWZGxWMExJbGR4Z0ROZE5uNDNPT21lMEVvcnlqMVV1R0RrSTBieHVpbVp4TFBZZkJSNkhGTjl5c0h6em5ucm1NbEZxcXljZkxnQU5CSklobzdyVm9YTlAweWJ3?oc=5",
+     "source": "澳門廣播電視股份有限公司",
+     "lang": "zh",
+     "date": "2026-12-23T08:00:00Z"
+    },
+    {
      "title": "澳門有勁多聖誕樹打卡睇著展覽🎄🖼️順便入嚟拎購物優惠！唔該💝",
      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMjQ1Q0JuTlEyX2xBZW9TQXJMNFBZVEFxTjJtSGk5S0I1WGMyWkluQkd2YS0wRVZGeHc0VlZrRjJpMDNxMnlMNEVBSUhzZTRsZlRmdVVidUtPbmY3RkY3N084UTBSVXJmTDN4XzBKYXNkaXBLdGNCRHdIWk1CR09scUNYSTVGajVOLUF0M0NjVUFjRXdJcXpHZDh2Y1NTREIxM1RkOEp5OEI0T0dSY2JLRjB2QU5qeDlFRjlYQ2hQYTNodjk5TjRyWEl1ZlZBbTVmemZMNUFLUGpwMUVaNGRJQ090SjFrZmJtYVlmaEVnMnl5QkREWXZFY3hpeUpVZmFDSjQxdGRtYUpKSnJLVVRJMFdiYUg2ZGFwdFVkVzBIM1doTlkwVFNaMjN3RzVFWHpYWmVqejVMUEhHRUExeUs4eTc3di1vRV9sanZDcXZzUUZXUQ?oc=5",
      "source": "U Lifestyle",
@@ -1335,13 +1342,6 @@
      "source": "Casino.com",
      "lang": "en",
      "date": "2026-12-22T11:47:03Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股漲近8%，大行看多+政策託底",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5S0JDNUkxblV5bU5feHkwNzJGbU1BV0d4RjdqM1hXbG1yanpNUWw1NU16OG9OaGhzemZhRjlXbmJXdHB5SDFwZnhkRE44czFmUnRTVnJCdVJ4eUl0cTAyVkN6cFRKYk03RjJCRTR6aw?oc=5",
-     "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:00Z"
     }
    ]
   },
@@ -2016,7 +2016,5 @@
    ]
   }
  },
- "errors": {
-  "galaxy:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Galaxy+Macau%22+OR+%22Galaxy+Entertainment%22+OR+%22StarWorld+Macau%22+when%3A7d&hl=en-US&gl=US&ceid=US%"
- }
+ "errors": {}
 }
