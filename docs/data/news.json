@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:00:58+00:00",
+ "updated": "2026-12-26T21:49:27+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-26",
@@ -221,13 +221,13 @@
     ],
     [
      "2026-12-26",
-     2
+     3
     ]
    ],
-   "total": 419,
+   "total": 420,
    "by_lang": {
     "en": 159,
-    "zh": 260
+    "zh": 261
    },
    "publishers": [
     [
@@ -278,6 +278,13 @@
      "source": "TradingView",
      "lang": "en",
      "date": "2026-12-26T03:37:18Z"
+    },
+    {
+     "title": "亞洲50最佳酒吧來高雄！澳門6大名吧跨城客座 1月連三天登場",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zWEhZQXBGV1R1UXBhMzhWNlBPWFhKZGxNSlRLdTNkTWltWmlLUWpNdjhueEJDN3ZXaHBZZUtEVXlZWUxndnVNcUZIOGZwQXJGSnllS3huRHc3cFdla200U1Nn?oc=5",
+     "source": "udnSTYLE",
+     "lang": "zh",
+     "date": "2026-12-26T03:19:45Z"
     },
     {
      "title": "亞洲50最佳酒吧來高雄！澳門6大名吧跨城客座 1月連三天登場",
@@ -334,13 +341,6 @@
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-24T00:48:00Z"
-    },
-    {
-     "title": "Galaxy holds workshops on sustainable hotel and dining practices",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR3JOdDd0UkQ4OUdiaExlcS1RNC1fZzQtRkwwVm53YW5laVh0bVBrVnVqNXh4TF9aVzh2ZzVWNFRwaTktamVScEVSWEFlOVlPSWpPYzNOZXh6V0FXaFFvQjREeDJMcHNaS0V6VGtyWTB0Z1FVTk1JNXpGLXJJTE81ZGhVSVFVNnZzWEZPNUFtTkFrcEpmd0Y5c0t2b1ZuYnpBb1E?oc=5",
-     "source": "macau daily times 澳門每日時報",
-     "lang": "en",
-     "date": "2026-12-24T00:31:01Z"
     }
    ]
   },
@@ -875,7 +875,7 @@
     ],
     [
      "2026-12-20",
-     9
+     10
     ],
     [
      "2026-12-21",
@@ -895,16 +895,16 @@
     ],
     [
      "2026-12-25",
-     2
+     3
     ],
     [
      "2026-12-26",
      0
     ]
    ],
-   "total": 486,
+   "total": 488,
    "by_lang": {
-    "zh": 326,
+    "zh": 328,
     "en": 160
    },
    "publishers": [
@@ -914,7 +914,7 @@
     ],
     [
      "澳門廣播電視股份有限公司",
-     38
+     39
     ],
     [
      "TradingView",
@@ -950,6 +950,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "⛄ 新濠影滙冰FUN嘉年華",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPR1NYVzFnS1FRU0xoZjJGLTZMZjJDNWxsaVdLR0RXMGxocGhfaS03M29nSlBjaGRYZHF1azRkaEd5dVlVUWxtX2JDamx1X3FFc1lfQ3NHanVtMVlrRlhnLWY4Z2dLcm41SlZQbE1QTFRGWDZXZWFDTUJYem1fbDJvWENjYUs2QVJNbWkwVzIyUGIxX2RVNFo0bkgxRV80RUZHXzZQN2JPU2I5eFdVTWhaTEpFTmIwaE1JSHRTYWhlVldyUDFtMWprRk5MZ1hzTkFQVkszSFZ0azFscDVRSUE1Z2s1UFlaSzNlc0NtWFRfVnVuWk1uYzRsZ3djQ29xMm9iaURTY2luSXZsWndMVkFicG9GdHRvQjhHQ3FJYWxGQjVGR3pLZ1l1MFlTZUU?oc=5",
+     "source": "U Lifestyle",
+     "lang": "zh",
+     "date": "2026-12-25T13:44:08Z"
+    },
     {
      "title": "聖誕倒數月曆竟有「夫妻情趣版」！法國人妻好奇問1事 郭彥均妙回：老公會很害怕",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43Vlg3QUhESld1cFlnTF81a240UV9hNmt2cDg0ZUJPZ3M1M0FXLXJLZ1RYdkxtd192Q1FMaWJxZGlEUTU3Y3V3empNOXJMNERWLXo3cmx1RGpYeXdVQnFqbUd5UXQ?oc=5",
@@ -1012,13 +1019,6 @@
      "source": "澳門廣播電視股份有限公司",
      "lang": "zh",
      "date": "2026-12-23T08:00:00Z"
-    },
-    {
-     "title": "至早上11時11.5萬人次入境",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSW5fZnZrY3hMbVNkSE8ya3JtcUhuVVNfcWFYbkE0eC0ycDBHQ1B2R2ItbEhfUUdZZVRESlZyUEV3UFFDQXFNV3BvWDlnNlZkSkpuZ2Q2bjRsWXVzU1JBUkZXXzB0Wi1NOU5EZjhxM2dhZ05uWV9iQldEdFFYei1hTEdKMzRSbmFFLWlKell1R0JkbGJiQkRUTHl1SElGcENZ?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-23T06:27:43Z"
     }
    ]
   },
@@ -1577,13 +1577,13 @@
     ],
     [
      "2026-12-26",
-     1
+     3
     ]
    ],
-   "total": 354,
+   "total": 356,
    "by_lang": {
-    "zh": 210,
-    "en": 144
+    "en": 145,
+    "zh": 211
    },
    "publishers": [
     [
@@ -1629,11 +1629,25 @@
    ],
    "articles": [
     {
+     "title": "The Human Side of Luxury",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZVzY3a3lwbjgzSXF1c09QVzM3eUVjYmRLd1lINjdiMHhPMmtDaGFLSm14VWxwREJVTlBVT2k1N05jR0NSb1o1RHlDSlc1TG85TjNlN2RUSUFrTjFTYklkbWxRWmdrT1dGUXc?oc=5",
+     "source": "GGB Magazine",
+     "lang": "en",
+     "date": "2026-12-26T11:38:31Z"
+    },
+    {
      "title": "亞洲50最佳酒吧來高雄！澳門6大名吧跨城客座　1月連三天登場",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HRy1QejVnRlNTREczUXJRMW5RbUVLY2VIalpDalZfMDAxQWlYYVhTQTlVM3ZZUVlvOEN4RXE2ZEJwa2FXbHJZZVo1ME1mOXlEYkNfU0lXUVBaZURsTHZNQWdn0gFiQVVfeXFMTUdHLVB6NWdGU1NERzNRclExblFtRUtjZUhqWkNqVl8wMDFBaVhhWFNBOVUzdllRWW84Q3hFcTZkQnBrYVdsclllWjUwTWY5eURiQ19TSVdRUFplRGxMdk1BZ2c?oc=5",
      "source": "經濟日報",
      "lang": "zh",
      "date": "2026-12-26T04:34:03Z"
+    },
+    {
+     "title": "亞洲50最佳酒吧來高雄！澳門6大名吧跨城客座 1月連三天登場",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HZV8zeGNDQV9lNmlCdFI0UXRVSTlzRUp3alRGS1ExZjF0ZzVTenZnUWxTTVJzckloRFlmX2VIOFliSXpVVk1kSW00eDNXdGVMZ3ZvNDdkYlVBN1BfZFlvN0lB?oc=5",
+     "source": "udnSTYLE",
+     "lang": "zh",
+     "date": "2026-12-26T03:13:01Z"
     },
     {
      "title": "兩大投資主題：AI革命及高實質利率時代！2027年如何部署",
@@ -1683,20 +1697,6 @@
      "source": "TradingView",
      "lang": "en",
      "date": "2026-12-22T18:03:49Z"
-    },
-    {
-     "title": "The Star",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcEIwRlJ6cGplek45SWUwcloyNGFJWXhDbElkbVpTbzltSjFmV3c0V2pheWdHcHlGaXBCbmpHVUFxV2hsRzFydFVNOUQ0ejd2THBGQThmSkJWZ3Q1SVFzR2dJeElpU0dVYjNXd3NlWVJCYXpOUHpqbm5oYnR5ZUlWNVNaSFJNVlNsZ0ZBal94RF80bWhtX25DWFhRbkVZWVg4SjhnOWViYUZaUFZUSGpJczduQ2JkUzZ5MWphVnRYNUxQTFpzZVlTYl9lYWc4NndpM3hzX3B4QXR3RzVtR25iZ2hGdjRiY3lJcFJNeUNaaHd4clRSZzFoclF3?oc=5",
-     "source": "the-star.co.ke",
-     "lang": "en",
-     "date": "2026-12-22T11:03:59Z"
-    },
-    {
-     "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUjhGT2hyVGJ0aTFieTlLZ19EOTBKTXI2RjJVakNKcWdWTmtvNGpaSmJSU0R5SGZ1dlV6Qjlja1VzZXlad3JLblVSeVE5djJHQ01nZHVxMkw4WXU0Q0l3NXdHWnNPVnpzWVE?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T09:17:49Z"
     }
    ]
   },
@@ -1896,7 +1896,7 @@
     ],
     [
      "2026-12-21",
-     4
+     5
     ],
     [
      "2026-12-22",
@@ -1904,7 +1904,7 @@
     ],
     [
      "2026-12-23",
-     3
+     5
     ],
     [
      "2026-12-24",
@@ -1919,9 +1919,9 @@
      0
     ]
    ],
-   "total": 244,
+   "total": 247,
    "by_lang": {
-    "zh": 156,
+    "zh": 159,
     "en": 88
    },
    "publishers": [
@@ -1935,7 +1935,7 @@
     ],
     [
      "TDM",
-     19
+     20
     ],
     [
      "澳門日報",
@@ -1996,6 +1996,20 @@
      "date": "2026-12-23T08:00:00Z"
     },
     {
+     "title": "澳博控股第三季收益52.87億港元",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaGIwVjNyRkFXYUxjTERXSnRtRFNrRDN1b0dBQUFlYllaM0NXcWdJWjJoSGdYUnBIcG53UlZUZlgzZG95ckNudWtUTTlkRXVJUi1pQmpfYUdFcEdpUEMwN3ZrRTA1cDN3QU5PU3JYMEtGSFNrWkVjaFQtSTIydlNJSzRGQ3RGM01VWFplZkJfUi1ENXFmbGNTVEh3RVpPUk0?oc=5",
+     "source": "澳門廣播電視股份有限公司",
+     "lang": "zh",
+     "date": "2026-12-23T08:00:00Z"
+    },
+    {
+     "title": "銀娛第3季經調整EBITDA按年升1成",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Y3pUdGxfVEdwTHdXWVBFcHRFYjhPZEtwTWhvc1BhbER2LUJJUU5sREYycUlhVlJFZzh5Q0NRZUNia2VqMzNtX0U0eXB0MnJWclIwNGZsRTQtUQ?oc=5",
+     "source": "澳門廣播電視股份有限公司",
+     "lang": "zh",
+     "date": "2026-12-23T08:00:00Z"
+    },
+    {
      "title": "Bestie Expands Reverse Run Phenomenon Globally",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1V3bE51Qm1sQXZ5U2VZMUdxOUp2dTEyU2xuSjhRbU4tMGVxZkVtNkZwWGVuSHdTTjl5MWRLQS1jNE9CdTlwblJIcmZ0VXF4NnFva2ZCazJscmhxMUtrZmdJQzBwVkJiUVZ3UkpnRTN3SHhXcTRNNzlaSk1HTmV4OWxhcmNCWURWaHlGVzNn?oc=5",
      "source": "조선일보",
@@ -2022,26 +2036,9 @@
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-22T09:17:49Z"
-    },
-    {
-     "title": "《萬千星輝頒獎典禮2026》最佳新晉藝員十強候選人會見傳媒鄧凱文手持海報朱古力落力拉票| Event Zone",
-     "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxNOGV2OXRYSk82UDhWdGZZWlNlYThVSmR2NWtrQUFDNzRnVnloS3AtNml0bjlLbTdpcUR4YlBNSkhzXzVaQVpoYVdieG4tMDhUUXRWMzI3ekN1cEM1dGRHODVjcmdUZ3Rxb0o0WjJvTGlvOVVjY0UzRHVlS3l1VWN4MzJmcWE5MlhWbUNZRnNvLVVRQkJ2ZnBjamdRdXExU3pqdW9xaWt2WVhjaDBQUEI5bm9wVEYxS1ByUV9DRlhuS3VselRWLV8ydUlCb253S1JPMkF0aUw0ZXVQZEd1cUEtSk1tb0pJOW1McmYyTzBfRjZsRjRfSXJFem5zNm5IMUNQLUpRckwyTEVESWJnV3lCQUtWX3duWTU1VGFsVDJndU1JTWNfc1Zfa1o3cEpHUUtPbHlpdjEyOXlabDhtZWJXX1U3M0dXdjVWUlNxRUlzRFkyRWFyM0hrSi03Ty15STlJYXIyakhxc0psd3EwRW5oWnI2Y2o5X3gwbkNWMkdGZXRKMnNJcE1peFpBWmtINWNhaGNWRVlod3YwOFh2SnNqY01KVVZHUmdGNW9TOFNiOHlQa0RyY2dBMzlVNjFzY05UcEJ2dzFlQzhKZFl2aUh4TmFzQXVXRzY1RG9qb2lEUF9XeUExNmlqYjdwNGFaV0NDOHhvUXpmaEFVN1E3T2U4bUpOQTAxU2l0NjVMeExUSjMxbkp3MTQ2UGI4aTJSalFDXzh5X3NZdnE?oc=5",
-     "source": "TVB Anywhere",
-     "lang": "zh",
-     "date": "2026-12-22T07:11:31Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股升近8%，大行看多+政策託底",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xdmFDeENzX1drRjd0Szc4YVlPYjVaWV9LZk15MXdtTnI3VWI2V3J0UXZyNUlOZzNORVpiV1A4OWZlTk5HVGVGUDlWYXdodWtZajl2ZzVjQTJhcUhrMVl3cFMzejJ0cUtCcWc?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:24Z"
     }
    ]
   }
  },
- "errors": {
-  "wynn:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%B0%B8%E5%88%A9%E6%BE%B3%E9%96%80%22+OR+%22%E6%B0%B8%E5%88%A9%E7%9A%87%E5%AE%AE%22+when%3A7d&hl=zh-HK",
-  "sjm:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22SJM+Holdings%22+OR+%22SJM+Resorts%22+OR+%22Grand+Lisboa%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
- }
+ "errors": {}
 }

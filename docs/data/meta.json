@@ -1,14 +1,14 @@
 {
  "osm": {
   "ok": true,
-  "updated": "2026-12-26T13:00:20+00:00",
+  "updated": "2026-12-26T21:48:48+00:00",
   "info": {
    "hotels": 115
   }
  },
  "pageviews": {
   "ok": true,
-  "updated": "2026-12-26T13:00:31+00:00",
+  "updated": "2026-12-26T21:48:56+00:00",
   "info": {
    "articles": 12,
    "missing": [
@@ -20,7 +20,7 @@
  },
  "stocks": {
   "ok": true,
-  "updated": "2026-12-26T13:00:33+00:00",
+  "updated": "2026-12-26T21:48:57+00:00",
   "info": {
    "tickers": 6
   }
@@ -63,28 +63,26 @@
   "last_error": "未設定 SEC_CONTACT，已跳過（可選）"
  },
  "gdelt": {
-  "ok": false,
-  "updated": "2026-12-26T05:54:31+00:00",
+  "ok": true,
+  "updated": "2026-12-26T21:51:43+00:00",
   "info": {
    "refreshed": [
-    "melco"
+    "mgm"
    ],
    "skipped": [
     "wynn",
     "sjm",
-    "mgm"
+    "melco"
    ],
    "errors": [
     "galaxy",
     "sands"
    ]
-  },
-  "last_error": "RuntimeError: GDELT 本次沒有更新任何集團。錯誤: {'galaxy': 'RuntimeError: 請求失敗：ReadTimeout', 'sands': '連續 3 次連線失敗（ReadTimeout）'}",
-  "last_attempt": "2026-12-26T13:01:39+00:00"
+  }
  },
  "financials": {
   "ok": true,
-  "updated": "2026-12-26T13:00:40+00:00",
+  "updated": "2026-12-26T21:49:06+00:00",
   "info": {
    "companies": 6,
    "errors": []
@@ -92,14 +90,11 @@
  },
  "news": {
   "ok": true,
-  "updated": "2026-12-26T13:00:58+00:00",
+  "updated": "2026-12-26T21:49:27+00:00",
   "info": {
-   "requests_ok": 10,
-   "new_articles": 10,
-   "errors": [
-    "wynn:zh",
-    "sjm:en"
-   ]
+   "requests_ok": 12,
+   "new_articles": 8,
+   "errors": []
   }
  },
  "esg": {
