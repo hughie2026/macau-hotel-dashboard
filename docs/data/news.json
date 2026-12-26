@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:52:15+00:00",
+ "updated": "2026-12-26T13:00:58+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-26",
@@ -213,7 +213,7 @@
     ],
     [
      "2026-12-24",
-     4
+     7
     ],
     [
      "2026-12-25",
@@ -224,10 +224,10 @@
      2
     ]
    ],
-   "total": 416,
+   "total": 419,
    "by_lang": {
     "en": 159,
-    "zh": 257
+    "zh": 260
    },
    "publishers": [
     [
@@ -267,7 +267,7 @@
      10
     ],
     [
-     "富途牛牛",
+     "AASTOCKS.com",
      7
     ]
    ],
@@ -294,11 +294,32 @@
      "date": "2026-12-25T06:28:39Z"
     },
     {
+     "title": "銀河娛樂 | 0027.HK 股價走勢與即時報價",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0taUtMcjY3VGV5elIwUEFCbXRza2xIQ3k3MVBQN2hPYndBTXlqX2lxUk5QRllMbEdSNjZ6dUJCV0pxTDBMYmliT045YmJSSjM4RnFsag?oc=5",
+     "source": "BigGo 財經",
+     "lang": "zh",
+     "date": "2026-12-24T08:00:00Z"
+    },
+    {
      "title": "銀河娛樂(00027)出現大手賣出53.5萬股，成交價$30.94，涉資1.655千萬",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnAteFdCOVhPRE5uVzU5a0tkVmd6RVJCT3diNGtqd0NJWkZndHJkY3VkYVVwdnRKLTczWUdRMURQV0U2N1dWekdhTTlGTHVIOGpXQk40Sm41TXlsSTRIWlBPNE5vTWpRVnVYcjhDMThDVHFTN3Q0R1ZrTEt0UHRtOHhEUTAtRDI5Zm4yYQ?oc=5",
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-24T04:08:00Z"
+    },
+    {
+     "title": "銀河娛樂(00027)出現大手賣出53.5萬股，成交價$30.94，涉資1.655千萬",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSXBJeWdnSEY5bldLSzRBdlNkeUhVVk9oZTIwT2IwZFdvX3k4S3dxLURoT0p4SGdJWkRpeUpPc1ZOMWsxNElBVTZlWm9wM0pXSGNLUk1IR1plS20wYlc3Ym83SnNxTktINkJKMlR3UGZTaVpCTnZCSTBFOXZhWUhRd0JQMGNfdw?oc=5",
+     "source": "AASTOCKS.com",
+     "lang": "zh",
+     "date": "2026-12-24T04:08:00Z"
+    },
+    {
+     "title": "銀河娛樂(00027)出現大手賣出32.7萬股，成交價$30.96，涉資1.012千萬",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS2pPaTdhbldjODZUSGhaRUhveVVHTGt0cUtJQjdRTkR2MVhDbTVGb0dqclF5M1RWTjdOdHFjTVB0N29ZXzA0MUEtb0hxT1JPSmhCNExaMUFsZmM5cmFwdGVUWWRkS2dtS2tLaUtHREdVSUlsaTRUTkgzcGFDLTRidUFFX0c3UQ?oc=5",
+     "source": "AASTOCKS.com",
+     "lang": "zh",
+     "date": "2026-12-24T03:17:00Z"
     },
     {
      "title": "《AI》銀河娛樂(00027.HK)出現「頭肩頂」技術圖表形態",
@@ -320,27 +341,6 @@
      "source": "macau daily times 澳門每日時報",
      "lang": "en",
      "date": "2026-12-24T00:31:01Z"
-    },
-    {
-     "title": "珠寶級黃金進入頂奢場域",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CLWlXQ2Jfbk1TWG41cmR0M1FvakhxalYwcTM3VUZaYkZjV0QxNjFCdHpfUHVNWWJoc0ltQWRIa3FLVDhQTlc0bXVzNVNMSjBDU090NTFaSEh5NHZpM3c?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-23T13:11:30Z"
-    },
-    {
-     "title": "君佩黃金澳門首店入駐澳門銀河",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObkRSN1l6V1k4c3ZPQWt0ZThtbmo3R3I4YVlPUFdlUUp0b2k5b29NSmRPMGtfVjk1eXJ0ZDNXbDk1MnFaVVg2WGNBRGp4cWxWTHFLZ2ZBLW54eG1Ta2hOY2xGWVdYR3lVY0xGN1RmS0EyTUxUT1lDSVRUeXV6Zkl2Z2VZTnJlbEtwR0FUYi14MDBISlJrOXpmd2w5M0RENkh2elpGNTZqTkFJcFlmbGxzMzV5MnVJTHZmTUxTeUUwcGdCSDJqMW1ZNkNYYnZpOC0wODhucHdzdHctWnpielI2QkpTMVZ1emZ4UDhmdHVFU3Zvdmlf?oc=5",
-     "source": "新華澳報",
-     "lang": "zh",
-     "date": "2026-12-23T13:00:47Z"
-    },
-    {
-     "title": "珠寶級黃金進入頂奢場域",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44dGNrNnMtWkdkcm0talZtZ04zZXZiZi1OdFIwSDE5ZDVDWlU4NDI1SUFrcElzd2JVT2pfUVREYk96MDRJZEJQaHBfbkE1ZUk4Tmx4ZTVVYi1Fd1Ro?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-23T12:31:47Z"
     }
    ]
   },
@@ -540,11 +540,11 @@
     ],
     [
      "2026-12-21",
-     3
+     4
     ],
     [
      "2026-12-22",
-     16
+     18
     ],
     [
      "2026-12-23",
@@ -563,15 +563,15 @@
      1
     ]
    ],
-   "total": 478,
+   "total": 481,
    "by_lang": {
-    "zh": 319,
-    "en": 159
+    "zh": 320,
+    "en": 161
    },
    "publishers": [
     [
      "TradingView",
-     45
+     46
     ],
     [
      "AAstocks",
@@ -883,7 +883,7 @@
     ],
     [
      "2026-12-22",
-     10
+     11
     ],
     [
      "2026-12-23",
@@ -895,16 +895,16 @@
     ],
     [
      "2026-12-25",
-     1
+     2
     ],
     [
      "2026-12-26",
      0
     ]
    ],
-   "total": 484,
+   "total": 486,
    "by_lang": {
-    "zh": 324,
+    "zh": 326,
     "en": 160
    },
    "publishers": [
@@ -914,7 +914,7 @@
     ],
     [
      "澳門廣播電視股份有限公司",
-     37
+     38
     ],
     [
      "TradingView",
@@ -956,6 +956,13 @@
      "source": "鏡週刊Mirror Media",
      "lang": "zh",
      "date": "2026-12-25T05:31:00Z"
+    },
+    {
+     "title": "陳祖泳 – 小眼睛看《水舞間》 ｜圍爐談藝",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOWFRfV3lLcGNkUlplS2dWSDNWRkxUQVBPQ01OUm5GSXVnWWo4MzNkM09Gd0lrLTI4Y3JOTXl3QnNEbnI2ZWhZcnVfcm9mLVBiZi1vUlRtX0NLUlc2WWgwWElmd0gxQVpJaHJKRnF4XzJKQkhwOWxEUHNIOXh5Nlo0bVpEbm81NG53MnZiTUpuMXdaZnBYYy1YV0dfX2FubkdORWJmTXR0Zk9WQ0lpNjBFWnU5LS1obUlPbUgxWFZBTWxuSTRHWmFJaTlyd1RhWWxHemR4V1JubkpKRjJsMnhUaXVnXzZ6cUhBdFAzV1NaaUZ2cWc0TzN4cWpKREwtT2FVRFlLcXBfRXpsNGNESV8ybXpiSk15UVJs?oc=5",
+     "source": "星島頭條",
+     "lang": "zh",
+     "date": "2026-12-25T01:00:00Z"
     },
     {
      "title": "The Story Behind Melco's Latest Earnings: 3 Takeaways",
@@ -1012,13 +1019,6 @@
      "source": "TDM",
      "lang": "zh",
      "date": "2026-12-23T06:27:43Z"
-    },
-    {
-     "title": "廈金大橋廈門段海上主線橋驗收具通車條件",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHlPeDFkRHFJU1dOWDB3REtQdGRzTmxUVFd0X0lzQXh4dWpxTnZ0TTVHSWZ2ejY0NXI2SDFaOHZjZHdJSUpTMlVPNV9QWXZIRTlWTmlraXdvY25IMU93NmxIeXRxaVJCSlZmVHU3NE5aQUJJbTc1RlVBVEljejFYQUtHRl92NEdfMlBxNzlR?oc=5",
-     "source": "澳門廣播電視股份有限公司",
-     "lang": "zh",
-     "date": "2026-12-22T15:31:27Z"
     }
    ]
   },
@@ -1234,16 +1234,16 @@
     ],
     [
      "2026-12-25",
-     1
+     2
     ],
     [
      "2026-12-26",
      0
     ]
    ],
-   "total": 445,
+   "total": 446,
    "by_lang": {
-    "zh": 277,
+    "zh": 278,
     "en": 168
    },
    "publishers": [
@@ -1292,6 +1292,13 @@
     {
      "title": "琉璃夢幻花園🎄聖誕樹裝置| U Community 社群平台",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTnVTcHh0WTAwMGRZYVVRUjN3Uk1lVTBrS1JOdVhBcEtFZGV0VVNKQ2E1MnRSQW0tNF8yUTJDTVBMVEYwYUlsT0dsa2RGMjU5blBwZFJyZmNFa3ljZ0U0MjU4OVRNRTQ2WksyUnpldTZqdU9Ec3Z3dFFUeDltYk5kOEl6Z2RkVXBkbnBNZElKYnE5VWhuMnh6Q3dmUy1QSTNlTXBZRWVybEJMVGgtekRzNWotVEV0MmYtUGJKUG5mNzFBMW5BQlZXZVdabkxFMmhiTEZ6RGtYU2FxZnJockQ0?oc=5",
+     "source": "U Lifestyle",
+     "lang": "zh",
+     "date": "2026-12-25T11:35:30Z"
+    },
+    {
+     "title": "琉璃夢幻花園🎄聖誕樹裝置| U Community 社群平台",
+     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOM1MtWWhkd212U1RnSFNKWm9iTmtZVlpCYmtWcHlVSEtsMlUybzloLXJvelloVW5JUlM1TDdOZ21lOVdjVmR2WWRMUlZEcWhOc0FMZUpmQ19VVHBnRFZ2VW1yY3pkZE5aQmpNZTA4RDQxcVM5NXZXYndtUU9iVkhIdmFxUXFfTDFQOHlWMVhUWE13cDBSaUNpRUZVVFVLWjAtaGpUdG5Qdm9TQVVjZVRVY3VTQVBlNUlOX3pBck8wR0xhd3FyVzlUd0tIMHR5OXFhMXhsMGxpbnlJNEozWmJUanAzakg4dE50VEtaVDlISFNnNW1ITlVWOGNWMml2WXFMTHo1aEdheHVmNWI3YlhwdDNfQmdsdnNEVzFBMDFabG1OYmF1UXR6VzJES21zeVpjMm9HR1lkak1rdy1oY3VBVGhWQ1hIeVhYU0xFSlR0Y1BabmN4TmI2NQ?oc=5",
      "source": "U Lifestyle",
      "lang": "zh",
      "date": "2026-12-25T11:35:30Z"
@@ -1351,13 +1358,6 @@
      "source": "U Lifestyle",
      "lang": "zh",
      "date": "2026-12-23T02:38:02Z"
-    },
-    {
-     "title": "Macau Concert Tax Returns With 10% Ticket Duty in 2027",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUZHUjhULWtHS2JBWlp0eEZUNnVRS0t2emJDTlhfTjhaaUkzRjEtTGcyVUtKMzNQREkzRkFtZ0JYcGhrazFzSjdZN3lDWl9HR3lrOGF6U1V0bno1aExhalVqRUpTb0hqU0lqTHJuUFBYenNQQVNId1VqR3RKUU5KR05oZ1U3MnY5b28zbDltRFhFMDdrOXc?oc=5",
-     "source": "Casino.com",
-     "lang": "en",
-     "date": "2026-12-22T11:47:03Z"
     }
    ]
   },
@@ -1904,7 +1904,7 @@
     ],
     [
      "2026-12-23",
-     2
+     3
     ],
     [
      "2026-12-24",
@@ -1919,9 +1919,9 @@
      0
     ]
    ],
-   "total": 243,
+   "total": 244,
    "by_lang": {
-    "zh": 155,
+    "zh": 156,
     "en": 88
    },
    "publishers": [
@@ -1935,7 +1935,7 @@
     ],
     [
      "TDM",
-     18
+     19
     ],
     [
      "澳門日報",
@@ -1989,6 +1989,13 @@
      "date": "2026-12-23T13:44:36Z"
     },
     {
+     "title": "澳博控股第三季收益52.87億港元",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaMUd1UDlCQnJyU2tXb0VTeGR2X01wWHFIZ21MVlVFV054LVU3MGpMY05IcmpnRTBkRzdhRUtVblVseEpsRTAwdHk1eGQ4cmc4WHNTYmpfWm1PQQ?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-23T08:00:00Z"
+    },
+    {
      "title": "Bestie Expands Reverse Run Phenomenon Globally",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1V3bE51Qm1sQXZ5U2VZMUdxOUp2dTEyU2xuSjhRbU4tMGVxZkVtNkZwWGVuSHdTTjl5MWRLQS1jNE9CdTlwblJIcmZ0VXF4NnFva2ZCazJscmhxMUtrZmdJQzBwVkJiUVZ3UkpnRTN3SHhXcTRNNzlaSk1HTmV4OWxhcmNCWURWaHlGVzNn?oc=5",
      "source": "조선일보",
@@ -2029,16 +2036,12 @@
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-22T02:37:24Z"
-    },
-    {
-     "title": "港股異動丨濠賭股反彈，亞博科技控股漲近8%，大行看多+政策託底",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5S0JDNUkxblV5bU5feHkwNzJGbU1BV0d4RjdqM1hXbG1yanpNUWw1NU16OG9OaGhzemZhRjlXbmJXdHB5SDFwZnhkRE44czFmUnRTVnJCdVJ4eUl0cTAyVkN6cFRKYk03RjJCRTR6aw?oc=5",
-     "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-22T02:37:00Z"
     }
    ]
   }
  },
- "errors": {}
+ "errors": {
+  "wynn:zh": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%B0%B8%E5%88%A9%E6%BE%B3%E9%96%80%22+OR+%22%E6%B0%B8%E5%88%A9%E7%9A%87%E5%AE%AE%22+when%3A7d&hl=zh-HK",
+  "sjm:en": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22SJM+Holdings%22+OR+%22SJM+Resorts%22+OR+%22Grand+Lisboa%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+ }
 }
