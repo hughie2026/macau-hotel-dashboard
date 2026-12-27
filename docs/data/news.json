@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:15:15+00:00",
+ "updated": "2026-12-27T22:16:03+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-27",
@@ -201,7 +201,7 @@
     ],
     [
      "2026-12-21",
-     7
+     8
     ],
     [
      "2026-12-22",
@@ -213,7 +213,7 @@
     ],
     [
      "2026-12-24",
-     7
+     8
     ],
     [
      "2026-12-25",
@@ -228,10 +228,10 @@
      1
     ]
    ],
-   "total": 423,
+   "total": 425,
    "by_lang": {
-    "zh": 264,
-    "en": 159
+    "zh": 265,
+    "en": 160
    },
    "publishers": [
     [
@@ -272,7 +272,7 @@
     ],
     [
      "AASTOCKS.com",
-     8
+     9
     ]
    ],
    "articles": [
@@ -319,6 +319,13 @@
      "date": "2026-12-25T06:28:39Z"
     },
     {
+     "title": "HKG:0027 - Galaxy Entertainment Group Stock Price Forecast. Should You Buy 0027.HK?",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VTlZvalhuWl9ndXJFNy1FblFYRGlNMnBWVWlnck1WNjMxU2YxZjBDdmFRUno2WFduOTc1ZDVaOWt4NC1rUzJEdmxwclY?oc=5",
+     "source": "StockInvest.us",
+     "lang": "en",
+     "date": "2026-12-24T10:18:45Z"
+    },
+    {
      "title": "銀河娛樂 | 0027.HK 股價走勢與即時報價",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0taUtMcjY3VGV5elIwUEFCbXRza2xIQ3k3MVBQN2hPYndBTXlqX2lxUk5QRllMbEdSNjZ6dUJCV0pxTDBMYmliT045YmJSSjM4RnFsag?oc=5",
      "source": "BigGo 財經",
@@ -338,13 +345,6 @@
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-24T04:08:00Z"
-    },
-    {
-     "title": "銀河娛樂(00027)出現大手賣出32.7萬股，成交價$30.96，涉資1.012千萬",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS2pPaTdhbldjODZUSGhaRUhveVVHTGt0cUtJQjdRTkR2MVhDbTVGb0dqclF5M1RWTjdOdHFjTVB0N29ZXzA0MUEtb0hxT1JPSmhCNExaMUFsZmM5cmFwdGVUWWRkS2dtS2tLaUtHREdVSUlsaTRUTkgzcGFDLTRidUFFX0c3UQ?oc=5",
-     "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-24T03:17:00Z"
     }
    ]
   },
@@ -544,7 +544,7 @@
     ],
     [
      "2026-12-21",
-     4
+     5
     ],
     [
      "2026-12-22",
@@ -552,7 +552,7 @@
     ],
     [
      "2026-12-23",
-     6
+     7
     ],
     [
      "2026-12-24",
@@ -568,13 +568,13 @@
     ],
     [
      "2026-12-27",
-     0
+     2
     ]
    ],
-   "total": 482,
+   "total": 486,
    "by_lang": {
-    "zh": 321,
-    "en": 161
+    "en": 164,
+    "zh": 322
    },
    "publishers": [
     [
@@ -606,12 +606,12 @@
      18
     ],
     [
-     "香港經濟日報HKET",
+     "The Macau Post Daily",
      15
     ],
     [
-     "The Macau Post Daily",
-     14
+     "香港經濟日報HKET",
+     15
     ],
     [
      "TVB",
@@ -619,6 +619,20 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Sands China holds raft of responsible gaming efforts in 2026",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jSi13c1VWdkxTTUs2QkNpOEhYbkMtMjJvbGxLN1lSc1lPN1NJT1VQRFdFSngtY0RlcE9xaDlwXzJfRFExeGJuTFBKZnFTd1kwTlJr?oc=5",
+     "source": "The Macau Post Daily",
+     "lang": "en",
+     "date": "2026-12-27T18:55:12Z"
+    },
+    {
+     "title": "澳門倫敦人&巴黎人🗼華麗聖誕燈飾🌉🎄",
+     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQMEpLTUs5eXJjQWtHSW4zZm9DbkdkWTBacGh4d18zS0lxbk1qTGJORFc5bWR1TEVBTl9kZ1RmNVI3UGNwRlQwZTlKWmtEZ1cxbVdRM2QxMVpOYTVSRU05SG54TFhOZWp4ZVoxUmR4WjhHMUpVdUwyZFRLeGNuaHExWjNnTGN1cndNZmpzdjZpNEZfRTJJTWxvZ2RObVB1VkpfaU5kaGlvLUJVeU5uMDdqY3pMTFdnVTc1Ui1TLWp5RkxYWGtkTUxQakhtcWdJbFN4Q3ZmZVBKZ0xScXdoSS1SZGhSSUJrWXpFa01ncU5PRHMwSFJ0Ym43bThDamhyVU9DdGx4UTVhNHVxRHZQRl9PQk5CMmVtQWh2LWxZTFU0T2hGVTB3QzZUbzNoMnpzai1ZVGl1ckxPUURoR1A0ajFxWHBPcWRrYlBwY2p0YmRLNA?oc=5",
+     "source": "U Lifestyle",
+     "lang": "zh",
+     "date": "2026-12-27T17:25:48Z"
+    },
     {
      "title": "澳門倫敦人罕有自助餐折上折｜奢華裝潢下歎蒜蓉粉絲蒸波士頓龍蝦- 東張+",
      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPVVVNbUN1dGdERUxwNGtjU2tfR0tjYk1VQWpDcVBqZHdfQnFnNjFabEdodTFzXzFwTy02SFo0Z2pRbnZTYzN6Nlp4ai1BZzBmYk1yUXZ6ekhfakM2TXNhWnhza1QzanpVUjF4OGUzQkVkemcxQ3hQVUc4RTR2LWRPYTcySnNTMWlrSW1zdDFZdm11UzhHT2ZkQl9PTEExU3laeG1IOWE2emFlc1VqU0U3aEJjZTZGTGowUHFOYlFtdFJGU01NTGJCYlZWR1dfMUhpUzFKaVBVaDJFc3JTMDRYb19BTW1yNFJDU0FEM1VTVnMzNEtsWjV5X0VPY21GV0RnRTEtYWJnaHUzdHh1cGp1SV9xeXNVNlVjeDlvd2p1cGF3djkzWDV3Tl9DalZELWszeHdmQ2d4dFRBYkktVlBicDZZMGo1LTRuZEd1N29tX3RpZUJZZ2xUa3pxUVVrdXNUYVp5ZmVYZmdaWnZ2LThScGpIbGlfNlF4em16dW9vQ3pwME54OXNTSy1TVlhjRnM4ZzItbVBnZmlCYW1DU2N0dzR2OVZTLXhpR1RQMllhUzRiakFiNXZmczd6aTJ1OHF4ODRPRkh1MlliTkw3Nlc4dS01WGVjaFdNTnV6dGlPbmluUlFHN1VkaHlabElITG85NUdaRg?oc=5",
@@ -674,20 +688,6 @@
      "source": "SundayMore",
      "lang": "zh",
      "date": "2026-12-24T09:39:03Z"
-    },
-    {
-     "title": "金沙中國有限公司(01928)出現大手賣出100萬股，成交價$9.62，涉資962萬",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2tHYUo2SjRCNEhlT2lJNmhvQ3p4NENlUE0tcVRQVmVBNWJGdEQ1ZjN6TzBXLUF0ODQtR0txNHNLQnctbENkVy1URXR3NWJrWU5CeHA3QjlkXzY5TjVWLXhEMnZCZU5tMWt2MmNHTlVFR1hLeHZaa1FRbFBybEV5a1BVZ1FQZw?oc=5",
-     "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-24T04:08:00Z"
-    },
-    {
-     "title": "TRAVEL｜金沙中國煙花及無人機跨年倒數盛典 三大綜合度假村延長營業",
-     "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOOUMwTkloXzQxak0ya2U0djFQMEZpWXF1bDZtWlBON0VpenNlTG8yVHJvSTBtbldWdjBZTUhZZkl4T1hEVFFJa0Y5VFFLSENlQUhxOGRUX1U5b2tISHBPVWlTQ3J1OC1udEpkTUV6enoxV3BVMWlMTkxFMGFsUUk2anphNHB6eTF0MFNrVFBxcGh3N0RxVVVZZHJJS3lRN2VZRHBqWXA5OXFqVDdPbG9tSXlTTUxQV1hBazVpRXRJVEh6Tzd2RnQwRlZoc2w0SEVUVjlNbm52QjFael82b0RBalFyNk9fNmpfMVgtLUpDVWpud1lxdUdKOUhrYlNPN2ZWTGJSbTFHeTFaM1hwcVgtdXZhM1VfdFVOdm02NDZnRW5WbnRQS29fMEF2RWxJa3R5cHRwTFVsY21MMy1DdHFUM2Rkd3dxSDV0cnZJci1JLUFpVFBpQVVGQWxlcnZFYzBTMjFEeUpHTjlUR2Yzem9tUmJlcU5XQm9rdEczakJBYzJobWVIMDNPbF93cFZncGJBd0FhMUt6bmV3MjgtakRUUmloNGFuTTFaSjg4N01DdFE3eGFERkFnRlI1R0lxblIwaHc?oc=5",
-     "source": "香港經濟日報HKET",
-     "lang": "zh",
-     "date": "2026-12-24T02:27:49Z"
     }
    ]
   },
@@ -1589,7 +1589,7 @@
     ],
     [
      "2026-12-25",
-     3
+     4
     ],
     [
      "2026-12-26",
@@ -1600,10 +1600,10 @@
      1
     ]
    ],
-   "total": 358,
+   "total": 359,
    "by_lang": {
     "en": 146,
-    "zh": 212
+    "zh": 213
    },
    "publishers": [
     [
@@ -1612,7 +1612,7 @@
     ],
     [
      "TDM",
-     24
+     25
     ],
     [
      "AAstocks",
@@ -1691,6 +1691,13 @@
      "date": "2026-12-25T08:51:00Z"
     },
     {
+     "title": "永利澳門第3季業務經營收入1.08億美元",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOajA1UEoyUjhjaDRJdFd5LUlua21JdG1KNXgyZUN6emdLUndXMGlBQ2s3aXU5TW1zRkZoNUdxOGZEbHNkQ01Ea0szMmFSdF9UYkNPN1JFeUw4ZG1jS29ITk1mQXJLdkswTER1ZlVjUVpxWkM0bGEyM1FsTTBySDAxMFM3ZEpIUGlhRW9HMkl3MzYybHBTcjVXZGl0dVFIbWtB?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-25T08:00:00Z"
+    },
+    {
      "title": "微醺地圖｜2027開年微醺盛事《雙城調酒航線》串聯澳門 × 高雄12間知名酒吧，3天喝齊亞洲50大、澳門最佳！",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQlhaQS1DS0gtOWExd3c1aVFWQ0c0TGxjUVFKeVBOTTFCVmhEUUtnaGJEa2oxNnJLalo2T0JkYWhHcWVydE0wOWNsX2pxQ0FGdWxiSFgwOWdKZ2VrVnZYTnpBVm4zNG9VN2tPWG1iNmZiQVdCRDEtR2EzNXZQTkU3LW9tVHNFdDY2WEZKVjVaQnhGQU9vQ2tnWWxJckRMeFhDRVRnNHdvbFdiVXdIMlZETzBNdGcwTXBqeWhhQWcwWEk?oc=5",
      "source": "Vogue Taiwan",
@@ -1710,13 +1717,6 @@
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-24T04:25:00Z"
-    },
-    {
-     "title": "銀娛第3季經調整EBITDA按年升1成",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Y3pUdGxfVEdwTHdXWVBFcHRFYjhPZEtwTWhvc1BhbER2LUJJUU5sREYycUlhVlJFZzh5Q0NRZUNia2VqMzNtX0U0eXB0MnJWclIwNGZsRTQtUQ?oc=5",
-     "source": "澳門廣播電視股份有限公司",
-     "lang": "zh",
-     "date": "2026-12-23T08:00:00Z"
     }
    ]
   },
@@ -1940,13 +1940,13 @@
     ],
     [
      "2026-12-27",
-     1
+     3
     ]
    ],
-   "total": 248,
+   "total": 250,
    "by_lang": {
-    "zh": 160,
-    "en": 88
+    "en": 89,
+    "zh": 161
    },
    "publishers": [
     [
@@ -1991,6 +1991,20 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Grand Lisboa Macau: An Extraordinary Architectural Landmark",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XNEFKNUlNR0VzSkplQ29ON2RIcUNrZmk4eEpKSjktS2laeEJNTHVZSEJ0Z0pxanp2cUxiQ0hoUGNnaF9abDN4QlRmZmMtUDhvM2tYWkNJUm1wd2lVNWczNm1LemJ4OVY2VWMtTEQ4Rm5MbkxjRFFN?oc=5",
+     "source": "Parametric Architecture",
+     "lang": "en",
+     "date": "2026-12-27T19:00:00Z"
+    },
+    {
+     "title": "TVB頒獎禮2026丨李成昌《非常檢控觀》爭男配角 棄筍工入無綫40年 未退休供女赴英留學",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ1gwQ2t1cFRFZ1RzbUdJVW1sSmVmYU1TTWs4WWRpRVpCdmdNd1BRc3RxYmNfeE03QXdCczNjSXh4RTlKdTNYd1ZoUzJCbjV5RjZBYW45VV9KXzZTa0dxbHNMYUJ5UzEtdzVVV1F6T3RGT3RwNnVZUm85NDBQY2pxWGxFbnlEU2tuNFHSAYoBQVVfeXFMTkNYMENrdXBURWdUc21HSVVtbEplZmFNU01rOFlkaUVaQnZnTXdQUXN0cWJjX3hNN0F3QnMzY0l4eEU5SnUzWHdWaFMyQm41eUY2QWFuOVVfSl82U2tHcWxzTGFCeVMxLXc1VVdRek90Rk90cDZ1WVJvOTQwUGNqcVhsRW55RFNrbjRR?oc=5",
+     "source": "singtao.ca",
+     "lang": "zh",
+     "date": "2026-12-27T09:07:12Z"
+    },
     {
      "title": "TVB頒獎禮2026丨李成昌《非常檢控觀》爭男配角 棄筍工入無綫40年 未退休供女赴英留學",
      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOQ0FWbFhGUGJJT2t0RkphdHRzTGtTRXQzamVXRDRkaVF5Xy04aTctUHQ3eFpxZ3RIb3pRNU1XY2hpV2Z6SHcyMzYyTjZSR25mbE9JS3o1WE5WSUtycE5zcVZwSWpXb0VDSTQ3a25uenRGNVNqY05WUW1pRDhkcmIyVkxzdXhpVThaU2VFQURNMllKQXVaRmhDQXJRUHpTTUp2cjNiYVZVeUQ1VFowd05wZzJOUUFQaGg3UFJtZlFHVmZyRG1FTmZ4MnJxSE5uYjR0UGZubDFEdEJYZXJkOHhiOE80d0VUNGdFQkV2RXRPeEI2TU5qaFczRzlXRlB6Vkh2RDRSRUIxYk50dlAzRC11NWVKSnA3UEc2VEVRTWhXczVQWEdjd1ZWbVVXLWZEMVdPQlRzRTB3Q1VWZ29SR1JOdk1nVDhLaml6V3BJeFBDR3ZCXzM5ZnlTMWU5c2U?oc=5",
@@ -2046,20 +2060,6 @@
      "source": "조선일보",
      "lang": "en",
      "date": "2026-12-23T05:48:45Z"
-    },
-    {
-     "title": "SJM Holdings Limited Market Cap – HKEX:880",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oSzJQdWdidUlOSF9LWlByYms3Zk5wU2dBSV9EaHVKTFhsaDkzN2NnVEhVOUZzZ2xrZkJhbHFNMDdtN2l4bWM5V1EwSk9wVnJZRXIxak03bDMyVHN0NXR6MlA3b0ZCR2t5NGcwalNIV1RJdE5wc2c?oc=5",
-     "source": "TradingView",
-     "lang": "en",
-     "date": "2026-12-22T18:32:03Z"
-    },
-    {
-     "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUjhGT2hyVGJ0aTFieTlLZ19EOTBKTXI2RjJVakNKcWdWTmtvNGpaSmJSU0R5SGZ1dlV6Qjlja1VzZXlad3JLblVSeVE5djJHQ01nZHVxMkw4WXU0Q0l3NXdHWnNPVnpzWVE?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T09:17:49Z"
     }
    ]
   }
