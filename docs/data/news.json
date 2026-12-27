@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T21:49:27+00:00",
+ "updated": "2026-12-27T05:43:46+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
- "until": "2026-12-26",
- "days": 54,
+ "until": "2026-12-27",
+ "days": 55,
  "groups": {
   "galaxy": {
    "volume": [
@@ -205,7 +205,7 @@
     ],
     [
      "2026-12-22",
-     11
+     12
     ],
     [
      "2026-12-23",
@@ -221,13 +221,17 @@
     ],
     [
      "2026-12-26",
-     3
+     4
+    ],
+    [
+     "2026-12-27",
+     0
     ]
    ],
-   "total": 420,
+   "total": 422,
    "by_lang": {
     "en": 159,
-    "zh": 261
+    "zh": 263
    },
    "publishers": [
     [
@@ -268,7 +272,7 @@
     ],
     [
      "AASTOCKS.com",
-     7
+     8
     ]
    ],
    "articles": [
@@ -289,6 +293,13 @@
     {
      "title": "亞洲50最佳酒吧來高雄！澳門6大名吧跨城客座 1月連三天登場",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqWnRQN1NiQXlTb0FaREJoSHUwTkYyci1LejR1bWlnN3lVYVYwdHRURHgtV0hVV2xsVVY5eHBVVmFwYkJQdG40d3RiOHRQTk5SWWFvOHAxbVc0dGxmREtxU3oxNkNjOVd0aWJEYjhqbEI2S1VCaVZlYURTOXdjZ9IBYEFVX3lxTE1TYjhnOVhCcnlJOGVOQnJEdXdrT00zUmtWQ0RkQXhyRHdnSjVpMGJxa1JnUVhic1VxYXhFdElpVjJHVXo3dzJHQnN6ZFJQTFo5dzFfTFpJTnFtYzk4eWtsXw?oc=5",
+     "source": "udnSTYLE",
+     "lang": "zh",
+     "date": "2026-12-26T02:55:06Z"
+    },
+    {
+     "title": "亞洲50最佳酒吧來高雄！澳門6大名吧跨城客座 1月連三天登場",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LalA2SFNYM0tNUkdnNkhCYUtNTmFVNXkyZEcxOHF1UjRnTmNEMnBLQXFtcV9OZ3dxckl0RmNlbFVReC1INHJsc1U4TTRXZS1PQ3kzRnFfN1I3WHPSAWBBVV95cUxNU2I4ZzlYQnJ5SThlTkJyRHV3a09NM1JrVkNEZEF4ckR3Z0o1aTBicWtSZ1FYYnNVcWF4RXRJaVYyR1V6N3cyR0JzemRSUExaOXcxX0xaSU5xbWM5OHlrbF8?oc=5",
      "source": "udnSTYLE",
      "lang": "zh",
      "date": "2026-12-26T02:55:06Z"
@@ -334,13 +345,6 @@
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-24T02:10:00Z"
-    },
-    {
-     "title": "澳門多家博企酒店聖誕元旦檔期近乎爆滿預計入住率超90%財經新聞Financial News",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVRBX2pEdlM2VUVYSUJiWG0wdG83eU95X21xejdfeUNNS1Rva3lYMkdpRktBaG0zazRJU2taYVRqZjJzejZKZjFJVV8ycm1VWS1YTW5IckoxZjUwb3BZQlhaRGVmMFpBb2JsTllzOGo2SkVzSk9yb1FqNnZlckpNWHpWTzA?oc=5",
-     "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-24T00:48:00Z"
     }
    ]
   },
@@ -561,6 +565,10 @@
     [
      "2026-12-26",
      1
+    ],
+    [
+     "2026-12-27",
+     0
     ]
    ],
    "total": 481,
@@ -875,7 +883,7 @@
     ],
     [
      "2026-12-20",
-     10
+     11
     ],
     [
      "2026-12-21",
@@ -883,7 +891,7 @@
     ],
     [
      "2026-12-22",
-     11
+     12
     ],
     [
      "2026-12-23",
@@ -895,22 +903,26 @@
     ],
     [
      "2026-12-25",
-     3
+     4
     ],
     [
      "2026-12-26",
      0
+    ],
+    [
+     "2026-12-27",
+     0
     ]
    ],
-   "total": 488,
+   "total": 491,
    "by_lang": {
-    "zh": 328,
-    "en": 160
+    "zh": 330,
+    "en": 161
    },
    "publishers": [
     [
      "TDM",
-     107
+     108
     ],
     [
      "澳門廣播電視股份有限公司",
@@ -972,6 +984,13 @@
      "date": "2026-12-25T01:00:00Z"
     },
     {
+     "title": "陳祖泳 – 小眼睛看《水舞間》 ｜圍爐談藝",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSU0tNFEtQ1d6cnhOTlh5VEJtU1RlNmE2OEZxQnNuZkFZNWg1MmU1R1lOX3QwTTZ4VnYtbFB5eWJZSVltNTBKRUFoaXU2YTNtUWl3Q05sWURpYldIQzVUSE5ieEFKNjNwckd2ZlhPSEdqM0RsTnk5bG9ZV2xiOVhfS21sRm5IVE52YW9EQlhMbXBZZmljcmlwbjNDT01CQUhMSnMydjltMVlHMU5UOGhTeUpFVVl4U2lRR0ZsRHAxTDZYU3I4Y3huR3J3cUh6UVBsRURzd1ZiM3N2OElRWnRzT1FQYUVFQS1RMDdiZmxHUlI4RDlPVjlHT3lfdFNidm9D?oc=5",
+     "source": "星島頭條",
+     "lang": "zh",
+     "date": "2026-12-25T01:00:00Z"
+    },
+    {
      "title": "The Story Behind Melco's Latest Earnings: 3 Takeaways",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS2FfZXNZUk1ocm1RNVQ2cVZkejQyXzhsYU5pR29ld3BXMUlYbFVJTURnajJvTk44X0s2dnhoMkVqWExxUGQ0cFdyYnB3NkdDZ2xVNWE5OGFnR2RxNkFvbGdidHZ4TWNIZG9iMzdaN2thVjFnSHVCV2JjWHJmZjRldWZsVHMzOGtyQ2trelJzblJJd0FwZWdwZHd0d2VCMV9MZXBnWTNBY3F3OS1ibUhPTUh2NDNpSlVXQ1UxSjRIdVE1NHc2N3VyZ1J5aUNmajVvNk93UQ?oc=5",
      "source": "The Globe and Mail",
@@ -1009,13 +1028,6 @@
     {
      "title": "2男女確診登革熱列輸入病例 多處須滅蚊",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZk5vWEFFM0w0U3MzNmhqdzgzSzRsWmFCUWVLNm5oN0VQVFBMNHRJWG1DVFROczIwWGZNTnMyeU1NU3k2djJZdERSeTZIbklFdHZkcC1WQXc2ZWx2WWxSU2c0ek9USFU3RlJHcXVQYVNaVVJlbWYwWTVBZmVrZ3FHWWRYSHZuMkFYd1g5dUpYOXRUeUREUkF4ZkV4OXFFajA?oc=5",
-     "source": "澳門廣播電視股份有限公司",
-     "lang": "zh",
-     "date": "2026-12-23T08:00:00Z"
-    },
-    {
-     "title": "基孔肯雅熱患者曾訪澳 3風險區將滅蚊",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWtjbG5GbGZVNU5Gek5CSzRTVFUzM3ZkY00wbGYwY19SazdBc0EzYWNXVXJqdm5MdTMwR3Z1N2RWZGxWMExJbGR4Z0ROZE5uNDNPT21lMEVvcnlqMVV1R0RrSTBieHVpbVp4TFBZZkJSNkhGTjl5c0h6em5ucm1NbEZxcXljZkxnQU5CSklobzdyVm9YTlAweWJ3?oc=5",
      "source": "澳門廣播電視股份有限公司",
      "lang": "zh",
      "date": "2026-12-23T08:00:00Z"
@@ -1238,6 +1250,10 @@
     ],
     [
      "2026-12-26",
+     0
+    ],
+    [
+     "2026-12-27",
      0
     ]
    ],
@@ -1569,7 +1585,7 @@
     ],
     [
      "2026-12-24",
-     1
+     2
     ],
     [
      "2026-12-25",
@@ -1578,12 +1594,16 @@
     [
      "2026-12-26",
      3
+    ],
+    [
+     "2026-12-27",
+     1
     ]
    ],
-   "total": 356,
+   "total": 358,
    "by_lang": {
-    "en": 145,
-    "zh": 211
+    "en": 146,
+    "zh": 212
    },
    "publishers": [
     [
@@ -1623,11 +1643,18 @@
      11
     ],
     [
-     "澳門會展經濟報",
+     "GGRAsia",
      10
     ]
    ],
    "articles": [
+    {
+     "title": "2026 and Asia-Pacific casinos – a year of shifting fortunes",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVVDVV85eGhMTUJLT3JRQkZUbUNzNVJOajlrakswa2E0a2hONm1GbVVzZnJNRW1sblk0ZWNNYWw4elBmRUxrWEU4RkZDNnc1ZjNReGd0SWthY3pXR3hJcWo2TFBlRndyVW5WQTNMRjlBdFUwdE83eHBxOElocXVZeTlpVFN4bS1n?oc=5",
+     "source": "GGRAsia",
+     "lang": "en",
+     "date": "2026-12-27T02:46:17Z"
+    },
     {
      "title": "The Human Side of Luxury",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZVzY3a3lwbjgzSXF1c09QVzM3eUVjYmRLd1lINjdiMHhPMmtDaGFLSm14VWxwREJVTlBVT2k1N05jR0NSb1o1RHlDSlc1TG85TjNlN2RUSUFrTjFTYklkbWxRWmdrT1dGUXc?oc=5",
@@ -1671,6 +1698,13 @@
      "date": "2026-12-25T06:28:39Z"
     },
     {
+     "title": "永利澳門有限公司 (WYNMY) 股價、新聞、報價和記錄",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nNjV6ZlR2S2FDRlUwcHVodHNUb2JFQm8tOURKZ1RJNmNMa05DbVp0RUVyZVN5enJIYmQwRWl4UmhGdy1pc2RXUkZNdFotd3ZtckNj?oc=5",
+     "source": "Yahoo 財經",
+     "lang": "zh",
+     "date": "2026-12-24T08:00:00Z"
+    },
+    {
      "title": "《公司業績》永利澳門(01128.HK)第三季純利2.2億美元 按年減8.2%",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTS1hbTNTVzBXTm5CNzZXVE9UTU5zRWtFaXlBQm1GOGl1MTJGSnRJRTJSc0RnVHlkVzNieEhELU1WWnRKdHFFLTE1TGJWbDJodFFka2FrYldpZENLQV9LUzBxUS1NVVRSODFhUlZ1d1ZMaGF4S2M5TjRwMXBhT3lGak95Ym1QT0MwMkpqLTBOUWU0NDBFYUhfZDY1eWk4OWs1?oc=5",
      "source": "AASTOCKS.com",
@@ -1683,20 +1717,6 @@
      "source": "澳門廣播電視股份有限公司",
      "lang": "zh",
      "date": "2026-12-23T08:00:00Z"
-    },
-    {
-     "title": "Wynn Macau Ltd. Market Cap – FWB:8WY",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DSXlibzF4NkdDZzV3WXlzUi1mQTV2MkdOWU5SSm1acnZWRHFhSmtsUEtMRkUzRkNTMFpTd0hJR2dYcTFUZWE4aDJzcGNCQUVPc0xPblJWc2V4STVwamtOLXhPMXJwd1NrOXo1SVk2WUJtUU5W?oc=5",
-     "source": "TradingView",
-     "lang": "en",
-     "date": "2026-12-23T03:52:43Z"
-    },
-    {
-     "title": "Wynn Macau Ltd. Market Cap – MUN:8WY",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zQXpVZjNha2hlc1Y5YzlFRjg5eUttSVV6dDFyMnVLdkN2ZVlKNF93R2xnVlJXQTJCQVZZTVlLVV9YTTZfZHZLSmN4d2VfOGdPdWVBNTctcU94MVhDSlRMbG9FUzE3QzBWRklNSUxhZUctbVB0?oc=5",
-     "source": "TradingView",
-     "lang": "en",
-     "date": "2026-12-22T18:03:49Z"
     }
    ]
   },
@@ -1917,11 +1937,15 @@
     [
      "2026-12-26",
      0
+    ],
+    [
+     "2026-12-27",
+     1
     ]
    ],
-   "total": 247,
+   "total": 248,
    "by_lang": {
-    "zh": 159,
+    "zh": 160,
     "en": 88
    },
    "publishers": [
@@ -1967,6 +1991,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "TVB頒獎禮2026丨李成昌《非常檢控觀》爭男配角 棄筍工入無綫40年 未退休供女赴英留學",
+     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOQ0FWbFhGUGJJT2t0RkphdHRzTGtTRXQzamVXRDRkaVF5Xy04aTctUHQ3eFpxZ3RIb3pRNU1XY2hpV2Z6SHcyMzYyTjZSR25mbE9JS3o1WE5WSUtycE5zcVZwSWpXb0VDSTQ3a25uenRGNVNqY05WUW1pRDhkcmIyVkxzdXhpVThaU2VFQURNMllKQXVaRmhDQXJRUHpTTUp2cjNiYVZVeUQ1VFowd05wZzJOUUFQaGg3UFJtZlFHVmZyRG1FTmZ4MnJxSE5uYjR0UGZubDFEdEJYZXJkOHhiOE80d0VUNGdFQkV2RXRPeEI2TU5qaFczRzlXRlB6Vkh2RDRSRUIxYk50dlAzRC11NWVKSnA3UEc2VEVRTWhXczVQWEdjd1ZWbVVXLWZEMVdPQlRzRTB3Q1VWZ29SR1JOdk1nVDhLaml6V3BJeFBDR3ZCXzM5ZnlTMWU5c2U?oc=5",
+     "source": "singtao.ca",
+     "lang": "zh",
+     "date": "2026-12-27T05:00:00Z"
+    },
     {
      "title": "華僑報",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41eXZtLXhWaHFqZGRLR181eDRKZ2RzZ1MzY0FUR1g5TVJDdmdzV1BUbzJkaUFFOV8ySTNmdWs2bjU1TWZpZFRWREpDVUR6NXZvTndSWnVaamY?oc=5",
@@ -2026,13 +2057,6 @@
     {
      "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DUjhGT2hyVGJ0aTFieTlLZ19EOTBKTXI2RjJVakNKcWdWTmtvNGpaSmJSU0R5SGZ1dlV6Qjlja1VzZXlad3JLblVSeVE5djJHQ01nZHVxMkw4WXU0Q0l3NXdHWnNPVnpzWVE?oc=5",
-     "source": "TradingView",
-     "lang": "zh",
-     "date": "2026-12-22T09:17:49Z"
-    },
-    {
-     "title": "摩根士丹利：盈利收縮遭遇資本開支攀升，下調澳門博彩至“謹慎”",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XYXNoUXBwck1UVmd3VktEU2VoMlFHanlHY2VLSHpfUWRYd2tjbHpBcjU3VEpPbERERUJQQjN2R2tPclMxNzdFblhhWl9xRWcwcGVWdjkxdFBiME9TYy1TOXR0YjI1TVh3d0E?oc=5",
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-22T09:17:49Z"
