@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:43:46+00:00",
+ "updated": "2026-12-27T13:15:15+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-27",
@@ -225,13 +225,13 @@
     ],
     [
      "2026-12-27",
-     0
+     1
     ]
    ],
-   "total": 422,
+   "total": 423,
    "by_lang": {
-    "en": 159,
-    "zh": 263
+    "zh": 264,
+    "en": 159
    },
    "publishers": [
     [
@@ -276,6 +276,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "澳門銀河聖誕快閃影📸✨",
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOb2RheHc4Q1JfbEFVeF9QbDlnMjhyNzltd0plMHhGaWJKNUZ4LWVhYklqWE13NUw5d0w5V052VHJSbEhSZkJDakNqaW5scHMzMEFNcG1LZi1CN1plTzJfMnlqeTRvTWh3LWtFWWsydHV4YnpUMEwwZXF5SVoxZ2F0ODlDNTNCWS1xUmg0NjBZTW1NQVZZdzlUQnF4SmRIOURhcTRvM3FtZ0lXV1QwWVFseldVYUlZWV9GWTlWcTJTU2lqS3lyV0FsVVRBQlpEbjB2dlotdWRiaEhKclhXbkVUVHVDQ0pKM3pxa0xYRzgyaWNjQXpSZmZZUzNOenlOSXA2SEhIa3F2M1hGb241Rl9md0ZidTUyanpTZURzWjU0LWstSG44Q3FZZmlTQ0RubFFTUXdJVU1Ra3VodXlVeUVaMDJRNWdrcXlY?oc=5",
+     "source": "U Lifestyle",
+     "lang": "zh",
+     "date": "2026-12-27T06:40:16Z"
+    },
     {
      "title": "Galaxy Entertainment Group, Ltd. Market Cap – OTC:GXYEF",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nbTBSa1ZXdXhlN0Q4ajRrNnNvbEtmYjhndDBwdGFpSnJfMEh1bzZRSVJ1eHotemZpMFctZFh3WUI1T2l0ZTE5eE1OOGFvYjFDbHRDVDdXQkVLT2I2S1ZNZF9XLWlYTW82Nm9rVHNNZDZDeVJHc0FN?oc=5",
@@ -338,13 +345,6 @@
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-24T03:17:00Z"
-    },
-    {
-     "title": "《AI》銀河娛樂(00027.HK)出現「頭肩頂」技術圖表形態",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOGRmeVJ2amRXelpVZ09SbmZjMlhNMENXS3d0V205WS13Ymx1dWVMLW5rNG16RUlKMGtzel9UaG5JTmFwNFF3cmljM3FDTjh6bVhseEVOSHdSSjBmemxhaHBRS2Vud20yaURjZEhUVDFkUWxFaXZjQnFKN0xZdGpVbExBMmFLd1lHSzdFVUpOQWtURnNs?oc=5",
-     "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-24T02:10:00Z"
     }
    ]
   },
@@ -548,7 +548,7 @@
     ],
     [
      "2026-12-22",
-     18
+     19
     ],
     [
      "2026-12-23",
@@ -571,9 +571,9 @@
      0
     ]
    ],
-   "total": 481,
+   "total": 482,
    "by_lang": {
-    "zh": 320,
+    "zh": 321,
     "en": 161
    },
    "publishers": [
