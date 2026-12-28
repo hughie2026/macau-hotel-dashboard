@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:29:14+00:00",
+ "updated": "2026-12-28T22:27:49+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
  "until": "2026-12-28",
@@ -229,18 +229,18 @@
     ],
     [
      "2026-12-28",
-     2
+     5
     ]
    ],
-   "total": 427,
+   "total": 430,
    "by_lang": {
-    "zh": 267,
+    "zh": 270,
     "en": 160
    },
    "publishers": [
     [
      "TradingView",
-     75
+     76
     ],
     [
      "澳門會展經濟報",
@@ -263,6 +263,10 @@
      12
     ],
     [
+     "Investing.com 香港 - 股市報價& 財經新聞",
+     11
+    ],
+    [
      "AASTOCKS.com",
      10
     ],
@@ -271,15 +275,32 @@
      10
     ],
     [
-     "Investing.com 香港 - 股市報價& 財經新聞",
-     10
-    ],
-    [
      "IAG – Inside Asian Gaming",
      10
     ]
    ],
    "articles": [
+    {
+     "title": "姚焯菲澳門個唱 Boxing Day 圓滿舉行 🎅 化身聖誕老人落台派薑餅人兼足本唱《電燈膽》",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2FKc3A4YnZldEVVOW44ME45d1BfSmhuVnpJTlhnSTZtZWVsUDRsaDBZQktISnlUTnBFMEt4V0pCNndRX0o1dlpRamk4eVhWNkN0YjIzZm1CRkhiNThHaUF0Qjk5M2tKV28wWHdDaXFCS0I5WV9RSVRQNTB6eHdaRXVDMlVOdHk1QTNFbUhwN2pDc2xoanBN?oc=5",
+     "source": "KS Media HK",
+     "lang": "zh",
+     "date": "2026-12-28T15:25:14Z"
+    },
+    {
+     "title": "銀河娛樂(00027)授出20.2萬份股份認股權及784.57萬份股份獎勵 作者 智通財經",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zc2M1VmY5T3Y4SGxkY3NodTRtV3RadjVtemFoeWt4a3VydkNCNE9RNVluNmVqWnNfbmxHM2VyMG9LZlZFRzJkd0szUkk5ZF9wMm0yQjdnY0hUdElLRWNENUNCV1I3R0w0aFIxUHI4YUY?oc=5",
+     "source": "Investing.com 香港 - 股市報價& 財經新聞",
+     "lang": "zh",
+     "date": "2026-12-28T13:36:57Z"
+    },
+    {
+     "title": "銀河娛樂(00027.HK)授出20.2萬份認股權及784.57萬份股份獎勵",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mVHROSS05X2RZZlQwbXljSUNfTzV4bkZVWHVySjVUbm9KUU5yQUVBMms4SWxpUHhBN2w2VUF2d1l3anNZYmVPTUFsZjQ5SURqYW54TXMzWjhONGhqTDR3RE82TmpaeHczX1E?oc=5",
+     "source": "TradingView",
+     "lang": "zh",
+     "date": "2026-12-28T11:58:46Z"
+    },
     {
      "title": "港股異動丨濠賭股集體上升，亞博科技升超6%，澳門雙旦酒店入住率料破90%",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RVkxlZkRHdmdzSTBDdUU2T2hwX2JTRFNyRDM0UEQ3bG5WR0ZyaHVUbE4wV09wNkR1cGN3Zko0QkRRMTZpTklqcWhOd0ZGMkZnNWV2RUJwSlRESkE5S2l0MmMxWVhsb2R0ZXJJ?oc=5",
@@ -328,27 +349,6 @@
      "source": "udnSTYLE",
      "lang": "zh",
      "date": "2026-12-26T02:55:06Z"
-    },
-    {
-     "title": "微醺地圖｜2027開年微醺盛事《雙城調酒航線》串聯澳門 × 高雄12間知名酒吧，3天喝齊亞洲50大、澳門最佳！",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQlhaQS1DS0gtOWExd3c1aVFWQ0c0TGxjUVFKeVBOTTFCVmhEUUtnaGJEa2oxNnJLalo2T0JkYWhHcWVydE0wOWNsX2pxQ0FGdWxiSFgwOWdKZ2VrVnZYTnpBVm4zNG9VN2tPWG1iNmZiQVdCRDEtR2EzNXZQTkU3LW9tVHNFdDY2WEZKVjVaQnhGQU9vQ2tnWWxJckRMeFhDRVRnNHdvbFdiVXdIMlZETzBNdGcwTXBqeWhhQWcwWEk?oc=5",
-     "source": "Vogue Taiwan",
-     "lang": "zh",
-     "date": "2026-12-25T06:28:39Z"
-    },
-    {
-     "title": "HKG:0027 - Galaxy Entertainment Group Stock Price Forecast. Should You Buy 0027.HK?",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VTlZvalhuWl9ndXJFNy1FblFYRGlNMnBWVWlnck1WNjMxU2YxZjBDdmFRUno2WFduOTc1ZDVaOWt4NC1rUzJEdmxwclY?oc=5",
-     "source": "StockInvest.us",
-     "lang": "en",
-     "date": "2026-12-24T10:18:45Z"
-    },
-    {
-     "title": "銀河娛樂 | 0027.HK 股價走勢與即時報價",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0taUtMcjY3VGV5elIwUEFCbXRza2xIQ3k3MVBQN2hPYndBTXlqX2lxUk5QRllMbEdSNjZ6dUJCV0pxTDBMYmliT045YmJSSjM4RnFsag?oc=5",
-     "source": "BigGo 財經",
-     "lang": "zh",
-     "date": "2026-12-24T08:00:00Z"
     }
    ]
   },
@@ -552,7 +552,7 @@
     ],
     [
      "2026-12-22",
-     19
+     20
     ],
     [
      "2026-12-23",
@@ -560,7 +560,7 @@
     ],
     [
      "2026-12-24",
-     6
+     7
     ],
     [
      "2026-12-25",
@@ -579,10 +579,10 @@
      0
     ]
    ],
-   "total": 496,
+   "total": 498,
    "by_lang": {
     "zh": 332,
-    "en": 164
+    "en": 166
    },
    "publishers": [
     [
@@ -899,7 +899,7 @@
     ],
     [
      "2026-12-22",
-     12
+     13
     ],
     [
      "2026-12-23",
@@ -915,7 +915,7 @@
     ],
     [
      "2026-12-26",
-     0
+     1
     ],
     [
      "2026-12-27",
@@ -923,18 +923,18 @@
     ],
     [
      "2026-12-28",
-     0
+     3
     ]
    ],
-   "total": 493,
+   "total": 498,
    "by_lang": {
-    "zh": 331,
-    "en": 162
+    "zh": 335,
+    "en": 163
    },
    "publishers": [
     [
      "TDM",
-     108
+     112
     ],
     [
      "澳門廣播電視股份有限公司",
@@ -974,6 +974,34 @@
     ]
    ],
    "articles": [
+    {
+     "title": "本澳增2宗登革熱輸入病例",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSW9Cdjg0c3daTnFkM0twZjhPWVdvMTBwSnZYWlN1UEdkVkJBYzRvWGZzOW5rN0pYZ3hPTnRncmNzeFZUNFFYeWRYUVlySlN3c2F2Mll0cVR5QTZDY3FZMjA5enp1amlidVlVa1daRnBsSlNoYVdfN1VobnIxSGxxTGxxeTFGOUJHZlNnZzFwMTZOOE0zZVd0cw?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-28T16:23:31Z"
+    },
+    {
+     "title": "本澳增2宗登革熱輸入病例",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DRVB6NWQwU3dJTkVxQ1JxdjFwc203QUxEUmRmcnJwVkI3SWtrMm91WXpfNkp5dklEZGU0ZkJDMGJVQTUyQVF3X3N3X1Z0TTk1NC1zWks2MmZ6TlYxYWxv?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-28T13:25:46Z"
+    },
+    {
+     "title": "Studio City International Holdings (MSC) director Ho bought 19,008 shares for $4,848 at an average $0.26",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTBsS3VwcnFTREhIYVVWRFAydlVkR1pfbUV4VzUtVmJDME5FUGNIR3dGek4wc25aWWpNRHhLQUpmblR2clFrc3BiQWR3VWl2Vm9wS3ZidlhsYk1hR2hDaEJTcUIxNnR6dG1YMmpGYm5fdFFrazBXOWwxU1dQNmhlOTBhS3BHY05qcjgwT0hsQjhub0syemF1QkNSNjZ1Z0sx?oc=5",
+     "source": "Quantisnow",
+     "lang": "en",
+     "date": "2026-12-28T12:14:56Z"
+    },
+    {
+     "title": "新濠博亞娛樂第3季營收11.7億美元",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wa0FYaWh3Q181TnplVUJ0T1NQUUF4YmpYakZFWDlPamh1MXFuSGJzb3MySW51MzVELTR1TFBHZGxTVEU3Qjg1UWNwaEJOZThhb2lyaGMtVkhQbW96ZnhNVA?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-26T08:00:00Z"
+    },
     {
      "title": "⛄ 新濠影滙冰FUN嘉年華",
      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPR1NYVzFnS1FRU0xoZjJGLTZMZjJDNWxsaVdLR0RXMGxocGhfaS03M29nSlBjaGRYZHF1azRkaEd5dVlVUWxtX2JDamx1X3FFc1lfQ3NHanVtMVlrRlhnLWY4Z2dLcm41SlZQbE1QTFRGWDZXZWFDTUJYem1fbDJvWENjYUs2QVJNbWkwVzIyUGIxX2RVNFo0bkgxRV80RUZHXzZQN2JPU2I5eFdVTWhaTEpFTmIwaE1JSHRTYWhlVldyUDFtMWprRk5MZ1hzTkFQVkszSFZ0azFscDVRSUE1Z2s1UFlaSzNlc0NtWFRfVnVuWk1uYzRsZ3djQ29xMm9iaURTY2luSXZsWndMVkFicG9GdHRvQjhHQ3FJYWxGQjVGR3pLZ1l1MFlTZUU?oc=5",
@@ -1015,34 +1043,6 @@
      "source": "Yahoo Finance",
      "lang": "en",
      "date": "2026-12-24T21:20:02Z"
-    },
-    {
-     "title": "The Story Behind Melco's Latest Earnings: 3 Takeaways",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObUt3cVMzUXd0Q2JEZTZDSzhnYVd4Y2JsRGRXb3RGdXlsR0JDQndzTHd2TnpPZXFoUm5aYVh5d0NMUkVZUVlvNmpxLVJ4MS1FazRRdDY2czR5UmlmSnZLZjJIa1RabEltUzVGaVJPdFgxTjEweG95aE5RRTRFOVNsTURJZjFIZXIzY1JDMkpVa2YxQ05PekZNLWZ4SVdFZw?oc=5",
-     "source": "The Motley Fool",
-     "lang": "en",
-     "date": "2026-12-24T21:00:02Z"
-    },
-    {
-     "title": "​何猷龍：積極配合適度多元發展策略 加強「旅遊+」融合",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6d0R0UWY5QzlwY2djR0JZZDFnX0ptNHJBWmNMVjZJMU14QWNibElMdU50MWxlclVrNmNfTWZaTWtFRjZPUHhqSjR2S2J4V2cxTUoyenBn?oc=5",
-     "source": "大衆報",
-     "lang": "zh",
-     "date": "2026-12-24T07:44:39Z"
-    },
-    {
-     "title": "方明任橫琴粵澳深度合作區管委會副主任",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR3dqaURFMVpjdE9QY3RYdWtnQ0cyVFVsTWE0MGt6djlUQmpuSGtlVk03WC1CbEhVMjRucjRhMm1wNlY5Tmt0YUJYNTdhaC05QlZBSTJvakktaVdfNVplUW8xNnRud3FlYU95eVVGdHJHVTBuMllSWUxlNW9Vak5UeUxoc0hSd3BYVHRneEJfdC1xM1liLXlVTnVDN0F6XzFiVDF2UW53MA?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-24T05:59:57Z"
-    },
-    {
-     "title": "晉運城有廠區爆炸 多個建築物被波及",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdHlwcXVubk1XS2hnbWprR2o1Wk5GN0dwMVVCSWVfQU14VUQxZG9adFdWNnh2dGdQUUVHZy1XUnFxRDNoWUpqbEltRFU0aVdmaldsVk9Tc2dHUnRfMFI1QkFvTmtaUEREeU1Pa2NMNi01U1diakdvak55dXdTbmhwYkZ0NkFoNWRERmdEQ01QX3Nhb2VqMkJvQVpBNVhYTFBN?oc=5",
-     "source": "澳門廣播電視股份有限公司",
-     "lang": "zh",
-     "date": "2026-12-23T16:41:09Z"
     }
    ]
   },
@@ -1270,12 +1270,12 @@
     ],
     [
      "2026-12-28",
-     2
+     4
     ]
    ],
-   "total": 448,
+   "total": 450,
    "by_lang": {
-    "zh": 280,
+    "zh": 282,
     "en": 168
    },
    "publishers": [
@@ -1322,6 +1322,13 @@
    ],
    "articles": [
     {
+     "title": "恒生Mastercard澳門美高梅餐飲優惠 指定餐廳堂食85折",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONVhYQ0RBRjBWVnZadnJqeWRqQTRhSmZtVkZfcmxQSVBnOVA2Yk9Cd24wdUZHUG5zdjR0dzBIVmZQZU53UzBoOEdGbUVEQUZFRGJ0RzJTZm9Rd2hkNkVDRHJyRVFMYm9CZ1FjcjNjaDNpYTFnRnZ5VDVlY1hNb2V6QVBOVVVmVGU1TlRfbnYxcGxSa0JzT3ZtSGFvWG54T082bDV5Z19vaHBySUhLdUhvQk8ySEJUa3UyVlZnLXRTZy1YOVM0LVE?oc=5",
+     "source": "新假期",
+     "lang": "zh",
+     "date": "2026-12-28T09:03:43Z"
+    },
+    {
      "title": "港股異動丨濠賭股集體上漲，亞博科技漲超6%，澳門雙旦酒店入住率料破90%財經新聞Financial News",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHM1QmhTZjNweG1rQXN0eGExYjRNbklNWmlZbUY4N2tEMFIwNjROLWZRcXhEYlVZNzVRUWJDZjdqUFVYT2wwWjBERDVxTURSTGJZZll0WWdqUGsxWm45QjdQYVB2blZRaVVRVDU4a1k2cVBTWHNRRERiTjE3Q2k1MTFR?oc=5",
      "source": "AASTOCKS.com",
@@ -1332,6 +1339,13 @@
      "title": "港股異動丨濠賭股集體上升，亞博科技升超6%，澳門雙旦酒店入住率料破90%",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RVkxlZkRHdmdzSTBDdUU2T2hwX2JTRFNyRDM0UEQ3bG5WR0ZyaHVUbE4wV09wNkR1cGN3Zko0QkRRMTZpTklqcWhOd0ZGMkZnNWV2RUJwSlRESkE5S2l0MmMxWVhsb2R0ZXJJ?oc=5",
      "source": "TradingView",
+     "lang": "zh",
+     "date": "2026-12-28T01:50:00Z"
+    },
+    {
+     "title": "港股異動丨濠賭股集體上漲，亞博科技漲超6%，澳門雙旦酒店入住率料破90%",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02aGF5VTFvYUI1NTFITUtOcVRkVEEzU0JVbXdQQ1BaQnNIUkxidnV0bnVMbDJEdUY0Nlh0QnBFSnUxMnJVcGJvb2tjaXdBT1gtaTdHUTkxZGRqMjFUejI0VG5OdVZseEM3N05hTGNNQQ?oc=5",
+     "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-28T01:50:00Z"
     },
@@ -1376,20 +1390,6 @@
      "source": "澳門會展經濟報",
      "lang": "zh",
      "date": "2026-12-23T12:53:53Z"
-    },
-    {
-     "title": "“美高梅澳門城市漫遊指南” 深化社區旅遊推廣",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15U255WTNJeGRXODQzQ0JVbnVjcnZvSi11X3NUb3RoXzVDSGdIU2hYREpDUERmRXRMaERpMmIzUW5NdkxXR1NzUFpPZnJRdVdZcmRtNlRQZkg2bmdl?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-23T09:37:35Z"
-    },
-    {
-     "title": "​美高梅澳門城市漫遊指南促社區消費",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1V4QXp6OXlqQzFxcEpOUE1LR2FsWlduLVltaWxiLUV3Y0R6R0ZUaWQ0NWZscS1xYlBhNE9JZHdlUHQ3QU9MOWZFZE5wOENORFFBdnl3?oc=5",
-     "source": "大衆報",
-     "lang": "zh",
-     "date": "2026-12-23T08:58:41Z"
     }
    ]
   },
@@ -1964,18 +1964,18 @@
     ],
     [
      "2026-12-28",
-     2
+     4
     ]
    ],
-   "total": 252,
+   "total": 254,
    "by_lang": {
-    "zh": 163,
+    "zh": 165,
     "en": 89
    },
    "publishers": [
     [
      "TradingView",
-     34
+     36
     ],
     [
      "澳門會展經濟報",
@@ -2015,6 +2015,20 @@
     ]
    ],
    "articles": [
+    {
+     "title": "港股异动丨濠赌股集体上涨，亚博科技涨超6%，澳门双旦酒店入住率料破90%",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jZ3ljN2s2dnJwZXBkUXdMR3c2Mjk5bGJiWTR6ZXFlTnJCWm16ZEhuOGFiSXJpbnY0YXRIazFNNWQ3VVVjTHlsUkxZUmlTM3Z2V1huZ3BkQ0Vycy1GUGNuMmlvb1hDdU1oLUE?oc=5",
+     "source": "TradingView",
+     "lang": "zh",
+     "date": "2026-12-28T04:59:47Z"
+    },
+    {
+     "title": "港股異動丨濠賭股集體上升，亞博科技升超6%，澳門雙旦酒店入住率料破90%",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkVnRRNEF5MDNVVEZST01FX05LdWxZLXJhYTRsWW9UZEU1R0ZIR3VNQ3JzcUdYYlFjYzBoeTI1dUFVbVdJbnJaVU55a256U3pUVWhKRk1DMDF6T3NubEdpeXZFSE02NzFlcWc?oc=5",
+     "source": "TradingView",
+     "lang": "zh",
+     "date": "2026-12-28T01:50:39Z"
+    },
     {
      "title": "港股異動丨濠賭股集體上漲，亞博科技漲超6%，澳門雙旦酒店入住率料破90%財經新聞Financial News",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHM1QmhTZjNweG1rQXN0eGExYjRNbklNWmlZbUY4N2tEMFIwNjROLWZRcXhEYlVZNzVRUWJDZjdqUFVYT2wwWjBERDVxTURSTGJZZll0WWdqUGsxWm45QjdQYVB2blZRaVVRVDU4a1k2cVBTWHNRRERiTjE3Q2k1MTFR?oc=5",
@@ -2070,20 +2084,6 @@
      "source": "澳門會展經濟報",
      "lang": "zh",
      "date": "2026-12-23T13:44:36Z"
-    },
-    {
-     "title": "澳博控股第三季收益52.87億港元",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaMUd1UDlCQnJyU2tXb0VTeGR2X01wWHFIZ21MVlVFV054LVU3MGpMY05IcmpnRTBkRzdhRUtVblVseEpsRTAwdHk1eGQ4cmc4WHNTYmpfWm1PQQ?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-23T08:00:00Z"
-    },
-    {
-     "title": "澳博控股第三季收益52.87億港元",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaGIwVjNyRkFXYUxjTERXSnRtRFNrRDN1b0dBQUFlYllaM0NXcWdJWjJoSGdYUnBIcG53UlZUZlgzZG95ckNudWtUTTlkRXVJUi1pQmpfYUdFcEdpUEMwN3ZrRTA1cDN3QU5PU3JYMEtGSFNrWkVjaFQtSTIydlNJSzRGQ3RGM01VWFplZkJfUi1ENXFmbGNTVEh3RVpPUk0?oc=5",
-     "source": "澳門廣播電視股份有限公司",
-     "lang": "zh",
-     "date": "2026-12-23T08:00:00Z"
     }
    ]
   }
