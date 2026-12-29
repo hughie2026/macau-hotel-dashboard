@@ -1,14 +1,14 @@
 {
  "osm": {
   "ok": true,
-  "updated": "2026-12-29T07:04:34+00:00",
+  "updated": "2026-12-29T19:56:45+00:00",
   "info": {
    "hotels": 115
   }
  },
  "pageviews": {
   "ok": true,
-  "updated": "2026-12-29T07:04:42+00:00",
+  "updated": "2026-12-29T19:56:52+00:00",
   "info": {
    "articles": 12,
    "missing": [
@@ -20,7 +20,7 @@
  },
  "stocks": {
   "ok": true,
-  "updated": "2026-12-29T07:04:43+00:00",
+  "updated": "2026-12-29T19:56:54+00:00",
   "info": {
    "tickers": 6
   }
@@ -79,12 +79,12 @@
     "melco"
    ]
   },
-  "last_error": "RuntimeError: GDELT 本次沒有更新任何集團。錯誤: {'galaxy': 'RuntimeError: 請求失敗：ReadTimeout', 'melco': '連續 3 次連線失敗（ReadTimeout）'}",
-  "last_attempt": "2026-12-29T07:05:53+00:00"
+  "last_error": "RuntimeError: GDELT 本次沒有更新任何集團。錯誤: {'galaxy': 'RuntimeError: 請求失敗：被限流', 'melco': 'RuntimeError: 請求失敗：ReadTimeout', 'mgm': 'RuntimeError: 請求失敗：被限流'}",
+  "last_attempt": "2026-12-29T19:59:35+00:00"
  },
  "financials": {
   "ok": true,
-  "updated": "2026-12-29T07:04:51+00:00",
+  "updated": "2026-12-29T19:57:02+00:00",
   "info": {
    "companies": 6,
    "errors": []
@@ -92,10 +92,10 @@
  },
  "news": {
   "ok": true,
-  "updated": "2026-12-29T07:05:12+00:00",
+  "updated": "2026-12-29T19:57:23+00:00",
   "info": {
    "requests_ok": 12,
-   "new_articles": 20,
+   "new_articles": 16,
    "errors": []
   }
  },
