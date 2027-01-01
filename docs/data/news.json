@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T19:50:38+00:00",
+ "updated": "2027-01-01T06:52:34+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
- "until": "2026-12-31",
- "days": 59,
+ "until": "2027-01-01",
+ "days": 60,
  "groups": {
   "galaxy": {
    "volume": [
@@ -242,11 +242,15 @@
     [
      "2026-12-31",
      3
+    ],
+    [
+     "2027-01-01",
+     1
     ]
    ],
-   "total": 451,
+   "total": 452,
    "by_lang": {
-    "en": 172,
+    "en": 173,
     "zh": 279
    },
    "publishers": [
@@ -292,6 +296,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Macau gambling hub records slowest post-Covid growth",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZmVHb3l2bFpIWE9JN2JIUUtpZy1MeTNMaVB5X3FnZXZGMGJ0OFpjdTZmWGp0RmZiamlQbDVSU09GTzVKSHkzS3NwZWtQMkd2T0ZjcHZXTENTX0JKVmhBQU1aZ1htZXR2akpZbm1tNUE5UF9ubjN2ZUNoMnJGLWlzVlpDbzZSTG5UMFExazFaZTNFNWFrRkNF?oc=5",
+     "source": "Yahoo Finance",
+     "lang": "en",
+     "date": "2027-01-01T05:52:00Z"
+    },
     {
      "title": "Galaxy Entertainment Group strengthens cultural and community tourism training",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOejlWRHRRUk9IekE0dHFNcVhhaEpnY3ZwWHpuOXcxUi1FWXFDb0hFZnBWUHd4UGMxQXB6OTVobnlMeTViTllfY2tfV0ZUbmpCTXFaSnNyRHZ4eDB5RkExN3MyTk5oc1hqMjNRc194VE1uU2pwYW1SQi1iNmlBSWZwRm9PbEh1dWRmOHJIclNIcUgtUktqbC1KQ0ZlZXR0TWlLUFQwRXh3LTl5b0VFSjlZU09HWVZ5V2w2UEg1MmxYTjRPbHJiLVlzX0JieFNXNDJM?oc=5",
@@ -354,13 +365,6 @@
      "source": "China Labour Bulletin",
      "lang": "en",
      "date": "2026-12-29T07:18:23Z"
-    },
-    {
-     "title": "Galaxy Entertainment Group Receives April 9, 2027 USM Statutory Deadline",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeE5xWU93MUxNV0NhQmZESHdIYzJacWpKX0dERlYwQlAtOS0wbmFibllHQThQRy1kT1g5dlB6OGNxc3g1NkpHT0N3V1NWTTNFWG9UdG1aVFNkR2tIX0s4VHVqVGpoTEd0NlliZmVGc0V3Y3A1Zm1DUnp2cUs0RlROcHp4NW83WHlwVHdfVFVQakNqLXFIUFVrNFN2azFWamFqUnRndVZ1Z1BQTnJvd0M5c0IzMno3QzNhSXBNOVltcGo?oc=5",
-     "source": "TipRanks",
-     "lang": "en",
-     "date": "2026-12-29T05:00:53Z"
     }
    ]
   },
@@ -592,7 +596,7 @@
     ],
     [
      "2026-12-29",
-     7
+     8
     ],
     [
      "2026-12-30",
@@ -601,11 +605,15 @@
     [
      "2026-12-31",
      7
+    ],
+    [
+     "2027-01-01",
+     0
     ]
    ],
-   "total": 526,
+   "total": 527,
    "by_lang": {
-    "zh": 353,
+    "zh": 354,
     "en": 173
    },
    "publishers": [
@@ -647,7 +655,7 @@
     ],
     [
      "AASTOCKS.com",
-     13
+     14
     ]
    ],
    "articles": [
@@ -947,7 +955,7 @@
     ],
     [
      "2026-12-28",
-     7
+     8
     ],
     [
      "2026-12-29",
@@ -959,18 +967,22 @@
     ],
     [
      "2026-12-31",
-     5
+     7
+    ],
+    [
+     "2027-01-01",
+     1
     ]
    ],
-   "total": 513,
+   "total": 517,
    "by_lang": {
-    "en": 167,
-    "zh": 346
+    "zh": 349,
+    "en": 168
    },
    "publishers": [
     [
      "TDM",
-     116
+     117
     ],
     [
      "澳門廣播電視股份有限公司",
@@ -1011,11 +1023,32 @@
    ],
    "articles": [
     {
+     "title": "🔥 羅志祥姜濤首度合體跨年大賣「三爆」關子！《WE LOVE LIVE》澳門連開兩場迎 2027",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3gyLWVHT19QUlZWSVlWMXRHVmxNRjZFbnR0a0tGaE5ta3o5aEU0ZHlNNmFWM3Q2UUJENFU1RjIyNEs4Mmk1WmZ0OE91YktMZGZ2TEgyTlhmQkVQM3o0aXN2a2dpZUV0Q0d4b2RkUUM3MXZ0MzV0VnFKUDdKMVBobG1aYlk4RE9YekNzR1h3UXQteUU4SnY2SkhScEhsSl9RTGNsQXB3?oc=5",
+     "source": "KS Media HK",
+     "lang": "zh",
+     "date": "2027-01-01T01:34:20Z"
+    },
+    {
+     "title": "華僑報",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hV0JyTUhRNFg1NHIwdTJaTXBjVkliYkhCUm9KTFlhSWowTWhUMnBJaE41R2ZaMkhIZmk0TUlyZmNzUnc4NVVvRm1Za19nLUlyVFJZck9lZ1A?oc=5",
+     "source": "華僑報",
+     "lang": "zh",
+     "date": "2026-12-31T19:32:53Z"
+    },
+    {
      "title": "Melco Resorts & Entertainment stock hits 52-week low at $3.52",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHZ3SlFJRXlQOTEwZ3JXQnRuQlpqcEZfdTdiNDVPdHJraGRDcnBQN2twQ244WnExMFpqRVJoZnRyWDNWNkxzenZEV1JUM05FVF9PMU5hSG5KRTVlZ0pxd3RSZ3ZqQm9abkhYSjR2V3c4Vk1TWVlQTlViMXdXWklybW1PUk1FSjRiV0RBUFJmRXBGQVNNbXJSQXpFeHlJSVdoMGpMeGpHdUEyUFE2WGYySGk3M3d2NHhaa0E?oc=5",
      "source": "Investing.com Canada",
      "lang": "en",
      "date": "2026-12-31T14:58:53Z"
+    },
+    {
+     "title": "Melco Resorts & Entertainment stock hits 52-week low at $3.52",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2FNVDU2VHlOUHZUWC00NkpONVJ2RzhaeEx6WFB6cFBvSXoxQWJKeU9DbkhRQkI3N2pwRS1GNDNFMUhkSE9YNURsRHNRWXVwbVpaenllWlByOEFZNjZROXJSbDRieFU1eVJGSUF3Sklvamx3bHpDRTVjN1hRZTRlU0RfUEFiajdZcm1qOGZySG85Zm9RXzNkRHVEMDBOYV9LUENzbXB3RDk1RmFGZVlWYU90aTU?oc=5",
+     "source": "Investing.com",
+     "lang": "en",
+     "date": "2026-12-31T14:58:21Z"
     },
     {
      "title": "澳門新濠天地REM幻宇1月開放訂房｜首波悅境套房有紅外線桑拿",
@@ -1058,27 +1091,6 @@
      "source": "LIFE 生活網",
      "lang": "zh",
      "date": "2026-12-30T02:14:00Z"
-    },
-    {
-     "title": "One year on",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96MFM0QUFJdmdqM3JIc21fbE9zeVppVW5fSjZTY1R0a1kzcXVQX2lWLUQzMFVOR2V4Wks2V0t4bDhTcFJYYklWaVJ6TlVMOEhyaEZ3?oc=5",
-     "source": "IAG – Inside Asian Gaming",
-     "lang": "en",
-     "date": "2026-12-29T14:31:31Z"
-    },
-    {
-     "title": "除夕過澳門小心！單日增2宗登革熱 新濠影滙等9處列滅蚊範圍",
-     "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNanN4VlowMEMwQ2VzbUFBNG9wLXBwRC1tTmN1a1RadmRMckxVQ0tXZ1N1UmtaczgwWnlORXJyZzJ6WHpKTS1ENVN3VUZoeVlYZHdSZVJCcDg3cDRhbFdpU2xmdTJYYnhoaGVONkNnUWpFRjZEM3ZqbDM0ZnNLNHQ2cVNabE15NzVWSUxFOURJMlBpcmh0T2JRcW9obmp3aDBTejFwRmpkWHVIWmIzY2lxVmhBR1NINWV5Uk5pNlhIbEZBakZObUlCYjBMODRHaUYySXhSWUNEUlNkU0VNNklLYnpqMzJvWEdfTDE5UUI4anhqVzVKYnplVnpqeTFHQzFEYk9CSXFLNXpLd1BpOGlHZjB0R0E4Wm1RMHZWN0NJb2pFamlzUEdhZVM4eWg0ZlBvbzVkLXp2RUxGTV95cnlJLTZRRTB6ZlFRTWZvZmdhamNDak0tbXJwM2h0OWlieG44ZjdXTXkwU1BCNEhRTUNmMGVsOE9vYzhEbWJIWTE2V2ZPQ3c4VllfNTJLd1JoM2NaMEVnNw?oc=5",
-     "source": "香港01",
-     "lang": "zh",
-     "date": "2026-12-29T08:45:17Z"
-    },
-    {
-     "title": "本澳增2宗登革熱輸入病例",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTEtDRVkxbFNTMjBBczBmX053NGhOdFA2RUZ6MFdUWXN4SGRkdlFpOGNwNTIxLUV3SVBWOE5SWkFPOE5FMGhCczlOY1hScGZxSGVLUjRvNklYVXRDUWgtbG54QXc4QlhYWU5IY3RINl9EbWVFNzJYQmZTamhTazV2eVpDS0hhTzhZRmZQT3R3?oc=5",
-     "source": "TDM",
-     "lang": "zh",
-     "date": "2026-12-29T00:12:10Z"
     }
    ]
   },
@@ -1319,6 +1331,10 @@
     [
      "2026-12-31",
      1
+    ],
+    [
+     "2027-01-01",
+     0
     ]
    ],
    "total": 460,
@@ -1678,6 +1694,10 @@
     [
      "2026-12-31",
      1
+    ],
+    [
+     "2027-01-01",
+     0
     ]
    ],
    "total": 368,
@@ -2036,6 +2056,10 @@
     ],
     [
      "2026-12-31",
+     0
+    ],
+    [
+     "2027-01-01",
      0
     ]
    ],
