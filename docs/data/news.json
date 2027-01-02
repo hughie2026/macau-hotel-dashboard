@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T19:51:46+00:00",
+ "updated": "2027-01-02T06:10:02+00:00",
  "source": "Google News RSS",
  "since": "2026-11-03",
- "until": "2027-01-01",
- "days": 60,
+ "until": "2027-01-02",
+ "days": 61,
  "groups": {
   "galaxy": {
    "volume": [
@@ -246,6 +246,10 @@
     [
      "2027-01-01",
      1
+    ],
+    [
+     "2027-01-02",
+     0
     ]
    ],
    "total": 452,
@@ -608,13 +612,17 @@
     ],
     [
      "2027-01-01",
+     1
+    ],
+    [
+     "2027-01-02",
      0
     ]
    ],
-   "total": 528,
+   "total": 529,
    "by_lang": {
-    "zh": 355,
-    "en": 173
+    "en": 174,
+    "zh": 355
    },
    "publishers": [
     [
@@ -659,6 +667,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Macau's gaming revenue in December reached MOP 20.01 billion, a year-on-year decline of 4.2%.",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3paeVdzUmc5Z2ducHBvMy0yT1RTVHlZN2M4cnZTbUFfOTJMNm9yazJoaVBSa1dCVTRhODEzOUlhRmc5RjNxaUNNZlB0UkpyVG1ER1lsT2M1ZmVveHU1OGdSUC1BY2JYWG03RC1HSS1DZ1ZxWWNYenV3aXQ5bzVCbm9vZGxTUk01dGVWaG5yeFozOGVaeHh5dWVoV3g?oc=5",
+     "source": "Moomoo",
+     "lang": "en",
+     "date": "2027-01-01T05:58:07Z"
+    },
     {
      "title": "金沙中國連續第十三年舉辦「衛生用品福袋製作活動」 | U Community 社群平台",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQb2E5SWlZbmlBYkduSnBHS1VWc1cyWWIzQ0w1ei1lbGFOTFZnUDBsZW40UFlfdFpQQkVTazVoYnFBQnJyZkQ4NDAtWlVVRUZGd0E4Ukdybm10TmoyRjhtSjlLX2JfMGhBNlFSUVM5V1ZYWjhEdkZDZ18xWkZWbnppY3BhRnh3dUJqaW11QVhGeEZVSDdMVzZBbGFWd20zYlNFbm9YUVRSZ2pPckdJZlBPTmc2UmZ3YUZqTXQ4S1YwSE9XbFdNbjhub2ltMHJJUlBSSDdDSGYta3NoMW94ekg2Nmc4aFhYcDFX?oc=5",
@@ -721,13 +736,6 @@
      "source": "澳門力報",
      "lang": "zh",
      "date": "2026-12-30T23:02:18Z"
-    },
-    {
-     "title": "金沙中國2026 年深化負責任博彩教育及人才培育",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oOHBfWWhYY0tKdEVaaFVDaHlQRmdPNFhXX3QyaWJDNHU1YTVZTXdPVWZ4MmFpRjljWkdWRDhhc05lRjM3RjlvNm52OXdzZnBqU3llQkdkbUNvSVZN?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-30T17:10:16Z"
     }
    ]
   },
@@ -955,7 +963,7 @@
     ],
     [
      "2026-12-28",
-     8
+     9
     ],
     [
      "2026-12-29",
@@ -967,22 +975,26 @@
     ],
     [
      "2026-12-31",
-     7
+     8
     ],
     [
      "2027-01-01",
      2
+    ],
+    [
+     "2027-01-02",
+     0
     ]
    ],
-   "total": 518,
+   "total": 520,
    "by_lang": {
-    "zh": 350,
-    "en": 168
+    "zh": 351,
+    "en": 169
    },
    "publishers": [
     [
      "TDM",
-     117
+     118
     ],
     [
      "澳門廣播電視股份有限公司",
@@ -1045,6 +1057,13 @@
     },
     {
      "title": "Melco Resorts & Entertainment stock hits 52-week low at $3.52",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUmZtUEVIRWU5d1pEaVJtYlU1Nm9aMkV3SGI0TUVuOG9tVDVyRDVNMnc4RWlzV25DSlphaS1VSW5tU2pWbVNNdExhZU9jdWduMzRHVlFodGg0SFJnUjgxRVcyRGZ0bHhDVlZQcmhQRUk1WEZpVWZ0WDNNOFA2NktxRjBUWFhMeTR3RndCZnlTTnlVVzFDeEI1am8yRUlJM1dYRGVYUFJxOVhaWkZXZk1SajlMLUpFbHJNTFE?oc=5",
+     "source": "Investing.com India",
+     "lang": "en",
+     "date": "2026-12-31T15:55:55Z"
+    },
+    {
+     "title": "Melco Resorts & Entertainment stock hits 52-week low at $3.52",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHZ3SlFJRXlQOTEwZ3JXQnRuQlpqcEZfdTdiNDVPdHJraGRDcnBQN2twQ244WnExMFpqRVJoZnRyWDNWNkxzenZEV1JUM05FVF9PMU5hSG5KRTVlZ0pxd3RSZ3ZqQm9abkhYSjR2V3c4Vk1TWVlQTlViMXdXWklybW1PUk1FSjRiV0RBUFJmRXBGQVNNbXJSQXpFeHlJSVdoMGpMeGpHdUEyUFE2WGYySGk3M3d2NHhaa0E?oc=5",
      "source": "Investing.com Canada",
      "lang": "en",
@@ -1084,13 +1103,6 @@
      "source": "Harper's BAZAAR HK",
      "lang": "zh",
      "date": "2026-12-31T02:50:10Z"
-    },
-    {
-     "title": "Melco Resorts & Entertainment (NASDAQ:MLCO) Reaches New 12-Month Low - Here's What Happened",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObHFJNHlXVmtwUUpGYnYybVEtRHpGSXh6NnlxLURIV0JLYUJiaXBKby1zdkk0N1pUc0lOekFfVk56QnBNSnlfTjEzUHV5SlVKQU9xeE9VRzQyWTJ0QjV0d1pfYXU1UXNMbnRUcGRYUXNVRDB6Rk54LWQyLTIySFlVLVBBVnlaX3N2VDBJZ3I4MzRSN3Z6TnlsLTBCbFFEcks3b1ZIejhKeGZsZjNKT3NDdnUtX2dRdThkc3B0UjdsRjNGWTAwdmdPVk9yTm5oVEVKTXJQbEFpLWNNTXlP?oc=5",
-     "source": "MarketBeat",
-     "lang": "en",
-     "date": "2026-12-30T21:30:53Z"
     }
    ]
   },
@@ -1318,7 +1330,7 @@
     ],
     [
      "2026-12-28",
-     6
+     7
     ],
     [
      "2026-12-29",
@@ -1326,7 +1338,7 @@
     ],
     [
      "2026-12-30",
-     4
+     5
     ],
     [
      "2026-12-31",
@@ -1335,17 +1347,21 @@
     [
      "2027-01-01",
      0
+    ],
+    [
+     "2027-01-02",
+     0
     ]
    ],
-   "total": 462,
+   "total": 464,
    "by_lang": {
-    "zh": 292,
+    "zh": 294,
     "en": 170
    },
    "publishers": [
     [
      "TradingView",
-     65
+     66
     ],
     [
      "AAstocks",
@@ -1353,7 +1369,7 @@
     ],
     [
      "TDM",
-     50
+     51
     ],
     [
      "澳門廣播電視股份有限公司",
@@ -1421,6 +1437,13 @@
      "date": "2026-12-30T05:37:43Z"
     },
     {
+     "title": "路氹美獅美高梅及科大醫院一帶將滅蚊",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLUZhWmhIV0VFd21ldjdMYmNxQVU2QlBBcjNtVnVCQ0FjQlBCMk9EM0NmS2lwdWFpblFoUlZuR0YwWjJLSWZUWTFKek8yalBrSUdDNEdIa204MUlBWGx3MGlsb3lQOExyeHFCc1VBWlE1Z0xGQXJpaC1oT1FKNXF1Zk1jZGlKTVU?oc=5",
+     "source": "TDM",
+     "lang": "zh",
+     "date": "2026-12-30T05:35:23Z"
+    },
+    {
      "title": "美獅美高梅「蜀道」行政總廚楊登全 榮膺「2026福布斯中國・福廚30評選」",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DSHRTNU1KU1BMYUx1OFhDeFJDMTVsSFBSUmZObmRWazZnN3ZmYjdMNHdiZ2lWY1dLZ0ZhYzl2WWFhSDBlWEhIZ0M3NlZ5UWZrRUZ2SXE5M0FCdTc4eDBGbEZwQVdwdVJKVU9OVGR0UUg?oc=5",
      "source": "大公文匯網",
@@ -1447,13 +1470,6 @@
      "source": "Tatler Asia",
      "lang": "en",
      "date": "2026-12-29T06:43:45Z"
-    },
-    {
-     "title": "美獅美高梅“蜀道”行政總廚楊登全榮膺“2026福布斯中國・福廚30評選”",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBway1icXZEUnhxWWE4R0JXRUVHSHRqWEhUZGt2cTlRMzVCRE1uT25TS3BiTEtIT1NueC1oRkJ2TnRLQ0VKTDBfNlVFa3JEcDhUVWROVC1FTnRUNGkz?oc=5",
-     "source": "澳門會展經濟報",
-     "lang": "zh",
-     "date": "2026-12-29T06:11:30Z"
     }
    ]
   },
@@ -1697,12 +1713,16 @@
     ],
     [
      "2027-01-01",
+     1
+    ],
+    [
+     "2027-01-02",
      0
     ]
    ],
-   "total": 371,
+   "total": 372,
    "by_lang": {
-    "en": 153,
+    "en": 154,
     "zh": 218
    },
    "publishers": [
@@ -1748,6 +1768,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Macau's gaming revenue in December reached MOP 20.01 billion, a year-on-year decline of 4.2%.",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3paeVdzUmc5Z2ducHBvMy0yT1RTVHlZN2M4cnZTbUFfOTJMNm9yazJoaVBSa1dCVTRhODEzOUlhRmc5RjNxaUNNZlB0UkpyVG1ER1lsT2M1ZmVveHU1OGdSUC1BY2JYWG03RC1HSS1DZ1ZxWWNYenV3aXQ5bzVCbm9vZGxTUk01dGVWaG5yeFozOGVaeHh5dWVoV3g?oc=5",
+     "source": "Moomoo",
+     "lang": "en",
+     "date": "2027-01-01T05:58:07Z"
+    },
     {
      "title": "Wynn Macau Ltd. Stock Grades | WYNMF",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MM2RyRkM4c0NScUhsT2ZfNW5NZThrcnR3R251V3dPcm5NMDViSXdBVXZlS0w3VGRaanU0LUZrRVNEWUF2dXBNUnNtWGJWbE0yMmE2YlpPOERpTFpMMU1CZlZuMzBxYWxpOEYxblB0dW95dGU0Uy1vOU4yWQ?oc=5",
@@ -1810,13 +1837,6 @@
      "source": "TradingView",
      "lang": "zh",
      "date": "2026-12-28T01:50:00Z"
-    },
-    {
-     "title": "What Macau GGR Declines Mean for Asia-Pacific Casino Operators in 2026",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSVdacXQzWGFrUm5reHhGSC1iZ1VwQ3AtUXZjdG5WdGpTbUlkaV80TXlDQURldUJSY0tTclVrdVI3YmRBTTVncDQtVjVaclVOMXVOTU43VVJ1SW82V3IzTW5nMjZtSXJSQ0RhLUNJenM3MTBaY3FaeFl3d1loU0JyWnJOZXRZdHBqa3FReG9DXzZnVUlxUDY4U1R4TE1uZENTRHBiVGUteExpWm4wV0l4SnJqOU9OWmFJT1NrMVJVbW0?oc=5",
-     "source": "SCCG Management",
-     "lang": "en",
-     "date": "2026-12-27T08:39:23Z"
     }
    ]
   },
@@ -2061,11 +2081,15 @@
     [
      "2027-01-01",
      1
+    ],
+    [
+     "2027-01-02",
+     1
     ]
    ],
-   "total": 261,
+   "total": 262,
    "by_lang": {
-    "en": 93,
+    "en": 94,
     "zh": 168
    },
    "publishers": [
@@ -2111,6 +2135,13 @@
     ]
    ],
    "articles": [
+    {
+     "title": "Macau’s casinos lose momentum as seven months of falling revenue weigh on growth",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1elMtMjFPbHZxWnBuOTJHWU5aMG5sYWpSSU5zREozSTdFXzktbS1CQVZzQ0dQQU1EaUNjS1NlNFlRUGRKdzBVNWNTenhMUFlWRHk4UE5PbU5JTmFoWHRnak1zNm5iZ25URWxaUzNJS0ZoM0ZxUmNkM0Z3?oc=5",
+     "source": "CEO Magazyn",
+     "lang": "en",
+     "date": "2027-01-02T00:21:21Z"
+    },
     {
      "title": "Macau gambling hub records slowest post-Covid growth",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTFJCd1hMd2F2QlVQR21XaXJaMHB6U1RrZTB5MlJHUkVwaGZnWjJYZXhveEhLbDNRSUpGd3dlYkdIaWdQU2NWbE82WWZpejlHYWhTbkJFdFZyNHpoYW9seEdESi1DZmp3QmRRemx3M3l5ZXV5azE2ZFFhMy13bVh5TGgxelJJTElrNUswaHNTZU1rdlpiV1lFRl9nS2VKQ01KMW96Mnl3NA?oc=5",
@@ -2170,13 +2201,6 @@
     {
      "title": "港股異動丨濠賭股集體上漲，亞博科技漲超6%，澳門雙旦酒店入住率料破90%財經新聞Financial News",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFVrZ0hjWU42QVhuWVV2cWVpVEI1OFF0akp3Njk4cG14ZWxxbHBiaGNlbnhkelNIZzJlMjdaaXE5RXV1U1JWbE5EeHBLVnlORjZOVnIwTW1ZTFBaWUQzcWo1WDc0NTlXbFRBdGtNSllTYWREU0QzVG85SWlqbWExYmw1SFcyMmNwWVRSZUIyTHV2N2tp?oc=5",
-     "source": "AASTOCKS.com",
-     "lang": "zh",
-     "date": "2026-12-28T01:50:00Z"
-    },
-    {
-     "title": "港股異動丨濠賭股集體上漲，亞博科技漲超6%，澳門雙旦酒店入住率料破90%財經新聞Financial News",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ294SWZFUjVkTFFuYkI2YVE1dlBXVmlCYmM3Q3ZFRlZPT0dVNWU4Zk40dHg2TWdFZGxuaTBEVnc2M1plRjFfQXYyc0xtUjROVWlxUG1YSUJLOHNEVVhKZzlmVmJhckVtZUR4dDRpRXRhMndYRjBWV3B3dTdUM0ZxUVJWVko?oc=5",
      "source": "AASTOCKS.com",
      "lang": "zh",
      "date": "2026-12-28T01:50:00Z"
